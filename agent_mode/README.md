@@ -11,14 +11,14 @@ missing): one sub-folder per PDF with its workbook and review workbook, plus `ba
 
 ## The agent in each tool
 
-The same agent, `policy-mapping-agent`, is a skill in every tool. It holds no rules itself: it tells the tool to
+The same agent, `map-folder`, is a skill in every tool. It holds no rules itself: it tells the tool to
 follow `AGENT_MODE.md` here, so after `git pull` or a local edit every tool uses the new version at once.
 
 | Tool | Inside this repository | In any folder (after the install below) |
 |---|---|---|
-| Claude Code | `.claude/skills/policy-mapping-agent/` (`/policy-mapping-agent`) | `~/.claude/skills/` |
-| Codex | `.agents/skills/policy-mapping-agent/` (`$policy-mapping-agent`) | `~/.agents/skills/` |
-| Antigravity | `.agents/skills/policy-mapping-agent/` | `~/.gemini/config/skills/` |
+| Claude Code | `.claude/skills/map-folder/` (`/map-folder`) | `~/.claude/skills/` |
+| Codex | `.agents/skills/map-folder/` (`$map-folder`) | `~/.agents/skills/` |
+| Antigravity | `.agents/skills/map-folder/` | `~/.gemini/config/skills/` |
 
 **Claude Code plugin (auto-updates from GitHub).** This repository is also a Claude Code plugin marketplace.
 In Claude Code (terminal, VS Code or the desktop app's Code tab), run once:
@@ -30,7 +30,7 @@ In Claude Code (terminal, VS Code or the desktop app's Code tab), run once:
 
 Then open `/plugin` → **Marketplaces** → `rm-mapping` → turn on **auto-update**. Each new session checks GitHub
 and loads the latest `main`; no version numbers to bump. The repository is private, so the Mac needs stored
-GitHub credentials once: `gh auth login`, then `gh auth setup-git`. Call it with `/policy-mapping:policy-mapping-agent`
+GitHub credentials once: `gh auth login`, then `gh auth setup-git`. Call it with `/policy-mapping:map-folder`
 or just ask to map a folder. The plugin (`plugins/policy-mapping/`) links to this folder, so it always carries the
 same files. With the plugin installed you can skip `install_agents.py` for Claude Code.
 
@@ -48,7 +48,7 @@ First time only: `policy_mapping_v2/.venv-macos/bin/python -m pip install -r age
 | `scripts/pm.py` | One document: page text, quote checks, gates, ledger, workbook (from the policy-roadmap-mapping skill 1.2) |
 | `scripts/pmlib/` | `pm.py`'s modules: PDF pages, quotes, Roadmap criteria, ledger, export |
 | `references/` | Rules the agent applies (paper baseline `contextual_v2_8_recall_balance`, frozen text) and the 129 Roadmap Actions; `provenance.md` says where they come from |
-| `agent_skill/SKILL.md` | Template of the `policy-mapping-agent` skill (pointer to `AGENT_MODE.md`) |
+| `agent_skill/SKILL.md` | Template of the `map-folder` skill (pointer to `AGENT_MODE.md`) |
 | `scripts/install_agents.py` | Installs that skill for Claude Code, Codex and Antigravity in your user account |
 | `../plugins/policy-mapping/` | The Claude Code plugin: a skill plus a link to this folder; `../.claude-plugin/marketplace.json` lists it |
 | `tests/` | Offline tests: folder batches, skill copies and installer |

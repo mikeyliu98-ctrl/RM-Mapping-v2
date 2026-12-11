@@ -33,7 +33,7 @@ to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database
 - For a folder: `batch.py start "<FOLDER>"`, then follow the `NEXT:` lines until `BATCH COMPLETE`. Results go in
   `<FOLDER>/output/` (created if missing), one sub-folder per PDF.
 - Agent mode never calls a paid model. Never start the API workflow (`policy_mapping_v2`) from agent mode.
-- The `policy-mapping-agent` skill (`.claude/skills/`, `.agents/skills/`) is generated from
+- The `map-folder` skill (`.claude/skills/`, `.agents/skills/`) is generated from
   `agent_mode/agent_skill/SKILL.md` and only points to `AGENT_MODE.md`. Change instructions in `AGENT_MODE.md`.
 - The rules in `agent_mode/references/` are frozen copies of a rule profile: never edit them by hand.
 
