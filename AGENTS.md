@@ -5,6 +5,7 @@ to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database
 
 ## Layout
 - `policy_mapping_v2/`: the product, its own git repo. Read `policy_mapping_v2/AGENTS.md` before changing code.
+- `agent_mode/`: policy mapping done by you, the coding agent, with no API calls. See "Agent mode" below.
 - `Indonesia_validation/`: review of the Indonesia database workbook (Excel work, no code).
 - `archive/`: earlier tools, versions and runs. Read-only reference; v2 imports nothing from it.
 - `policy_mapping_workflow`: link to `archive/policy_mapping/workflow_v1.0_2026-10` so paths saved in old runs
@@ -21,6 +22,15 @@ to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database
 - iCloud Drive syncs this folder and creates conflict copies named `... 2.md`. Never treat them as real data;
   report them, don't delete them.
 - Write notes and docs in plain, short English for a non-programmer reader.
+
+## Agent mode
+- When the person asks you to map policy documents yourself, "use agent mode", or to map the PDFs in a folder,
+  read and follow `agent_mode/AGENT_MODE.md`. These instructions are the same for Claude Code, Codex and
+  Antigravity; `CLAUDE.md` and `GEMINI.md` only point here.
+- For a folder: `batch.py start "<FOLDER>"`, then follow the `NEXT:` lines until `BATCH COMPLETE`. Results go in
+  `<FOLDER>/output/` (created if missing), one sub-folder per PDF.
+- Agent mode never calls a paid model. Never start the API workflow (`policy_mapping_v2`) from agent mode.
+- The rules in `agent_mode/references/` are frozen copies of a rule profile: never edit them by hand.
 
 ## Indonesia_validation/
 - `Database_Indonesia_validated.xlsx` is the master. Edit it only at XML level (sheet2 = Policy Actions,
