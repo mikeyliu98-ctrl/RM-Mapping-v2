@@ -1,0 +1,84 @@
+{
+  "agent": "adversarial_validation",
+  "attempt": 1,
+  "call_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-34388bd732d9-1",
+  "completed_at": "2026-10-23T12:52:39.933849+00:00",
+  "duration_seconds": 0.0015106670325621963,
+  "field_normalizations": [],
+  "input_file": "requests/c28532c8f3e0e53e5bc65df9962938d5cde10b2e9fb57bfcb56efebc58f4d255.json",
+  "input_route": "body_text",
+  "input_sha256": "c28532c8f3e0e53e5bc65df9962938d5cde10b2e9fb57bfcb56efebc58f4d255",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D001-P00002"
+  ],
+  "parameters": {
+    "attempts": 2,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "high",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "decisions": [
+      {
+        "candidate_id": "D001-T00002",
+        "confirmed": true,
+        "exact_quote_visible": true,
+        "explanation": "Offline independent visual check",
+        "same_table_row_and_headings": true,
+        "values_units_and_full_period_confirmed": true
+      }
+    ]
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-34388bd732d9",
+  "response": {
+    "id": "response-offline",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"decisions\": [{\"candidate_id\": \"D001-T00002\", \"confirmed\": true, \"exact_quote_visible\": true, \"same_table_row_and_headings\": true, \"values_units_and_full_period_confirmed\": true, \"explanation\": \"Offline independent visual check\"}]}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "TableEvidenceAudit",
+  "schema_sha256": "bc07fceb888437c1c5055232b90c7550ddd72325f4a421f4c9e8ffa8e9b5aa1d",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "table_visual_source_audit",
+  "started_at": "2026-10-23T12:52:39.932340+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

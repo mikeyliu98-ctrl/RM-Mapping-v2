@@ -1,0 +1,121 @@
+{
+  "schema_version": "policy-content-import-v1",
+  "created_at": "2026-10-23T13:48:01.707145+00:00",
+  "documents": [
+    {
+      "source_id": "D001",
+      "document_id": "PDF-ba497b3abaa03852",
+      "filename": "synthetic-policy.pdf",
+      "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+      "content_sha256": "563c91d5a1da1c27007d7fdfca7f0ee8a006a90b000fa99213d6ea85743a5de8",
+      "source_content_sha256": "563c91d5a1da1c27007d7fdfca7f0ee8a006a90b000fa99213d6ea85743a5de8",
+      "total_pdf_pages": 1,
+      "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D001/assembled.json",
+      "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D001/provenance.json",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D001/source.pdf",
+      "units": [
+        {
+          "unit_id": "D001-P00001",
+          "locator": "PDF p. 1",
+          "text": "SYNTHETIC TEST DATA. Not an official policy.\n\nSynthetic Emissions Measurement Plan\n\n2026; Synthetic Ministry\n\nThe Ministry shall establish farm-level emissions measurement.\n\nIncrease measurement coverage to 30 percent by 2030.",
+          "page_number": 1,
+          "section_title": "",
+          "image_path": null,
+          "layout_sensitive": false,
+          "unreadable": false,
+          "metadata": {
+            "document_id": "PDF-ba497b3abaa03852",
+            "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+            "authoritative_pdf_page": "1",
+            "printed_page_label": "",
+            "extraction_status": "complete",
+            "content_page_sha256": "0164c0c3d01063d88a53e5bf46068ebe8240eb4fd9041d2c5c52ad39dc89535b",
+            "content_block_refs": "[\"P00001-native-N00001\", \"P00001-native-N00002\", \"P00001-native-N00003\", \"P00001-native-N00004\", \"P00001-native-N00005\"]",
+            "tables": "[]",
+            "provenance_ref": "documents/D001/provenance.json#/pages/0",
+            "extraction_warnings": "[]"
+          }
+        }
+      ],
+      "status": "complete",
+      "errors": [],
+      "warnings": [
+        "Extraction is best available; zero omissions are not certified."
+      ],
+      "missing_page_numbers": [],
+      "zero_omissions_certified": false,
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "timestamp": "2026-10-23T13:48:01.138916+00:00",
+      "run_id": "2026-10-23_15-48-01_gpt-6-luna",
+      "benchmark_version": "1.24.0",
+      "extraction_run_status": "completed"
+    },
+    {
+      "source_id": "D002",
+      "document_id": "PDF-c9ccea7faff2bedf",
+      "filename": "synthetic-background.pdf",
+      "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+      "content_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+      "source_content_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+      "total_pdf_pages": 1,
+      "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D002/assembled.json",
+      "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D002/provenance.json",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/artifacts/inputs/documents/D002/source.pdf",
+      "units": [
+        {
+          "unit_id": "D002-P00001",
+          "locator": "PDF p. 1",
+          "text": "SYNTHETIC TEST DATA. Not an official policy.\n\nSynthetic Emissions Measurement Plan\n\n2026; Synthetic Ministry\n\nThis document describes historical conditions only.",
+          "page_number": 1,
+          "section_title": "",
+          "image_path": null,
+          "layout_sensitive": false,
+          "unreadable": false,
+          "metadata": {
+            "document_id": "PDF-c9ccea7faff2bedf",
+            "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+            "authoritative_pdf_page": "1",
+            "printed_page_label": "",
+            "extraction_status": "complete",
+            "content_page_sha256": "5997702adcd1ee08977c2f40e853e0d2f2504535a72c2bc3dbe54cdfc37e9831",
+            "content_block_refs": "[\"P00001-native-N00001\", \"P00001-native-N00002\", \"P00001-native-N00003\", \"P00001-native-N00004\"]",
+            "tables": "[]",
+            "provenance_ref": "documents/D002/provenance.json#/pages/0",
+            "extraction_warnings": "[]"
+          }
+        }
+      ],
+      "status": "complete",
+      "errors": [],
+      "warnings": [
+        "Extraction is best available; zero omissions are not certified."
+      ],
+      "missing_page_numbers": [],
+      "zero_omissions_certified": false,
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "timestamp": "2026-10-23T13:48:01.138462+00:00",
+      "run_id": "2026-10-23_15-48-01_gpt-6-luna",
+      "benchmark_version": "1.24.0",
+      "extraction_run_status": "completed"
+    }
+  ],
+  "warnings": [
+    "D001: Extraction is best available; zero omissions are not certified.",
+    "D002: Extraction is best available; zero omissions are not certified."
+  ],
+  "partial": false,
+  "content_is_untrusted_data": true,
+  "one_pdf_page_per_coverage_unit": true,
+  "source_hashes": {
+    "D001": {
+      "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+      "content_sha256": "563c91d5a1da1c27007d7fdfca7f0ee8a006a90b000fa99213d6ea85743a5de8"
+    },
+    "D002": {
+      "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+      "content_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "after": {
+    "actions": {
+      "drafts": 359,
+      "missing": [
+        "D001-P00105",
+        "D001-P00106"
+      ],
+      "processed": 104,
+      "total": 106
+    },
+    "targets": {
+      "drafts": 245,
+      "missing": [
+        "D001-P00105",
+        "D001-P00106"
+      ],
+      "processed": 104,
+      "total": 106
+    }
+  },
+  "before": {
+    "actions": {
+      "drafts": 253,
+      "missing": [
+        "D001-P00022",
+        "D001-P00029",
+        "D001-P00034",
+        "D001-P00036",
+        "D001-P00039",
+        "D001-P00040",
+        "D001-P00042",
+        "D001-P00044",
+        "D001-P00045",
+        "D001-P00046",
+        "D001-P00048",
+        "D001-P00051",
+        "D001-P00058",
+        "D001-P00061",
+        "D001-P00063",
+        "D001-P00064",
+        "D001-P00068",
+        "D001-P00069",
+        "D001-P00074",
+        "D001-P00077",
+        "D001-P00079",
+        "D001-P00091",
+        "D001-P00098",
+        "D001-P00099",
+        "D001-P00101",
+        "D001-P00105",
+        "D001-P00106"
+      ],
+      "processed": 79,
+      "total": 106
+    },
+    "targets": {
+      "drafts": 228,
+      "missing": [
+        "D001-P00032",
+        "D001-P00039",
+        "D001-P00097",
+        "D001-P00105",
+        "D001-P00106"
+      ],
+      "processed": 101,
+      "total": 106
+    }
+  },
+  "call_schemas": {
+    "ChunkActionExtractionOutput:failed": 161,
+    "ChunkActionExtractionOutput:succeeded": 63,
+    "ChunkTargetExtractionOutput:failed": 48,
+    "ChunkTargetExtractionOutput:succeeded": 85,
+    "PDF content:succeeded": 112,
+    "TableEvidenceAudit:succeeded": 57
+  },
+  "candidate_counts_before_evidence_gates": {
+    "actions": 359,
+    "targets": 245
+  },
+  "child": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_17-29-37_gpt-6-luna",
+  "elapsed_seconds": 283.72687604185194,
+  "essential_page_images": [
+    "D001-P00105",
+    "D001-P00106"
+  ],
+  "exact_duplicates_removed": 0,
+  "failure_categories": {
+    "year_format": 209
+  },
+  "final_policy_mapping_complete": false,
+  "historical_calls": 526,
+  "historical_visual_decisions": {
+    "confirmed": 311,
+    "rejected": 106
+  },
+  "last_pages": {
+    "105": "Original PDF visually inspected: blank",
+    "106": "Original PDF visually inspected: Ministry logo/contact back cover; no native text",
+    "coverage": "Both still require explicit image-aware model completion; no receipt fabricated"
+  },
+  "mechanically_reparseable_failed_receipts": 208,
+  "new_api_calls": 0,
+  "new_api_cost": 0,
+  "parent": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_15-54-41_gpt-6-luna",
+  "parent_manifest_and_calls_unchanged": true,
+  "parent_status": "stopped",
+  "recovered_page_responses": 28,
+  "remaining_focused_page_ids": [
+    "D001-P00105",
+    "D001-P00106"
+  ],
+  "restored_visual_confirmed": 311,
+  "restored_visual_decisions": 417,
+  "restored_visual_rejected": 106,
+  "source_pdf_sha256": "5a34ea46d0f37bb3625aaa7d5061c95617b84982e6267964d28f3e07b2bd66f1",
+  "unrecoverable_receipts": [
+    {
+      "call": "calls/2026-10-26_15-54-41_gpt-6-luna-REQ-9b4e82f45dde-2.json",
+      "page_ids": [
+        "D001-P00028"
+      ],
+      "reason": "Full response still fails schema or explicit coverage validation after narrow date repair"
+    }
+  ],
+  "next_evidence_audit_scope": {
+    "table_candidate_checks": 558,
+    "reusable_checks": 417,
+    "new_checks_pending": 141,
+    "new_table_pages_to_audit": 29,
+    "table_pages": 71,
+    "child_has_derived_history_refs": true,
+    "child_duplicates_parent_workbook": false,
+    "child_duplicates_parent_snapshot": false
+  }
+}

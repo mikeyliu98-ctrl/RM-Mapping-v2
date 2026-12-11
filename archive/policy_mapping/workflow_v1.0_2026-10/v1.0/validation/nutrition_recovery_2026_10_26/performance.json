@@ -1,0 +1,54 @@
+{
+  "compact_log_input_bytes": 8608,
+  "failed_request_cost": {
+    "api_calls": 209,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_accounting": "Disjoint input partition; no additive double counting",
+        "cache_write_cost": 0.04399237499999997,
+        "cached_input_cost": 0.011151030000000001,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": 6.270000000000005e-05,
+        "output_cost": 0.7171535000000001,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "status": "Estimated USD",
+        "total_estimated_cost": 0.7723596050000001,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 1467669,
+    "known_estimated_cost": 0.7723596050000001,
+    "output_tokens": 1434307,
+    "status": "Estimated USD",
+    "total_estimated_cost": 0.7723596050000001,
+    "usage_complete": true
+  },
+  "historical_cost": {
+    "api_calls": 526,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_accounting": "Disjoint input partition; no additive double counting",
+        "cache_write_cost": 0.12369762500000012,
+        "cached_input_cost": 0.025497179999999977,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": 0.2478662000000012,
+        "output_cost": 1.3064049999999998,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "status": "Estimated USD",
+        "total_estimated_cost": 1.703466005000001,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 6017961,
+    "known_estimated_cost": 1.703466005000001,
+    "output_tokens": 2612810,
+    "status": "Estimated USD",
+    "total_estimated_cost": 1.703466005000001,
+    "usage_complete": true
+  },
+  "original_request_unchanged": true,
+  "reduction_percent": 96.13,
+  "sample_table_request_input_bytes": 222591
+}

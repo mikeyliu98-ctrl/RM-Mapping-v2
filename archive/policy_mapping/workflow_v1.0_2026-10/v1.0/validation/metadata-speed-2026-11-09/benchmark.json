@@ -1,0 +1,7 @@
+{
+  "baseline": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_10-54-05_gpt-6-luna+local-auto",
+  "budget_stop_threshold_usd": 0.35,
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_11-18-51_gpt-6-luna",
+  "max_new_api_calls": 40,
+  "metadata_export": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/validation/metadata-speed-2026-11-09/offline-reconciled/Policy_Mapping_Ethiopia_v001_2026-11-09_PARTIAL.xlsx"
+}

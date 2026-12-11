@@ -1,0 +1,126 @@
+{
+  "schema_version": "policy-content-import-v1",
+  "source_id": "D002",
+  "selected_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json",
+  "source_content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json",
+  "source_file_sha256": "c1d2c66948bc3ca8ba5413a1007abb7afe9e6c95c58ac01f9a5b57c38854845b",
+  "source_content_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+  "source_snapshot_file": "selected-assembled.json",
+  "content_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+  "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+  "missing_source_pages": [],
+  "assets": [
+    {
+      "reference": "source.pdf",
+      "sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "D002-P00001",
+      "pdf_page_number": 1,
+      "printed_page_label": null,
+      "status": "complete",
+      "content_page_sha256": "5997702adcd1ee08977c2f40e853e0d2f2504535a72c2bc3dbe54cdfc37e9831",
+      "page_text_sha256": "d48a2b54593e0e5eaec63cec8f43961badf18e5e063bec0cd597ed0cf5d6ae0d",
+      "warnings": [],
+      "diagnostics": {
+        "blocking_diagnostics": [],
+        "content_checks_passed": true,
+        "warnings": []
+      },
+      "blocks": [
+        {
+          "block_id": "P00001-native-N00001",
+          "block_sha256": "83dcfb2b703cabb71a81ea150d432bb68901370f1556079c0082ec8d239ee84d",
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "block_type": "header",
+          "text_start": 0,
+          "text_end": 44,
+          "extraction_method": "native_text",
+          "bbox": {
+            "x0": 40.0,
+            "y0": 40.000022888183594,
+            "x1": 294.06396484375,
+            "y1": 56.4880256652832
+          },
+          "source_region_ids": [
+            "N00001"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        },
+        {
+          "block_id": "P00001-native-N00002",
+          "block_sha256": "0e2baa1135d5dbe9b6b7f0cc1e5f5101039f5af577ab46ef6d44cee3493f10cc",
+          "pdf_page_number": 1,
+          "reading_order": 1,
+          "block_type": "header",
+          "text_start": 46,
+          "text_end": 82,
+          "extraction_method": "native_text",
+          "bbox": {
+            "x0": 40.0,
+            "y0": 57.724571228027344,
+            "x1": 251.4039764404297,
+            "y1": 74.21257019042969
+          },
+          "source_region_ids": [
+            "N00002"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        },
+        {
+          "block_id": "P00001-native-N00003",
+          "block_sha256": "e9d53986cc7de029e80a596a515188c2134f16636e746ce3afbf05cee67a213d",
+          "pdf_page_number": 1,
+          "reading_order": 2,
+          "block_type": "paragraph",
+          "text_start": 84,
+          "text_end": 108,
+          "extraction_method": "native_text",
+          "bbox": {
+            "x0": 40.0,
+            "y0": 75.44918060302734,
+            "x1": 167.37998962402344,
+            "y1": 91.93717956542969
+          },
+          "source_region_ids": [
+            "N00003"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        },
+        {
+          "block_id": "P00001-native-N00004",
+          "block_sha256": "fc4371e8960ab33a66d9912d5a94e32b392621ce7e10d2b1de7f820b410de6ee",
+          "pdf_page_number": 1,
+          "reading_order": 3,
+          "block_type": "paragraph",
+          "text_start": 110,
+          "text_end": 161,
+          "extraction_method": "native_text",
+          "bbox": {
+            "x0": 40.0,
+            "y0": 93.17378997802734,
+            "x1": 310.095947265625,
+            "y1": 109.66178894042969
+          },
+          "source_region_ids": [
+            "N00004"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        }
+      ]
+    }
+  ],
+  "page_text_is_transport_view": true,
+  "policy_interpretation_performed": false
+}

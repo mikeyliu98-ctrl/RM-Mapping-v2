@@ -1,0 +1,131 @@
+{
+  "schema_version": "pdf-content-v1",
+  "document_id": "PDF-fixture",
+  "filename": "Official Plan.pdf",
+  "pdf_sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+  "total_pdf_pages": 2,
+  "bbox_coordinate_system": "PDF points",
+  "pages": [
+    {
+      "schema_version": "pdf-content-v1",
+      "pdf_page_number": 1,
+      "printed_page_label": "iv",
+      "status": "complete",
+      "blocks": [
+        {
+          "block_id": "B1",
+          "pdf_page_number": 1,
+          "block_type": "paragraph",
+          "reading_order": 0,
+          "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+          "heading_level": null,
+          "list_items": [],
+          "bbox": null,
+          "source_region_ids": [
+            "B1-native"
+          ],
+          "extraction_method": "mixed",
+          "uncertainty_notes": [],
+          "source_image_ref": null,
+          "visual_extraction_notes": null,
+          "estimated_chart_values": [],
+          "table": null
+        }
+      ],
+      "uncertainty_notes": []
+    },
+    {
+      "schema_version": "pdf-content-v1",
+      "pdf_page_number": 2,
+      "printed_page_label": "iv",
+      "status": "complete",
+      "blocks": [
+        {
+          "block_id": "B2",
+          "pdf_page_number": 2,
+          "block_type": "paragraph",
+          "reading_order": 0,
+          "text": "The Ministry commits to measurement coverage targets.",
+          "heading_level": null,
+          "list_items": [],
+          "bbox": null,
+          "source_region_ids": [
+            "B2-native"
+          ],
+          "extraction_method": "mixed",
+          "uncertainty_notes": [],
+          "source_image_ref": null,
+          "visual_extraction_notes": null,
+          "estimated_chart_values": [],
+          "table": null
+        },
+        {
+          "block_id": "TABLE",
+          "pdf_page_number": 2,
+          "block_type": "table",
+          "reading_order": 1,
+          "text": "",
+          "heading_level": null,
+          "list_items": [],
+          "bbox": null,
+          "source_region_ids": [
+            "TABLE-native"
+          ],
+          "extraction_method": "mixed",
+          "uncertainty_notes": [],
+          "source_image_ref": null,
+          "visual_extraction_notes": null,
+          "estimated_chart_values": [],
+          "table": {
+            "row_count": 2,
+            "column_count": 2,
+            "uncertainty_notes": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "text": "Indicator",
+                "row_span": 1,
+                "column_span": 1,
+                "is_header": true,
+                "bbox": null,
+                "uncertainty_notes": []
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "text": "2025/6 plan",
+                "row_span": 1,
+                "column_span": 1,
+                "is_header": true,
+                "bbox": null,
+                "uncertainty_notes": []
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "text": "Measurement coverage",
+                "row_span": 1,
+                "column_span": 1,
+                "is_header": false,
+                "bbox": null,
+                "uncertainty_notes": []
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "text": "177 percent",
+                "row_span": 1,
+                "column_span": 1,
+                "is_header": false,
+                "bbox": null,
+                "uncertainty_notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "uncertainty_notes": []
+    }
+  ]
+}

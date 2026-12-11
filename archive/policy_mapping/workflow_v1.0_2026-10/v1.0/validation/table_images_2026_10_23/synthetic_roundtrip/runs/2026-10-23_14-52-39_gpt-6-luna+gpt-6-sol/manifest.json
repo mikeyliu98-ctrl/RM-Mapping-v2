@@ -1,0 +1,373 @@
+{
+  "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+  "country": "Synthetic Country",
+  "created_at": "2026-10-23T12:52:39.417110+00:00",
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol",
+  "documents": [
+    {
+      "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+      "content_sha256": "04c7a830dd5ecdd54c5479b2c5edc2fc0ec7466f10ef2686092e5d6fc4658b28",
+      "document_id": "PDF-fixture",
+      "errors": [],
+      "filename": "Official Plan.pdf",
+      "missing_page_numbers": [],
+      "model": "unrecorded",
+      "pdf_sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+      "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/inputs/documents/D001/provenance.json",
+      "provider": "unrecorded",
+      "source_content_sha256": "04c7a830dd5ecdd54c5479b2c5edc2fc0ec7466f10ef2686092e5d6fc4658b28",
+      "source_id": "D001",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+      "status": "complete",
+      "timestamp": "",
+      "total_pdf_pages": 2,
+      "units": [
+        {
+          "image_path": null,
+          "layout_sensitive": false,
+          "locator": "PDF p. 1; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "1",
+            "content_block_refs": "[\"B1\"]",
+            "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/0",
+            "tables": "[]"
+          },
+          "page_number": 1,
+          "section_title": "",
+          "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+          "unit_id": "D001-P00001",
+          "unreadable": false
+        },
+        {
+          "image_path": null,
+          "layout_sensitive": true,
+          "locator": "PDF p. 2; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "2",
+            "content_block_refs": "[\"B2\", \"TABLE\"]",
+            "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/1",
+            "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+          },
+          "page_number": 2,
+          "section_title": "",
+          "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+          "unit_id": "D001-P00002",
+          "unreadable": false
+        }
+      ],
+      "warnings": [
+        "Extraction is best available; zero omissions are not certified."
+      ],
+      "zero_omissions_certified": false
+    }
+  ],
+  "frozen_files": {
+    "configuration.json": "4452d17f514c506532f5f6f5ba661e9f4d9a875c5df923271ebba450fb43f876",
+    "inputs/documents/D001/assembled.json": "b477026f45c5b63a76a6e8184b79cf9be7b1686fac02b5dfade8b9962a07acb8",
+    "inputs/documents/D001/provenance.json": "ea3ec113b219d2b693b0edf1b1bdd46aae20a76a28f2525415fb747aee853713",
+    "inputs/documents/D001/selected-assembled.json": "b477026f45c5b63a76a6e8184b79cf9be7b1686fac02b5dfade8b9962a07acb8",
+    "inputs/documents/D001/source.pdf": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+    "inputs/imported.json": "db3e392ca00da2cb9a9e770508111669ca4fe9fdd2342f0924d61946887d3a9f",
+    "profile/action_extraction.txt": "04d3d45422e2721873b6d1ac3c0d81e716c77ea9a9ae1389ddf164558820451f",
+    "profile/action_matching.txt": "7d09b2114a40536d3757c4a1cc1f98c11c574a6150d2fa4c5f64843b9c8cbc50",
+    "profile/adversarial_validation.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7",
+    "profile/extraction_validation.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7",
+    "profile/mapping_validation.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7",
+    "profile/methodology.txt": "3d7886b4da179c3f0e8825dccf4ba5cbda61725e202a4f69e53f0879091ace4a",
+    "profile/omission_audit.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7",
+    "profile/profile.json": "985366727b3d05c7e11c788a67c94e26b39806cd8b1c09d557a98dbddab606bc",
+    "profile/roadmap_actions.json": "c2c5574ffd4b375e24acef4a9ee5b229fb92b1105b6ce993e97022cd1052b56e",
+    "profile/sources/knowledge/roadmap_actions.json": "c2c5574ffd4b375e24acef4a9ee5b229fb92b1105b6ce993e97022cd1052b56e",
+    "profile/sources/prompts/rules/agent_1_action_extraction_v2.6.txt": "04d3d45422e2721873b6d1ac3c0d81e716c77ea9a9ae1389ddf164558820451f",
+    "profile/sources/prompts/rules/agent_2_target_extraction_v2.6.txt": "fb04b32b1b0c084e2f33dc08d0ea6b81806dc6a6a7611ae023cfed46b36b2de0",
+    "profile/sources/prompts/rules/agent_3_action_matching_v2.6.txt": "7d09b2114a40536d3757c4a1cc1f98c11c574a6150d2fa4c5f64843b9c8cbc50",
+    "profile/sources/prompts/rules/agent_4_target_matching_v2.6.txt": "b18587f511d38407522b60e5ba9e8df0e9dfefc89f17443fd64bd4585896a731",
+    "profile/sources/prompts/rules/agent_5_adversarial_validation_v2.6.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7",
+    "profile/sources/source_knowledge/FAO_Global_Roadmap_AI_Agent_Policy_Mapping_Tool_Methodological_Note_v2.1.docx": "8a87642c1c021a908316f1c0b4fa65b3dfa2a6f1091465198e3e327a44495940",
+    "profile/sources/source_knowledge/Roadmap_Actions_with_Matching_Criteria.xlsx": "acd9ba9c4a27c56dcb755cd01764e755c80797543f6ef73277e70cbc2d18e083",
+    "profile/sources/source_knowledge/policy_mapping_rules_v2.6_agent_1_action_extraction_HUMAN_READABLE.docx": "60f27e5775e7557c690c4e8a59e3d18251bf16a6b6e41c6c4d790d879690262a",
+    "profile/sources/source_knowledge/policy_mapping_rules_v2.6_agent_2_target_extraction_HUMAN_READABLE.docx": "e999e7bd6c32c52e60b69733928a015d0e72d2c82911ceb851a4822b4f169c36",
+    "profile/sources/source_knowledge/policy_mapping_rules_v2.6_agent_3_action_matching_HUMAN_READABLE.docx": "03a54ad7effb7e92a37d0f3c5e4977e4f1f9495c16fc139d3f1542a1c09cd5bb",
+    "profile/sources/source_knowledge/policy_mapping_rules_v2.6_agent_4_target_matching_HUMAN_READABLE.docx": "8ad389786b81cc3e8588247b4daca554dd3699adc6e28b7e69d0d67c3cb94077",
+    "profile/sources/source_knowledge/policy_mapping_rules_v2.6_agent_5_adversarial_validation_HUMAN_READABLE.docx": "33bc8287b64ac3928cef5f7f9d86645ade07d37f1e2f88ffcf6e4f12b90e74f4",
+    "profile/sources/specification/methodological_note_v2.1.txt": "3d7886b4da179c3f0e8825dccf4ba5cbda61725e202a4f69e53f0879091ace4a",
+    "profile/target_extraction.txt": "fb04b32b1b0c084e2f33dc08d0ea6b81806dc6a6a7611ae023cfed46b36b2de0",
+    "profile/target_matching.txt": "b18587f511d38407522b60e5ba9e8df0e9dfefc89f17443fd64bd4585896a731",
+    "profile/zero_row_challenge.txt": "fd23b5e7da3f5129e9f9c3435d32bf8e361811378601631671f5daaab416bbb7"
+  },
+  "job_completed_at": "2026-10-23T12:52:41.850716+00:00",
+  "job_started_at": "2026-10-23T12:52:39.473997+00:00",
+  "last_error": "",
+  "run_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol",
+  "schema_version": "policy-workflow-v1",
+  "settings": {
+    "agents": {
+      "agent1": {
+        "attempts": 2,
+        "max_output_tokens": 32000,
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "low",
+        "timeout_seconds": 600.0
+      },
+      "agent2": {
+        "attempts": 2,
+        "max_output_tokens": 32000,
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "low",
+        "timeout_seconds": 600.0
+      },
+      "agent3": {
+        "attempts": 2,
+        "max_output_tokens": 32000,
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "low",
+        "timeout_seconds": 600.0
+      },
+      "agent4": {
+        "attempts": 2,
+        "max_output_tokens": 32000,
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "low",
+        "timeout_seconds": 600.0
+      },
+      "agent5": {
+        "attempts": 2,
+        "max_output_tokens": 32000,
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "high",
+        "timeout_seconds": 600.0
+      }
+    },
+    "budget_usd": null,
+    "include_images": false,
+    "max_api_calls": 5000,
+    "profile": "production_v2_6",
+    "table_reader": {
+      "attempts": 2,
+      "enabled": true,
+      "max_output_tokens": 32000,
+      "model": "gpt-6-sol",
+      "provider": "openai",
+      "reasoning_effort": "high",
+      "timeout_seconds": 600.0
+    }
+  },
+  "stages": {
+    "actions": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:39.793920+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/actions/attempt-0001",
+          "duration_seconds": 0.30804591602645814,
+          "input_sha256": "62952cde88070c0d825569e8ba3a1cd5fd4d4c8c03c37b2c62c723eebebff6f6",
+          "output_sha256": "24dab9bce03088650a8a1b675d698dd369dec1e4489601d659b332a7c17398b4",
+          "started_at": "2026-10-23T12:52:39.476177+00:00",
+          "status": "completed",
+          "summary": {
+            "completed": 1,
+            "documents": 1,
+            "failed": 0,
+            "partial": 0
+          },
+          "upstream": {
+            "import": "b17ee0e5e7bdf2d875efed95fc7269bc7fb8ad110e4f4adcee4a174b9df744bd"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/actions/attempt-0001/output.json",
+      "output_sha256": "24dab9bce03088650a8a1b675d698dd369dec1e4489601d659b332a7c17398b4",
+      "status": "completed"
+    },
+    "closure": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:40.345736+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/closure/attempt-0001",
+          "duration_seconds": 0.050790709094144404,
+          "input_sha256": "7d91f5418de53b4a5b174b7073b7b94506cfd2a94fca53df35e7afab2b5f09a7",
+          "output_sha256": "860ba2da42df7827fb6760f5ff43af073435720fd8736c3c32fa010c2a5f89c8",
+          "started_at": "2026-10-23T12:52:40.281259+00:00",
+          "status": "completed",
+          "summary": {
+            "completed": 1,
+            "documents": 1,
+            "failed": 0,
+            "partial": 0
+          },
+          "upstream": {
+            "mapping": "f77074fd7dbf716d2f7d9d95edb960de026f344d420fa810a63ea00c0a011093"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/closure/attempt-0001/output.json",
+      "output_sha256": "860ba2da42df7827fb6760f5ff43af073435720fd8736c3c32fa010c2a5f89c8",
+      "status": "completed"
+    },
+    "evidence": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:39.951611+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/evidence/attempt-0001",
+          "duration_seconds": 0.03587999998126179,
+          "input_sha256": "39adacdf985b5faee307a7c087b936c23d8f9a9e2ede943a12317afcf3b07e87",
+          "output_sha256": "3e6535019dfbfedc4422f284df6b52d1df6f004cb346e94534adf2e28b3ed45a",
+          "started_at": "2026-10-23T12:52:39.904372+00:00",
+          "status": "completed",
+          "summary": {
+            "completed": 1,
+            "documents": 1,
+            "failed": 0,
+            "partial": 0
+          },
+          "upstream": {
+            "actions": "24dab9bce03088650a8a1b675d698dd369dec1e4489601d659b332a7c17398b4",
+            "targets": "fa3d3db40a0b7ed32487f248932fa41cfb3eef95df09f0100a0c5553c4a5c5af"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/evidence/attempt-0001/output.json",
+      "output_sha256": "3e6535019dfbfedc4422f284df6b52d1df6f004cb346e94534adf2e28b3ed45a",
+      "status": "completed"
+    },
+    "export": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:41.563284+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001",
+          "duration_seconds": 1.0818584579974413,
+          "input_sha256": "3167b6dbaad67b928b62415c3e8463140405fadc4109ae1da8b74eda6886c704",
+          "output_sha256": "f0126169e10902d8c89f7762dbcb92bac8de79a6c3d982def6e95bfb220e8982",
+          "started_at": "2026-10-23T12:52:40.466358+00:00",
+          "status": "completed_with_warnings",
+          "summary": {
+            "included_original_or_distinct": 1,
+            "included_reaffirmation_or_continuity": 0,
+            "policy_actions_rows": 1,
+            "policy_targets_rows": 2,
+            "reviewed_zero_rows": 0,
+            "total_policy_documents": 1,
+            "unreadable_or_unresolved": 0
+          },
+          "upstream": {
+            "closure": "860ba2da42df7827fb6760f5ff43af073435720fd8736c3c32fa010c2a5f89c8"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/output.json",
+      "output_sha256": "f0126169e10902d8c89f7762dbcb92bac8de79a6c3d982def6e95bfb220e8982",
+      "status": "completed_with_warnings"
+    },
+    "import": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:39.437642+00:00",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001",
+          "output_sha256": "b17ee0e5e7bdf2d875efed95fc7269bc7fb8ad110e4f4adcee4a174b9df744bd",
+          "status": "completed_with_warnings"
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001/output.json",
+      "output_sha256": "b17ee0e5e7bdf2d875efed95fc7269bc7fb8ad110e4f4adcee4a174b9df744bd",
+      "status": "completed_with_warnings"
+    },
+    "mapping": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:40.166817+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/mapping/attempt-0001",
+          "duration_seconds": 0.16206975001841784,
+          "input_sha256": "091d28004ed784654d6d87985e344febc94e9c979f8e1103aa84844028b50a98",
+          "output_sha256": "f77074fd7dbf716d2f7d9d95edb960de026f344d420fa810a63ea00c0a011093",
+          "started_at": "2026-10-23T12:52:39.992379+00:00",
+          "status": "completed",
+          "summary": {
+            "completed": 1,
+            "documents": 1,
+            "failed": 0,
+            "partial": 0
+          },
+          "upstream": {
+            "evidence": "3e6535019dfbfedc4422f284df6b52d1df6f004cb346e94534adf2e28b3ed45a"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/mapping/attempt-0001/output.json",
+      "output_sha256": "f77074fd7dbf716d2f7d9d95edb960de026f344d420fa810a63ea00c0a011093",
+      "status": "completed"
+    },
+    "targets": {
+      "attempts": [
+        {
+          "attempt": 1,
+          "completed_at": "2026-10-23T12:52:39.872574+00:00",
+          "configuration_sha256": "e1db04b390de4a4022f1eda00944815d7415ef3bcf3563228938221221c516ff",
+          "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/targets/attempt-0001",
+          "duration_seconds": 0.04308887501247227,
+          "input_sha256": "d2601576efe7a5efc0a5413ffc4fc628f9fcedea690a9ac341c1d685d73e0ff1",
+          "output_sha256": "fa3d3db40a0b7ed32487f248932fa41cfb3eef95df09f0100a0c5553c4a5c5af",
+          "started_at": "2026-10-23T12:52:39.818666+00:00",
+          "status": "completed",
+          "summary": {
+            "completed": 1,
+            "documents": 1,
+            "failed": 0,
+            "partial": 0
+          },
+          "upstream": {
+            "import": "b17ee0e5e7bdf2d875efed95fc7269bc7fb8ad110e4f4adcee4a174b9df744bd"
+          }
+        }
+      ],
+      "current_attempt": 1,
+      "last_error": "",
+      "output_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol/stages/targets/attempt-0001/output.json",
+      "output_sha256": "fa3d3db40a0b7ed32487f248932fa41cfb3eef95df09f0100a0c5553c4a5c5af",
+      "status": "completed"
+    }
+  },
+  "status": "completed_with_warnings",
+  "updated_at": "2026-10-23T12:52:41.850722+00:00",
+  "warnings": [
+    "D001: Extraction is best available; zero omissions are not certified."
+  ]
+}

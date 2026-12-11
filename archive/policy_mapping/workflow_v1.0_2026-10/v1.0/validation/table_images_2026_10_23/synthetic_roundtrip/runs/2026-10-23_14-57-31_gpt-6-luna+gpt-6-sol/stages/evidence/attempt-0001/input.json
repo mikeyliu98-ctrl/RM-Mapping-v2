@@ -1,0 +1,792 @@
+{
+  "documents": [
+    {
+      "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+      "content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+      "document_id": "PDF-fixture",
+      "errors": [],
+      "filename": "Official Plan.pdf",
+      "missing_page_numbers": [],
+      "model": "unrecorded",
+      "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+      "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/provenance.json",
+      "provider": "unrecorded",
+      "source_content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+      "source_id": "D001",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+      "status": "complete",
+      "timestamp": "",
+      "total_pdf_pages": 2,
+      "units": [
+        {
+          "image_path": null,
+          "layout_sensitive": false,
+          "locator": "PDF p. 1; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "1",
+            "content_block_refs": "[\"B1\"]",
+            "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/0",
+            "tables": "[]"
+          },
+          "page_number": 1,
+          "section_title": "",
+          "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+          "unit_id": "D001-P00001",
+          "unreadable": false
+        },
+        {
+          "image_path": null,
+          "layout_sensitive": true,
+          "locator": "PDF p. 2; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "2",
+            "content_block_refs": "[\"B2\", \"TABLE\"]",
+            "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/1",
+            "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+          },
+          "page_number": 2,
+          "section_title": "",
+          "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+          "unit_id": "D001-P00002",
+          "unreadable": false
+        }
+      ],
+      "warnings": [
+        "Extraction is best available; zero omissions are not certified."
+      ],
+      "zero_omissions_certified": false
+    }
+  ],
+  "previous": {
+    "actions": {
+      "documents": [
+        {
+          "chunk_audit": [
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0001",
+              "context_unit_ids": [
+                "D001-P00002"
+              ],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00001"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_1_action_extraction",
+              "status": "complete"
+            },
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0002",
+              "context_unit_ids": [
+                "D001-P00001"
+              ],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00002"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_1_action_extraction",
+              "status": "complete"
+            }
+          ],
+          "errors": [],
+          "expected_page_ids": [
+            "D001-P00001",
+            "D001-P00002"
+          ],
+          "filename": "Official Plan.pdf",
+          "outputs": [
+            {
+              "chunk": {
+                "chunk_id": "D001-C0001",
+                "context_after_ids": [
+                  "D001-P00002"
+                ],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D001-P00001"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              "completion_status": "COMPLETE",
+              "output": {
+                "actions": [
+                  {
+                    "atomic_measure": "farm-level emissions measurement system",
+                    "audit_notes": "",
+                    "candidate_status": "Pending",
+                    "document_context_page_ids": [],
+                    "domain": "Data",
+                    "evidence_quote": "The Ministry shall establish farm-level emissions measurement.",
+                    "extraction_explanation": "",
+                    "instrument_type": "Data system",
+                    "numeric_target_present": false,
+                    "page_or_section": "PDF p. 1; printed p. iv",
+                    "policy_action": "Establish farm-level emissions measurement",
+                    "policy_document": "Synthetic Emissions Measurement Plan",
+                    "publisher": "Synthetic Ministry",
+                    "semantic_relation": null,
+                    "source_language": "",
+                    "source_term": "",
+                    "source_unit_ids": [
+                      "D001-P00001"
+                    ],
+                    "terminology_check_required": false,
+                    "terminology_note": "",
+                    "terminology_reference": "",
+                    "year": "2026"
+                  }
+                ],
+                "completion": {
+                  "assigned_page_ids": [
+                    "D001-P00001"
+                  ],
+                  "chunk_id": "D001-C0001",
+                  "completion_status": "COMPLETE",
+                  "failed_or_unresolved_page_ids": [],
+                  "processed_page_ids": [
+                    "D001-P00001"
+                  ]
+                },
+                "rejected_candidates": []
+              }
+            },
+            {
+              "chunk": {
+                "chunk_id": "D001-C0002",
+                "context_after_ids": [],
+                "context_before_ids": [
+                  "D001-P00001"
+                ],
+                "primary_unit_ids": [
+                  "D001-P00002"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              "completion_status": "COMPLETE",
+              "output": {
+                "actions": [],
+                "completion": {
+                  "assigned_page_ids": [
+                    "D001-P00002"
+                  ],
+                  "chunk_id": "D001-C0002",
+                  "completion_status": "COMPLETE",
+                  "failed_or_unresolved_page_ids": [],
+                  "processed_page_ids": [
+                    "D001-P00002"
+                  ]
+                },
+                "rejected_candidates": []
+              }
+            }
+          ],
+          "processed_page_ids": [
+            "D001-P00001",
+            "D001-P00002"
+          ],
+          "runtime": {
+            "authoritative_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+            "chunks": [
+              {
+                "chunk_id": "D001-C0001",
+                "context_after_ids": [
+                  "D001-P00002"
+                ],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D001-P00001"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              {
+                "chunk_id": "D001-C0002",
+                "context_after_ids": [],
+                "context_before_ids": [
+                  "D001-P00001"
+                ],
+                "primary_unit_ids": [
+                  "D001-P00002"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              }
+            ],
+            "reader_notes": [
+              "Imported frozen PDF content; no PDF re-extraction was performed."
+            ],
+            "record": {
+              "accessibility_status": "Accessible",
+              "action_coverage_complete": false,
+              "action_processed_page_ids": [],
+              "actions_accepted": 0,
+              "actions_found": 0,
+              "actions_rejected": 0,
+              "authoritative_pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+              "candidate_adjudication_complete": false,
+              "candidate_search_complete": false,
+              "complete_official_title": "Official Plan.pdf",
+              "country": "Synthetic Country",
+              "current_review_state": "Queued",
+              "duplicate_of_source_id": null,
+              "exact_uploaded_filename": "Official Plan.pdf",
+              "expected_page_ids": [
+                "D001-P00001",
+                "D001-P00002"
+              ],
+              "failure_reason": "",
+              "file_identifier": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+              "file_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+              "final_disposition": null,
+              "legal_status": "",
+              "normalized_text_sha256": "617697ce7410aaca1529cf414283de40b72b0ba0d0b95038c86cefc75d049719",
+              "official_status": "",
+              "omission_audit_complete": false,
+              "omission_audit_passes": 0,
+              "publisher": "",
+              "source_id": "D001",
+              "state_history": [],
+              "target_coverage_complete": false,
+              "target_processed_page_ids": [],
+              "targets_accepted": 0,
+              "targets_found": 0,
+              "targets_rejected": 0,
+              "total_pdf_pages": 2,
+              "year": "",
+              "zero_row_challenge_complete": false
+            },
+            "review": {
+              "accessibility_status": "Accessible",
+              "action_candidates_accepted": 0,
+              "action_candidates_found": 0,
+              "action_candidates_rejected": 0,
+              "action_processed_page_ids": [],
+              "complete_official_title": "Official Plan.pdf",
+              "current_review_state": "Queued",
+              "exact_filename": "Official Plan.pdf",
+              "expected_page_ids": [
+                "D001-P00001",
+                "D001-P00002"
+              ],
+              "final_document_disposition": null,
+              "omission_audit_summary": "",
+              "publication_or_adoption_year": "",
+              "publisher": "",
+              "rejection_records": [],
+              "source_id": "D001",
+              "target_candidates_accepted": 0,
+              "target_candidates_found": 0,
+              "target_candidates_rejected": 0,
+              "target_processed_page_ids": [],
+              "total_pdf_pages": 2,
+              "zero_row_challenge_summary": ""
+            },
+            "source_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+            "units": [
+              {
+                "image_path": null,
+                "layout_sensitive": false,
+                "locator": "PDF p. 1; printed p. iv",
+                "metadata": {
+                  "authoritative_pdf_page": "1",
+                  "content_block_refs": "[\"B1\"]",
+                  "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+                  "document_id": "PDF-fixture",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                  "printed_page_label": "iv",
+                  "provenance_ref": "documents/D001/provenance.json#/pages/0",
+                  "tables": "[]"
+                },
+                "page_number": 1,
+                "section_title": "",
+                "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+                "unit_id": "D001-P00001",
+                "unreadable": false
+              },
+              {
+                "image_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/prepared_images/D001/page-00002.png",
+                "layout_sensitive": true,
+                "locator": "PDF p. 2; printed p. iv",
+                "metadata": {
+                  "authoritative_pdf_page": "2",
+                  "content_block_refs": "[\"B2\", \"TABLE\"]",
+                  "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+                  "document_id": "PDF-fixture",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                  "printed_page_label": "iv",
+                  "provenance_ref": "documents/D001/provenance.json#/pages/1",
+                  "source_image_preparation": "local_render_of_frozen_original_pdf; no OCR",
+                  "table_image_primary": "true",
+                  "table_image_sha256": "6a8de4c4fe5a4354e6ba512d77e5b3adcfb9f0b7564e2b3b75c3ea5867bfb1bf",
+                  "table_image_source": "verified_frozen_pdf",
+                  "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+                },
+                "page_number": 2,
+                "section_title": "",
+                "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+                "unit_id": "D001-P00002",
+                "unreadable": false
+              }
+            ]
+          },
+          "source_id": "D001",
+          "status": "complete",
+          "upstream_content_partial": false
+        }
+      ],
+      "partial": false,
+      "schema_version": "policy-mapping-stage-bridge-v1",
+      "stage": "actions",
+      "summary": {
+        "completed": 1,
+        "documents": 1,
+        "failed": 0,
+        "partial": 0
+      }
+    },
+    "import": {
+      "content_is_untrusted_data": true,
+      "created_at": "2026-10-23T12:57:31.088850+00:00",
+      "documents": [
+        {
+          "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+          "content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+          "document_id": "PDF-fixture",
+          "errors": [],
+          "filename": "Official Plan.pdf",
+          "missing_page_numbers": [],
+          "model": "unrecorded",
+          "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+          "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/provenance.json",
+          "provider": "unrecorded",
+          "source_content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+          "source_id": "D001",
+          "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+          "status": "complete",
+          "timestamp": "",
+          "total_pdf_pages": 2,
+          "units": [
+            {
+              "image_path": null,
+              "layout_sensitive": false,
+              "locator": "PDF p. 1; printed p. iv",
+              "metadata": {
+                "authoritative_pdf_page": "1",
+                "content_block_refs": "[\"B1\"]",
+                "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+                "document_id": "PDF-fixture",
+                "extraction_status": "complete",
+                "extraction_warnings": "[]",
+                "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                "printed_page_label": "iv",
+                "provenance_ref": "documents/D001/provenance.json#/pages/0",
+                "tables": "[]"
+              },
+              "page_number": 1,
+              "section_title": "",
+              "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+              "unit_id": "D001-P00001",
+              "unreadable": false
+            },
+            {
+              "image_path": null,
+              "layout_sensitive": true,
+              "locator": "PDF p. 2; printed p. iv",
+              "metadata": {
+                "authoritative_pdf_page": "2",
+                "content_block_refs": "[\"B2\", \"TABLE\"]",
+                "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+                "document_id": "PDF-fixture",
+                "extraction_status": "complete",
+                "extraction_warnings": "[]",
+                "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                "printed_page_label": "iv",
+                "provenance_ref": "documents/D001/provenance.json#/pages/1",
+                "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+              },
+              "page_number": 2,
+              "section_title": "",
+              "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+              "unit_id": "D001-P00002",
+              "unreadable": false
+            }
+          ],
+          "warnings": [
+            "Extraction is best available; zero omissions are not certified."
+          ],
+          "zero_omissions_certified": false
+        }
+      ],
+      "one_pdf_page_per_coverage_unit": true,
+      "partial": false,
+      "schema_version": "policy-content-import-v1",
+      "source_hashes": {
+        "D001": {
+          "content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+          "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e"
+        }
+      },
+      "warnings": [
+        "D001: Extraction is best available; zero omissions are not certified."
+      ]
+    },
+    "targets": {
+      "documents": [
+        {
+          "chunk_audit": [
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0001",
+              "context_unit_ids": [
+                "D001-P00002"
+              ],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00001"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_2_target_extraction",
+              "status": "complete"
+            },
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0002",
+              "context_unit_ids": [
+                "D001-P00001"
+              ],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00002"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_2_target_extraction",
+              "status": "complete"
+            }
+          ],
+          "errors": [],
+          "expected_page_ids": [
+            "D001-P00001",
+            "D001-P00002"
+          ],
+          "filename": "Official Plan.pdf",
+          "outputs": [
+            {
+              "chunk": {
+                "chunk_id": "D001-C0001",
+                "context_after_ids": [
+                  "D001-P00002"
+                ],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D001-P00001"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              "completion_status": "COMPLETE",
+              "output": {
+                "completion": {
+                  "assigned_page_ids": [
+                    "D001-P00001"
+                  ],
+                  "chunk_id": "D001-C0001",
+                  "completion_status": "COMPLETE",
+                  "failed_or_unresolved_page_ids": [],
+                  "processed_page_ids": [
+                    "D001-P00001"
+                  ]
+                },
+                "rejected_candidates": [],
+                "targets": [
+                  {
+                    "atomic_measure": "measurement coverage endpoint",
+                    "audit_notes": "",
+                    "baseline_value": null,
+                    "baseline_year": null,
+                    "beneficiary_or_coverage": "",
+                    "by_when": "2030",
+                    "candidate_status": "Pending",
+                    "document_context_page_ids": [],
+                    "domain": "Data",
+                    "evidence_quote": "Increase measurement coverage to 30 percent by 2030.",
+                    "extraction_explanation": "",
+                    "page_or_section": "PDF p. 1; printed p. iv",
+                    "policy_document": "Synthetic Emissions Measurement Plan",
+                    "publisher": "Synthetic Ministry",
+                    "semantic_relation": null,
+                    "source_language": "",
+                    "source_term": "",
+                    "source_unit_ids": [
+                      "D001-P00001"
+                    ],
+                    "target": "Increase measurement coverage to 30 percent",
+                    "target_context": "Absolute increase target value",
+                    "target_description": "Increase measurement coverage",
+                    "target_numeric_value": 30.0,
+                    "terminology_check_required": false,
+                    "terminology_note": "",
+                    "terminology_reference": "",
+                    "units": "percent",
+                    "year": "2026"
+                  }
+                ]
+              }
+            },
+            {
+              "chunk": {
+                "chunk_id": "D001-C0002",
+                "context_after_ids": [],
+                "context_before_ids": [
+                  "D001-P00001"
+                ],
+                "primary_unit_ids": [
+                  "D001-P00002"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              "completion_status": "COMPLETE",
+              "output": {
+                "completion": {
+                  "assigned_page_ids": [
+                    "D001-P00002"
+                  ],
+                  "chunk_id": "D001-C0002",
+                  "completion_status": "COMPLETE",
+                  "failed_or_unresolved_page_ids": [],
+                  "processed_page_ids": [
+                    "D001-P00002"
+                  ]
+                },
+                "rejected_candidates": [],
+                "targets": [
+                  {
+                    "atomic_measure": "measurement coverage endpoint",
+                    "audit_notes": "",
+                    "baseline_value": null,
+                    "baseline_year": null,
+                    "beneficiary_or_coverage": "",
+                    "by_when": "2025/2026",
+                    "candidate_status": "Pending",
+                    "document_context_page_ids": [],
+                    "domain": "Data",
+                    "evidence_quote": "Measurement coverage | 17.7 percent | 2025/6 plan",
+                    "extraction_explanation": "",
+                    "page_or_section": "PDF p. 2; printed p. iv; table TABLE, measurement row, plan column",
+                    "policy_document": "",
+                    "publisher": "",
+                    "semantic_relation": null,
+                    "source_language": "",
+                    "source_term": "",
+                    "source_unit_ids": [
+                      "D001-P00002"
+                    ],
+                    "target": "Increase coverage to 17.7 percent",
+                    "target_context": "Absolute increase target value",
+                    "target_description": "Increase measurement coverage",
+                    "target_numeric_value": 17.7,
+                    "terminology_check_required": false,
+                    "terminology_note": "",
+                    "terminology_reference": "",
+                    "units": "percent",
+                    "year": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "processed_page_ids": [
+            "D001-P00001",
+            "D001-P00002"
+          ],
+          "runtime": {
+            "authoritative_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+            "chunks": [
+              {
+                "chunk_id": "D001-C0001",
+                "context_after_ids": [
+                  "D001-P00002"
+                ],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D001-P00001"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              },
+              {
+                "chunk_id": "D001-C0002",
+                "context_after_ids": [],
+                "context_before_ids": [
+                  "D001-P00001"
+                ],
+                "primary_unit_ids": [
+                  "D001-P00002"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              }
+            ],
+            "reader_notes": [
+              "Imported frozen PDF content; no PDF re-extraction was performed."
+            ],
+            "record": {
+              "accessibility_status": "Accessible",
+              "action_coverage_complete": false,
+              "action_processed_page_ids": [],
+              "actions_accepted": 0,
+              "actions_found": 0,
+              "actions_rejected": 0,
+              "authoritative_pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+              "candidate_adjudication_complete": false,
+              "candidate_search_complete": false,
+              "complete_official_title": "Official Plan.pdf",
+              "country": "Synthetic Country",
+              "current_review_state": "Queued",
+              "duplicate_of_source_id": null,
+              "exact_uploaded_filename": "Official Plan.pdf",
+              "expected_page_ids": [
+                "D001-P00001",
+                "D001-P00002"
+              ],
+              "failure_reason": "",
+              "file_identifier": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+              "file_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+              "final_disposition": null,
+              "legal_status": "",
+              "normalized_text_sha256": "617697ce7410aaca1529cf414283de40b72b0ba0d0b95038c86cefc75d049719",
+              "official_status": "",
+              "omission_audit_complete": false,
+              "omission_audit_passes": 0,
+              "publisher": "",
+              "source_id": "D001",
+              "state_history": [],
+              "target_coverage_complete": false,
+              "target_processed_page_ids": [],
+              "targets_accepted": 0,
+              "targets_found": 0,
+              "targets_rejected": 0,
+              "total_pdf_pages": 2,
+              "year": "",
+              "zero_row_challenge_complete": false
+            },
+            "review": {
+              "accessibility_status": "Accessible",
+              "action_candidates_accepted": 0,
+              "action_candidates_found": 0,
+              "action_candidates_rejected": 0,
+              "action_processed_page_ids": [],
+              "complete_official_title": "Official Plan.pdf",
+              "current_review_state": "Queued",
+              "exact_filename": "Official Plan.pdf",
+              "expected_page_ids": [
+                "D001-P00001",
+                "D001-P00002"
+              ],
+              "final_document_disposition": null,
+              "omission_audit_summary": "",
+              "publication_or_adoption_year": "",
+              "publisher": "",
+              "rejection_records": [],
+              "source_id": "D001",
+              "target_candidates_accepted": 0,
+              "target_candidates_found": 0,
+              "target_candidates_rejected": 0,
+              "target_processed_page_ids": [],
+              "total_pdf_pages": 2,
+              "zero_row_challenge_summary": ""
+            },
+            "source_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+            "units": [
+              {
+                "image_path": null,
+                "layout_sensitive": false,
+                "locator": "PDF p. 1; printed p. iv",
+                "metadata": {
+                  "authoritative_pdf_page": "1",
+                  "content_block_refs": "[\"B1\"]",
+                  "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+                  "document_id": "PDF-fixture",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                  "printed_page_label": "iv",
+                  "provenance_ref": "documents/D001/provenance.json#/pages/0",
+                  "tables": "[]"
+                },
+                "page_number": 1,
+                "section_title": "",
+                "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+                "unit_id": "D001-P00001",
+                "unreadable": false
+              },
+              {
+                "image_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/prepared_images/D001/page-00002.png",
+                "layout_sensitive": true,
+                "locator": "PDF p. 2; printed p. iv",
+                "metadata": {
+                  "authoritative_pdf_page": "2",
+                  "content_block_refs": "[\"B2\", \"TABLE\"]",
+                  "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+                  "document_id": "PDF-fixture",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+                  "printed_page_label": "iv",
+                  "provenance_ref": "documents/D001/provenance.json#/pages/1",
+                  "source_image_preparation": "local_render_of_frozen_original_pdf; no OCR",
+                  "table_image_primary": "true",
+                  "table_image_sha256": "6a8de4c4fe5a4354e6ba512d77e5b3adcfb9f0b7564e2b3b75c3ea5867bfb1bf",
+                  "table_image_source": "verified_frozen_pdf",
+                  "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+                },
+                "page_number": 2,
+                "section_title": "",
+                "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+                "unit_id": "D001-P00002",
+                "unreadable": false
+              }
+            ]
+          },
+          "source_id": "D001",
+          "status": "complete",
+          "upstream_content_partial": false
+        }
+      ],
+      "partial": false,
+      "schema_version": "policy-mapping-stage-bridge-v1",
+      "stage": "targets",
+      "summary": {
+        "completed": 1,
+        "documents": 1,
+        "failed": 0,
+        "partial": 0
+      }
+    }
+  }
+}

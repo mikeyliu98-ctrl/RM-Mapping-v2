@@ -1,0 +1,748 @@
+{
+  "version": "pdf-content-v1",
+  "response_schema": {
+    "$defs": {
+      "BoundingBox": {
+        "additionalProperties": false,
+        "properties": {
+          "x0": {
+            "title": "X0",
+            "type": "number"
+          },
+          "y0": {
+            "title": "Y0",
+            "type": "number"
+          },
+          "x1": {
+            "title": "X1",
+            "type": "number"
+          },
+          "y1": {
+            "title": "Y1",
+            "type": "number"
+          }
+        },
+        "required": [
+          "x0",
+          "y0",
+          "x1",
+          "y1"
+        ],
+        "title": "BoundingBox",
+        "type": "object"
+      },
+      "ContentBlock": {
+        "additionalProperties": false,
+        "properties": {
+          "block_id": {
+            "minLength": 1,
+            "title": "Block Id",
+            "type": "string"
+          },
+          "pdf_page_number": {
+            "minimum": 1,
+            "title": "Pdf Page Number",
+            "type": "integer"
+          },
+          "block_type": {
+            "enum": [
+              "title",
+              "heading",
+              "paragraph",
+              "list",
+              "table",
+              "caption",
+              "header",
+              "footer",
+              "footnote",
+              "page_label",
+              "image",
+              "diagram",
+              "chart",
+              "unreadable",
+              "other"
+            ],
+            "title": "Block Type",
+            "type": "string"
+          },
+          "reading_order": {
+            "minimum": 0,
+            "title": "Reading Order",
+            "type": "integer"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "heading_level": {
+            "anyOf": [
+              {
+                "maximum": 6,
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading Level"
+          },
+          "list_items": {
+            "items": {
+              "type": "string"
+            },
+            "title": "List Items",
+            "type": "array"
+          },
+          "bbox": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/BoundingBox"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_region_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Source Region Ids",
+            "type": "array"
+          },
+          "extraction_method": {
+            "enum": [
+              "native_text",
+              "ocr",
+              "vision",
+              "mixed",
+              "unavailable"
+            ],
+            "title": "Extraction Method",
+            "type": "string"
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          },
+          "source_image_ref": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Image Ref"
+          },
+          "visual_extraction_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Visual Extraction Notes"
+          },
+          "estimated_chart_values": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Estimated Chart Values",
+            "type": "array"
+          },
+          "table": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Table"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "block_id",
+          "pdf_page_number",
+          "block_type",
+          "reading_order",
+          "text",
+          "heading_level",
+          "list_items",
+          "bbox",
+          "source_region_ids",
+          "extraction_method",
+          "uncertainty_notes",
+          "source_image_ref",
+          "visual_extraction_notes",
+          "estimated_chart_values",
+          "table"
+        ],
+        "title": "ContentBlock",
+        "type": "object"
+      },
+      "Table": {
+        "additionalProperties": false,
+        "properties": {
+          "row_count": {
+            "minimum": 1,
+            "title": "Row Count",
+            "type": "integer"
+          },
+          "column_count": {
+            "minimum": 1,
+            "title": "Column Count",
+            "type": "integer"
+          },
+          "cells": {
+            "items": {
+              "$ref": "#/$defs/TableCell"
+            },
+            "title": "Cells",
+            "type": "array"
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "row_count",
+          "column_count",
+          "cells",
+          "uncertainty_notes"
+        ],
+        "title": "Table",
+        "type": "object"
+      },
+      "TableCell": {
+        "additionalProperties": false,
+        "properties": {
+          "row": {
+            "minimum": 0,
+            "title": "Row",
+            "type": "integer"
+          },
+          "column": {
+            "minimum": 0,
+            "title": "Column",
+            "type": "integer"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "row_span": {
+            "minimum": 1,
+            "title": "Row Span",
+            "type": "integer"
+          },
+          "column_span": {
+            "minimum": 1,
+            "title": "Column Span",
+            "type": "integer"
+          },
+          "is_header": {
+            "title": "Is Header",
+            "type": "boolean"
+          },
+          "bbox": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/BoundingBox"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "row",
+          "column",
+          "text",
+          "row_span",
+          "column_span",
+          "is_header",
+          "bbox",
+          "uncertainty_notes"
+        ],
+        "title": "TableCell",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "const": "pdf-content-v1",
+        "title": "Schema Version",
+        "type": "string"
+      },
+      "pdf_page_number": {
+        "minimum": 1,
+        "title": "Pdf Page Number",
+        "type": "integer"
+      },
+      "printed_page_label": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Printed Page Label"
+      },
+      "status": {
+        "enum": [
+          "complete",
+          "partial",
+          "unreadable",
+          "failed"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "blocks": {
+        "items": {
+          "$ref": "#/$defs/ContentBlock"
+        },
+        "title": "Blocks",
+        "type": "array"
+      },
+      "uncertainty_notes": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Uncertainty Notes",
+        "type": "array"
+      }
+    },
+    "required": [
+      "schema_version",
+      "pdf_page_number",
+      "printed_page_label",
+      "status",
+      "blocks",
+      "uncertainty_notes"
+    ],
+    "title": "PageExtraction",
+    "type": "object"
+  },
+  "document_schema": {
+    "$defs": {
+      "BoundingBox": {
+        "additionalProperties": false,
+        "properties": {
+          "x0": {
+            "title": "X0",
+            "type": "number"
+          },
+          "y0": {
+            "title": "Y0",
+            "type": "number"
+          },
+          "x1": {
+            "title": "X1",
+            "type": "number"
+          },
+          "y1": {
+            "title": "Y1",
+            "type": "number"
+          }
+        },
+        "required": [
+          "x0",
+          "y0",
+          "x1",
+          "y1"
+        ],
+        "title": "BoundingBox",
+        "type": "object"
+      },
+      "ContentBlock": {
+        "additionalProperties": false,
+        "properties": {
+          "block_id": {
+            "minLength": 1,
+            "title": "Block Id",
+            "type": "string"
+          },
+          "pdf_page_number": {
+            "minimum": 1,
+            "title": "Pdf Page Number",
+            "type": "integer"
+          },
+          "block_type": {
+            "enum": [
+              "title",
+              "heading",
+              "paragraph",
+              "list",
+              "table",
+              "caption",
+              "header",
+              "footer",
+              "footnote",
+              "page_label",
+              "image",
+              "diagram",
+              "chart",
+              "unreadable",
+              "other"
+            ],
+            "title": "Block Type",
+            "type": "string"
+          },
+          "reading_order": {
+            "minimum": 0,
+            "title": "Reading Order",
+            "type": "integer"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "heading_level": {
+            "anyOf": [
+              {
+                "maximum": 6,
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading Level"
+          },
+          "list_items": {
+            "items": {
+              "type": "string"
+            },
+            "title": "List Items",
+            "type": "array"
+          },
+          "bbox": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/BoundingBox"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_region_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Source Region Ids",
+            "type": "array"
+          },
+          "extraction_method": {
+            "enum": [
+              "native_text",
+              "ocr",
+              "vision",
+              "mixed",
+              "unavailable"
+            ],
+            "title": "Extraction Method",
+            "type": "string"
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          },
+          "source_image_ref": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Image Ref"
+          },
+          "visual_extraction_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Visual Extraction Notes"
+          },
+          "estimated_chart_values": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Estimated Chart Values",
+            "type": "array"
+          },
+          "table": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Table"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "block_id",
+          "pdf_page_number",
+          "block_type",
+          "reading_order",
+          "text",
+          "heading_level",
+          "list_items",
+          "bbox",
+          "source_region_ids",
+          "extraction_method",
+          "uncertainty_notes",
+          "source_image_ref",
+          "visual_extraction_notes",
+          "estimated_chart_values",
+          "table"
+        ],
+        "title": "ContentBlock",
+        "type": "object"
+      },
+      "PageExtraction": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "pdf-content-v1",
+            "title": "Schema Version",
+            "type": "string"
+          },
+          "pdf_page_number": {
+            "minimum": 1,
+            "title": "Pdf Page Number",
+            "type": "integer"
+          },
+          "printed_page_label": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Printed Page Label"
+          },
+          "status": {
+            "enum": [
+              "complete",
+              "partial",
+              "unreadable",
+              "failed"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "blocks": {
+            "items": {
+              "$ref": "#/$defs/ContentBlock"
+            },
+            "title": "Blocks",
+            "type": "array"
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "schema_version",
+          "pdf_page_number",
+          "printed_page_label",
+          "status",
+          "blocks",
+          "uncertainty_notes"
+        ],
+        "title": "PageExtraction",
+        "type": "object"
+      },
+      "Table": {
+        "additionalProperties": false,
+        "properties": {
+          "row_count": {
+            "minimum": 1,
+            "title": "Row Count",
+            "type": "integer"
+          },
+          "column_count": {
+            "minimum": 1,
+            "title": "Column Count",
+            "type": "integer"
+          },
+          "cells": {
+            "items": {
+              "$ref": "#/$defs/TableCell"
+            },
+            "title": "Cells",
+            "type": "array"
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "row_count",
+          "column_count",
+          "cells",
+          "uncertainty_notes"
+        ],
+        "title": "Table",
+        "type": "object"
+      },
+      "TableCell": {
+        "additionalProperties": false,
+        "properties": {
+          "row": {
+            "minimum": 0,
+            "title": "Row",
+            "type": "integer"
+          },
+          "column": {
+            "minimum": 0,
+            "title": "Column",
+            "type": "integer"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "row_span": {
+            "minimum": 1,
+            "title": "Row Span",
+            "type": "integer"
+          },
+          "column_span": {
+            "minimum": 1,
+            "title": "Column Span",
+            "type": "integer"
+          },
+          "is_header": {
+            "title": "Is Header",
+            "type": "boolean"
+          },
+          "bbox": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/BoundingBox"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "uncertainty_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Uncertainty Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "row",
+          "column",
+          "text",
+          "row_span",
+          "column_span",
+          "is_header",
+          "bbox",
+          "uncertainty_notes"
+        ],
+        "title": "TableCell",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "const": "pdf-content-v1",
+        "title": "Schema Version",
+        "type": "string"
+      },
+      "document_id": {
+        "title": "Document Id",
+        "type": "string"
+      },
+      "filename": {
+        "title": "Filename",
+        "type": "string"
+      },
+      "pdf_sha256": {
+        "title": "Pdf Sha256",
+        "type": "string"
+      },
+      "total_pdf_pages": {
+        "minimum": 1,
+        "title": "Total Pdf Pages",
+        "type": "integer"
+      },
+      "bbox_coordinate_system": {
+        "title": "Bbox Coordinate System",
+        "type": "string"
+      },
+      "pages": {
+        "items": {
+          "$ref": "#/$defs/PageExtraction"
+        },
+        "title": "Pages",
+        "type": "array"
+      }
+    },
+    "required": [
+      "schema_version",
+      "document_id",
+      "filename",
+      "pdf_sha256",
+      "total_pdf_pages",
+      "bbox_coordinate_system",
+      "pages"
+    ],
+    "title": "DocumentContent",
+    "type": "object"
+  }
+}

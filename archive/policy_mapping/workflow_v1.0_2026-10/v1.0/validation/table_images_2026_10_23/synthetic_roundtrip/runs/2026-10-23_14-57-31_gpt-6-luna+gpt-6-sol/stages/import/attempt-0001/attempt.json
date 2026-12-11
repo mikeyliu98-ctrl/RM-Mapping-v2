@@ -1,0 +1,7 @@
+{
+  "attempt": 1,
+  "completed_at": "2026-10-23T12:57:31.167248+00:00",
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/stages/import/attempt-0001",
+  "output_sha256": "4847ea1e3c73d17630de9efbea392066d72d7dc2012ca2c59a41d2b09498b198",
+  "status": "completed_with_warnings"
+}

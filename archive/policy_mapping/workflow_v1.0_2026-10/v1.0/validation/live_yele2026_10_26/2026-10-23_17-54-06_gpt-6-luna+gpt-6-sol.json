@@ -1,0 +1,46 @@
+{
+  "api_calls": 55,
+  "authorization": "[REDACTED]",
+  "cost": {
+    "api_calls": 55,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_cost": null,
+        "cached_input_cost": null,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": null,
+        "output_cost": null,
+        "reason": "At least one API attempt has unreported usage; total cannot be verified.",
+        "status": "Unavailable / Not verified",
+        "total_estimated_cost": null,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 0,
+    "known_estimated_cost": 0.0,
+    "output_tokens": 0,
+    "status": "Incomplete / unavailable charges",
+    "total_estimated_cost": null,
+    "usage_complete": false
+  },
+  "document_sha256": "aa074422b49860fd0c4bcaab8b5474e2fe0594c354e321553a2b7b9035905f29",
+  "elapsed_seconds": 220.344,
+  "finished_at": "2026-10-26T08:23:14.389794+00:00",
+  "last_error": "",
+  "live_model_calls": true,
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-23_17-54-06_gpt-6-luna+gpt-6-sol",
+  "stages": {
+    "actions": "pending",
+    "closure": "pending",
+    "evidence": "pending",
+    "export": "pending",
+    "import": "pending",
+    "mapping": "pending",
+    "pdf": "partial",
+    "targets": "pending"
+  },
+  "started_at": "2026-10-26T08:19:34.044430+00:00",
+  "status": "paused",
+  "stop_after": "pdf"
+}

@@ -1,0 +1,12 @@
+{
+  "local_model": "Qwen3 1.7B Q4_K_M",
+  "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+  "runtime_release": "b12004",
+  "platform": "darwin-arm64",
+  "download_and_checksum_check": true,
+  "server_started": true,
+  "offline_asset_reuse": true,
+  "live_source_id_grouping": true,
+  "wording_and_numbers_preserved": true,
+  "native_windows_execution": false
+}

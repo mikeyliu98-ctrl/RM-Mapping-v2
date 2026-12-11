@@ -1,0 +1,19 @@
+{
+  "tests": 93,
+  "test_failures": 0,
+  "new_provider_requests": 0,
+  "old_snapshot_candidate_reviews_checked": 75,
+  "old_snapshot_reviews_reusable": 52,
+  "replay_scope": "Original 31-Action/44-Target evidence snapshot; changed candidates require new independent source checks.",
+  "regressions": [
+    "actual API alias baseline",
+    "three page-3 source-cell quote recoveries",
+    "milk quote and split activity spans",
+    "no wrong-value/foreign-row repair",
+    "required keyed comparisons and literal candidate IDs",
+    "complete recorded Other recovery only",
+    "per-candidate restart without repeating successes",
+    "checkpoint tamper refusal",
+    "unavailable source audits stop evidence instead of excluding policies"
+  ]
+}

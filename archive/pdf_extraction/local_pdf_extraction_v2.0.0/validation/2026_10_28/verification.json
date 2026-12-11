@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-10-28T11:53:15.880674+00:00",
+  "kind": "synthetic native/layout and real RapidOCR verification",
+  "passed": true,
+  "cases": [
+    {
+      "source": "native_content_benchmark.pdf",
+      "pdf_sha256": "77063173db5cb169bd64107d9f2d5fbe44e440092784dc0f304e80a1f497bec4",
+      "checks": {
+        "explicit_chart_pairs": true,
+        "structured_table_values": true,
+        "actual_page_1_printed_label_91": true,
+        "single_ocr_pass_for_scan": true,
+        "source_atoms_conserved": true,
+        "no_figure_bar_noise": true,
+        "no_inference": true
+      },
+      "passed": true,
+      "processing_seconds": 0.09670912497676909,
+      "ocr_passes": 0,
+      "retained_atoms": 20,
+      "graphical_ocr_records_preserved": 0
+    },
+    {
+      "source": "scanned_ocr_benchmark.pdf",
+      "pdf_sha256": "8da65bc011ec5b8b516cdffeba15aa8d9faabf531dbd30a8acfe303ab401381c",
+      "checks": {
+        "explicit_chart_pairs": true,
+        "structured_table_values": true,
+        "actual_page_1_printed_label_91": true,
+        "single_ocr_pass_for_scan": true,
+        "source_atoms_conserved": true,
+        "no_figure_bar_noise": true,
+        "no_inference": true
+      },
+      "passed": true,
+      "processing_seconds": 1.7842487499583513,
+      "ocr_passes": 1,
+      "retained_atoms": 20,
+      "graphical_ocr_records_preserved": 3
+    }
+  ],
+  "live_qwen_tested": false,
+  "limitation": "Synthetic examples validate implemented cases; this does not establish general PDF/OCR accuracy or Windows GPU performance."
+}

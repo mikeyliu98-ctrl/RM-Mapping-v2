@@ -1,0 +1,103 @@
+{
+  "real_api_requests": 0,
+  "raw_original_calls_unchanged": true,
+  "replays": [
+    {
+      "request_id": "2026-10-23_13-45-51_gpt-6-luna-REQ-ef7b34b8ab3a",
+      "pages": [
+        "D001-P00013",
+        "D001-P00014",
+        "D001-P00015",
+        "D001-P00016",
+        "D001-P00017",
+        "D001-P00018"
+      ],
+      "source_deadlines": [
+        "2025/6",
+        "2025/6",
+        "2025/6",
+        "2025/6",
+        "2025/6",
+        null
+      ],
+      "old_parsed_deadlines": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        null
+      ],
+      "new_parsed_deadlines": [
+        "2025/2026",
+        "2025/2026",
+        "2025/2026",
+        "2025/2026",
+        "2025/2026",
+        null
+      ],
+      "changes": [
+        {
+          "field": "/targets/0/by_when",
+          "source_value": "2025/6",
+          "normalized_value": "2025/2026",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/0/baseline_year",
+          "source_value": "2021/2",
+          "normalized_value": "2021/2022",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/1/by_when",
+          "source_value": "2025/6",
+          "normalized_value": "2025/2026",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/1/baseline_year",
+          "source_value": "2021/2",
+          "normalized_value": "2021/2022",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/2/by_when",
+          "source_value": "2025/6",
+          "normalized_value": "2025/2026",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/2/baseline_year",
+          "source_value": "2021/2",
+          "normalized_value": "2021/2022",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/3/by_when",
+          "source_value": "2025/6",
+          "normalized_value": "2025/2026",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/3/baseline_year",
+          "source_value": "2021/2",
+          "normalized_value": "2021/2022",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/4/by_when",
+          "source_value": "2025/6",
+          "normalized_value": "2025/2026",
+          "reason": "Preserve complete source year period"
+        },
+        {
+          "field": "/targets/4/baseline_year",
+          "source_value": "2021/2",
+          "normalized_value": "2021/2022",
+          "reason": "Preserve complete source year period"
+        }
+      ]
+    }
+  ]
+}

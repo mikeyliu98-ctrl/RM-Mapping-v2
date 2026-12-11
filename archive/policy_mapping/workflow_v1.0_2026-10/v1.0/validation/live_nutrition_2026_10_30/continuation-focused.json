@@ -1,0 +1,20 @@
+{
+  "ancestors": [
+    {
+      "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-51-07_gpt-6-luna+gpt-6-sol",
+      "requests": 59
+    },
+    {
+      "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-27-04_gpt-6-luna+gpt-6-sol",
+      "requests": 265
+    },
+    {
+      "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-10-23_gpt-6-luna+gpt-6-sol",
+      "requests": 370
+    }
+  ],
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_10-23-16_gpt-6-luna+gpt-6-sol",
+  "previous_requests": 694,
+  "reason": "Focused omission evidence, exhaustive factual global index and proven broader-review reuse",
+  "remaining_request_limit": 4306
+}

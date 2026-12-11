@@ -1,0 +1,102 @@
+{
+  "agent": "action_matching",
+  "attempt": 1,
+  "call_id": "2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol-REQ-e8d317514336-1",
+  "completed_at": "2026-10-23T13:48:01.869593+00:00",
+  "duration_seconds": 0.0010195000795647502,
+  "field_normalizations": [],
+  "input_file": "requests/f4943a6464df418016b1a36555cb4a507b0efed21fe7cb007013126738e6b26f.json",
+  "input_route": "body_text",
+  "input_sha256": "f4943a6464df418016b1a36555cb4a507b0efed21fe7cb007013126738e6b26f",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D001-P00001"
+  ],
+  "parameters": {
+    "attempts": 2,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "low",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "decisions": [
+      {
+        "candidate_id": "D001-A00001",
+        "evaluated_options": [
+          {
+            "actor_or_beneficiary_match": true,
+            "assessment": "Synthetic test fixture: complete 0A criteria supplied and evaluated.",
+            "disqualifier_triggered": false,
+            "failure_codes": [],
+            "intervention_match": true,
+            "mandatory_qualifiers_match": true,
+            "mechanism_match": true,
+            "object_match": true,
+            "outcome_match": true,
+            "roadmap_action_number": "0A",
+            "scale_match": true,
+            "stronger_candidate_exists": false
+          }
+        ],
+        "explanation": "Synthetic fixture matches supplied full 0A criteria.",
+        "instrument_check": "",
+        "outcome": "High",
+        "roadmap_action_number": "0A",
+        "stronger_alternative_test": "",
+        "terminology_check": "NOT_REQUIRED",
+        "terminology_note": ""
+      }
+    ]
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol-REQ-e8d317514336",
+  "response": {
+    "id": "OFFLINE-SYNTHETIC-0005",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"decisions\":[{\"candidate_id\":\"D001-A00001\",\"outcome\":\"High\",\"selected_Roadmap_Action_number\":\"0A\",\"candidate_comparison\":[{\"roadmap_action_number\":\"0A\",\"intervention_match\":true,\"object_match\":true,\"outcome_match\":true,\"actor_or_beneficiary_match\":true,\"scale_match\":true,\"mechanism_match\":true,\"mandatory_qualifiers_match\":true,\"disqualifier_triggered\":false,\"stronger_candidate_exists\":false,\"failure_codes\":[],\"assessment\":\"Synthetic test fixture: complete 0A criteria supplied and evaluated.\"}],\"stronger_alternative_test\":\"\",\"instrument_check\":\"\",\"terminology_check\":\"NOT_REQUIRED\",\"terminology_note\":\"\",\"explanation\":\"Synthetic fixture matches supplied full 0A criteria.\"}]}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "ActionMatchingOutput",
+  "schema_sha256": "13846cfacbdc58508eff17ce13a4736d7e197c8d280b4228fc0a3e0cc5e9765d",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_3_action_matching",
+  "started_at": "2026-10-23T13:48:01.868576+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

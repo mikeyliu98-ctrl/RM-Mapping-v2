@@ -1,0 +1,126 @@
+{
+  "agent": "target_extraction",
+  "attempt": 1,
+  "call_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-16ba2bf65157-1",
+  "completed_at": "2026-10-23T12:52:39.860063+00:00",
+  "duration_seconds": 0.001778333098627627,
+  "field_normalizations": [
+    {
+      "field": "/targets/0/by_when",
+      "normalized_value": "2025/2026",
+      "reason": "Preserve complete source year period",
+      "source_value": "2025/6"
+    }
+  ],
+  "input_file": "requests/e40e284e3acfdc2c6c3527d33a496c263b32954637cd8bf68264d76c8e1a5ff6.json",
+  "input_route": "table_source_images",
+  "input_sha256": "e40e284e3acfdc2c6c3527d33a496c263b32954637cd8bf68264d76c8e1a5ff6",
+  "model": "gpt-6-sol",
+  "model_returned": "gpt-6-sol",
+  "page_ids": [
+    "D001-P00002"
+  ],
+  "parameters": {
+    "attempts": 2,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-sol",
+    "provider": "openai",
+    "reasoning_effort": "high",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "completion": {
+      "assigned_page_ids": [
+        "D001-P00002"
+      ],
+      "chunk_id": "D001-C0002",
+      "completion_status": "COMPLETE",
+      "failed_or_unresolved_page_ids": [],
+      "processed_page_ids": [
+        "D001-P00002"
+      ]
+    },
+    "rejected_candidates": [],
+    "targets": [
+      {
+        "atomic_measure": "measurement coverage endpoint",
+        "audit_notes": "",
+        "baseline_value": null,
+        "baseline_year": null,
+        "beneficiary_or_coverage": "",
+        "by_when": "2025/2026",
+        "candidate_status": "Pending",
+        "document_context_page_ids": [],
+        "domain": "Data",
+        "evidence_quote": "Measurement coverage | 17.7 percent | 2025/6 plan",
+        "extraction_explanation": "",
+        "page_or_section": "PDF p. 2; printed p. iv; table TABLE, measurement row, plan column",
+        "policy_document": "",
+        "publisher": "",
+        "semantic_relation": null,
+        "source_language": "",
+        "source_term": "",
+        "source_unit_ids": [
+          "D001-P00002"
+        ],
+        "target": "Increase coverage to 17.7 percent",
+        "target_context": "Absolute increase target value",
+        "target_description": "Increase measurement coverage",
+        "target_numeric_value": 17.7,
+        "terminology_check_required": false,
+        "terminology_note": "",
+        "terminology_reference": "",
+        "units": "percent",
+        "year": ""
+      }
+    ]
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-16ba2bf65157",
+  "response": {
+    "id": "response-offline",
+    "incomplete_details": null,
+    "model": "gpt-6-sol",
+    "output_text": "{\"completion\": {\"chunk_id\": \"D001-C0002\", \"assigned_page_ids\": [\"D001-P00002\"], \"processed_page_ids\": [\"D001-P00002\"], \"failed_or_unresolved_page_ids\": [], \"completion_status\": \"COMPLETE\"}, \"targets\": [{\"terminology_check_required\": false, \"source_term\": \"\", \"source_language\": \"\", \"document_context_page_ids\": [], \"terminology_reference\": \"\", \"semantic_relation\": null, \"terminology_note\": \"\", \"domain\": \"Data\", \"target_description\": \"Increase measurement coverage\", \"target\": \"Increase coverage to 17.7 percent\", \"target_numeric_value\": 17.7, \"units\": \"percent\", \"evidence_quote\": \"Measurement coverage | 17.7 percent | 2025/6 plan\", \"page_or_section\": \"PDF p. 2; printed p. iv; table TABLE, measurement row, plan column\", \"source_unit_ids\": [\"D001-P00002\"], \"atomic_measure\": \"measurement coverage endpoint\", \"by_when\": \"2025/6\", \"baseline_value\": null, \"baseline_year\": null, \"target_context\": \"Absolute increase target value\", \"beneficiary_or_coverage\": \"\", \"audit_notes\": \"\", \"candidate_status\": \"Pending\", \"year\": \"\", \"policy_document\": \"\", \"publisher\": \"\", \"extraction_explanation\": \"\"}], \"rejected_candidates\": []}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "ChunkTargetExtractionOutput",
+  "schema_sha256": "ba46a8928913c6625b6b1d619a78f1963b777904b43751b9da050bb363b64786",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_2_target_extraction",
+  "started_at": "2026-10-23T12:52:39.858287+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

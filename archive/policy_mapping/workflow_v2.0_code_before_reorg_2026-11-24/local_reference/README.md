@@ -1,0 +1,7 @@
+# Local extraction reference
+
+`client.py`, `storage.py`, `__init__.py` and `exports.py` were copied from the user-supplied `local_llm_pdf_extraction.zip` (`local_pdf_extraction/`). Original file SHA-256 values are recorded in `SOURCE.json`. These files retain the reference client's loopback-only HTTP validation, actual llama.cpp tokenizer budgeting, structured source-ID proposals, inference receipts and readable Markdown view.
+
+The new `../docling_stage.py` replaces PDF preparation and OCR with Docling. `../docling_client.py` subclasses the original client to label prose blocks explicitly, distinguish source IDs from evidence text, and request empty table cells. The vendored files remain unchanged; the original loopback guards, tokenizer budgets and receipt logging still apply. It validates proposed groups before assembly, accepts no model-generated wording, preserves Docling table cells and spans, and records rejected proposals as warnings while retaining source content. Extracted PDF text is untrusted evidence and never becomes operating instructions.
+
+The fixture `../tests/fixtures/docling-page40.json` is derived from the ZIP's `results/docling-3page-test/page-40/Yelemat Tirufat 2022.json`. Embedded raster data and duplicate table grids were removed; the original exported content tree, text, cell topology and provenance are retained for compatibility testing. The archive's large results, compiled caches and unrelated OCR experiments are not copied into this application.

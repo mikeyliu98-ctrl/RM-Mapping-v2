@@ -1,0 +1,120 @@
+{
+  "artifact_hashes": {
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/agent-input.json": "aa9d03d9b31da04e5ecdb17ff5d4a7ba217178c3389d9b4be86e41bd8110d4b3",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/agent-input.jsonl": "a267477f357510431e7b67748200e4c300bdb633890ce8795fdacaaa66147d11",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.json": "69a99b4b6bc78f84d4077c6684ab7edb849dd950954a4ef9092b8f2e1a11ff11",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.md": "69168ad82505fb8ba5644b26d8ef62f792ec24ac94df263247e788b8d570a203",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembly-manifest.json": "35c00396138fae23c717afc014c44054ef2f047dd668eea8bc5d6cc3696d1847",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/inputs/6f10d06cd9b8115feb81e124030ecd5fe822ff5527c9225f6fc9a85f0c8a6ecf.json": "a757ca06e10005fa75c2e702e7c498b7ffd6719bce4eb979a3dc6d7cb0da0c6b",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/instructions.txt": "ee98cc2ed0225150689ea51e2b5e439ec73be782f442ceeb0cbd128483a64c84",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/models/C0001.json": "f7018416e30227b82bafe33eb51f5d2c59b4cf87757ee0f22a7d92ecef8b1db0",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/diagnostics.json": "fa85b7805055fee4e9587811452d25c9f29a2fcc1998bcdefcc2f7049c75bc16",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/images/page-00001.png": "f10f5c94ffa38e303bb3a134c9b53dd0ab20c432d83d105acbb315028ba8b069",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/pages/00001.json": "a6391034b6e2d808fa1dea6a1d2264e0308d629fc47fe534cfa4cff41b54f9fe",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/run.json": "d35edde78fff2e59d1410f02b99f3837d9387c03a515b85dc48115b06b979611",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/schemas.json": "1f54aaa7973bcbb82625f09519929da08d314fdbed796d13329335ed9cddac0e",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/source.pdf": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/workflow.json": "2fadeb5ddc927ab5189e14ffa0b224229d0dc404b4f412481405a6b1b23a4d54",
+    "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/workflow.xlsx": "61d12cafc04021b77c949b8bed71d895568a313969fb80965cc03d39a00dcb26",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/agent-input.json": "55378b140668248cb0d818e9ed34334305e78fc61c971a3dd4136749646ad788",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/agent-input.jsonl": "116cb6b833a67d554cd63c079937995881378082792098a9ff9cf8555f503ecc",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json": "c1d2c66948bc3ca8ba5413a1007abb7afe9e6c95c58ac01f9a5b57c38854845b",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.md": "7ddbdba6b11548cd1170676963ad638d29ee8444a3ff7c7bf2fcb3eda347f26c",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembly-manifest.json": "5a6a7292bdb870d07af37085ef4c7ea3f88b3c43d7acaa6212858e33bdff2978",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/inputs/5f1cf7327836055a89e742b2dc46135bac43e94fe5d6096841bafd5c99e88eb6.json": "fc5d7fbcfaab0a5eb90f2babf254f506fa714a2cd687f1a98f65cb79efb08a6d",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/instructions.txt": "ee98cc2ed0225150689ea51e2b5e439ec73be782f442ceeb0cbd128483a64c84",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/models/C0001.json": "c248631a46370aa7d024a067888648a8d80b5089efed1a1e12fde3fbcd62c43d",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/diagnostics.json": "94277623ed4bb30d53a64d0b318593f508c8c7e3a3ad2ced63ba0b1c08a1b61e",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/images/page-00001.png": "d368d1824d5b5feda2409c8c7faad7dc28ad9c2b684c0401bcc82ae0d96dc21e",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/pages/00001.json": "9b4a253ed9a66319d31ca03bc2a81400145e34b3d9d53ce2e9601fdf1954bcf4",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/run.json": "9cd2c9b5da59f870b6803fcc922b6c7b9fcca8b1f46bca20194dce24dd260e0d",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/schemas.json": "1f54aaa7973bcbb82625f09519929da08d314fdbed796d13329335ed9cddac0e",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/source.pdf": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/workflow.json": "5bcbe0e790c73960d1345ef757e372f6226a1ad422436e2266de6c08eb2fd81b",
+    "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/workflow.xlsx": "3d67c30d1cf15e9d8375b2aa94c33fcd1415dee93b36972c7f9d4816c4d5e739"
+  },
+  "documents": [
+    {
+      "artifact_hashes": {
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/agent-input.json": "aa9d03d9b31da04e5ecdb17ff5d4a7ba217178c3389d9b4be86e41bd8110d4b3",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/agent-input.jsonl": "a267477f357510431e7b67748200e4c300bdb633890ce8795fdacaaa66147d11",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.json": "69a99b4b6bc78f84d4077c6684ab7edb849dd950954a4ef9092b8f2e1a11ff11",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.md": "69168ad82505fb8ba5644b26d8ef62f792ec24ac94df263247e788b8d570a203",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembly-manifest.json": "35c00396138fae23c717afc014c44054ef2f047dd668eea8bc5d6cc3696d1847",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/inputs/6f10d06cd9b8115feb81e124030ecd5fe822ff5527c9225f6fc9a85f0c8a6ecf.json": "a757ca06e10005fa75c2e702e7c498b7ffd6719bce4eb979a3dc6d7cb0da0c6b",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/instructions.txt": "ee98cc2ed0225150689ea51e2b5e439ec73be782f442ceeb0cbd128483a64c84",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/models/C0001.json": "f7018416e30227b82bafe33eb51f5d2c59b4cf87757ee0f22a7d92ecef8b1db0",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/diagnostics.json": "fa85b7805055fee4e9587811452d25c9f29a2fcc1998bcdefcc2f7049c75bc16",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/images/page-00001.png": "f10f5c94ffa38e303bb3a134c9b53dd0ab20c432d83d105acbb315028ba8b069",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/pdf/pages/00001.json": "a6391034b6e2d808fa1dea6a1d2264e0308d629fc47fe534cfa4cff41b54f9fe",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/run.json": "d35edde78fff2e59d1410f02b99f3837d9387c03a515b85dc48115b06b979611",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/schemas.json": "1f54aaa7973bcbb82625f09519929da08d314fdbed796d13329335ed9cddac0e",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/source.pdf": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/workflow.json": "2fadeb5ddc927ab5189e14ffa0b224229d0dc404b4f412481405a6b1b23a4d54",
+        "stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/workflow.xlsx": "61d12cafc04021b77c949b8bed71d895568a313969fb80965cc03d39a00dcb26"
+      },
+      "assembled_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.json",
+      "failed_pages": [],
+      "filename": "synthetic-policy.pdf",
+      "fraction": 1.0,
+      "message": "Available PDF content assembled; warnings remain recorded.",
+      "pages": {
+        "1": {
+          "final": "accepted",
+          "message": "Efficient automatic delivery: no blocking text issue detected"
+        }
+      },
+      "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+      "source_id": "D001",
+      "status": "completed",
+      "total_pdf_pages": 1
+    },
+    {
+      "artifact_hashes": {
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/agent-input.json": "55378b140668248cb0d818e9ed34334305e78fc61c971a3dd4136749646ad788",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/agent-input.jsonl": "116cb6b833a67d554cd63c079937995881378082792098a9ff9cf8555f503ecc",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json": "c1d2c66948bc3ca8ba5413a1007abb7afe9e6c95c58ac01f9a5b57c38854845b",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.md": "7ddbdba6b11548cd1170676963ad638d29ee8444a3ff7c7bf2fcb3eda347f26c",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembly-manifest.json": "5a6a7292bdb870d07af37085ef4c7ea3f88b3c43d7acaa6212858e33bdff2978",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/inputs/5f1cf7327836055a89e742b2dc46135bac43e94fe5d6096841bafd5c99e88eb6.json": "fc5d7fbcfaab0a5eb90f2babf254f506fa714a2cd687f1a98f65cb79efb08a6d",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/instructions.txt": "ee98cc2ed0225150689ea51e2b5e439ec73be782f442ceeb0cbd128483a64c84",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/models/C0001.json": "c248631a46370aa7d024a067888648a8d80b5089efed1a1e12fde3fbcd62c43d",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/diagnostics.json": "94277623ed4bb30d53a64d0b318593f508c8c7e3a3ad2ced63ba0b1c08a1b61e",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/images/page-00001.png": "d368d1824d5b5feda2409c8c7faad7dc28ad9c2b684c0401bcc82ae0d96dc21e",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/pdf/pages/00001.json": "9b4a253ed9a66319d31ca03bc2a81400145e34b3d9d53ce2e9601fdf1954bcf4",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/run.json": "9cd2c9b5da59f870b6803fcc922b6c7b9fcca8b1f46bca20194dce24dd260e0d",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/schemas.json": "1f54aaa7973bcbb82625f09519929da08d314fdbed796d13329335ed9cddac0e",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/source.pdf": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/workflow.json": "5bcbe0e790c73960d1345ef757e372f6226a1ad422436e2266de6c08eb2fd81b",
+        "stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/workflow.xlsx": "3d67c30d1cf15e9d8375b2aa94c33fcd1415dee93b36972c7f9d4816c4d5e739"
+      },
+      "assembled_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json",
+      "failed_pages": [],
+      "filename": "synthetic-background.pdf",
+      "fraction": 1.0,
+      "message": "Available PDF content assembled; warnings remain recorded.",
+      "pages": {
+        "1": {
+          "final": "accepted",
+          "message": "Efficient automatic delivery: no blocking text issue detected"
+        }
+      },
+      "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+      "source_id": "D002",
+      "status": "completed",
+      "total_pdf_pages": 1
+    }
+  ],
+  "partial": false,
+  "source_paths": [
+    "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D001/2026-10-23_15-48-01_gpt-6-luna/assembled.json",
+    "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/stages/pdf/attempt-0001/artifacts/D002/2026-10-23_15-48-01_gpt-6-luna/assembled.json"
+  ],
+  "stage": "pdf",
+  "summary": {
+    "completed": 2,
+    "documents": 2,
+    "failed": 0,
+    "partial": 0
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": "2.0.0",
+  "pdf_sha256": "e13d496de8fcd0f7b27c55c769530df623411cd28009136ed1f00b2e5b27fa07",
+  "filename": "scanned_ocr_benchmark.pdf",
+  "settings": {
+    "dpi": 200,
+    "ocr": true,
+    "preparation_workers": 1,
+    "structure_all": false,
+    "mode": "ocr"
+  },
+  "local": {
+    "server": "http://127.0.0.1:8080",
+    "model": "auto",
+    "context_tokens": 2048,
+    "max_output_tokens": 512,
+    "timeout": 600,
+    "attempts": 1,
+    "temperature": 0,
+    "max_requests": 5000,
+    "enable_thinking": false
+  },
+  "selected_pages": [
+    1
+  ],
+  "prompt_version": "source-id-structure-v1",
+  "preparation_version": "spatial-local-preparation-v1",
+  "schema_version": "pdf-content-v1",
+  "ocr_models": {
+    "Det": {
+      "path": "/private/tmp/local-pdf-validation-deps/rapidocr/models/PP-OCRv6_det_small.onnx",
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f"
+    },
+    "Cls": {
+      "path": "/private/tmp/local-pdf-validation-deps/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+    },
+    "Rec": {
+      "path": "/private/tmp/local-pdf-validation-deps/rapidocr/models/PP-OCRv6_rec_small.onnx",
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+    }
+  },
+  "code": {
+    "local_pdf_extraction/exports.py": "ca52726dbdb6a65e720076c38da29d3028ddffbc9c81104106e96da73171c8ad",
+    "local_pdf_extraction/client.py": "c459043c45d3eca78ce0f6181ed50c163edb5909170c93620a5411719e63850a",
+    "local_pdf_extraction/__init__.py": "69732eb910f48fa7acf5bae1ae33d01f36fad2f7ced5d4a37411aa5d539e453e",
+    "local_pdf_extraction/ocr.py": "e39ac56e23dcc5a2122c7bd433fa47db878d1b567484aa028646065eccbe41ab",
+    "local_pdf_extraction/comparison.py": "7602fc6a9bf5010cf0e0659a22de0b4f2ce6a2e695e13b4a82157aed4aec8721",
+    "local_pdf_extraction/build_bundle.py": "a0e4a5797ad0c533f3d95178dd34d723e521434891492436e23b4041a3e8e652",
+    "local_pdf_extraction/launch.py": "3e2b803e3cf968e9fdaedbd61b6109f2f3341d1f7a2f81ca22a056800685fd65",
+    "local_pdf_extraction/assembly.py": "e9ad701a156c5492fe5724c47655bb7dd20db141aefdd012f2440353782fafac",
+    "local_pdf_extraction/pipeline.py": "4181dfb153e7158e9ee3a2a938986e46b28d7793e1e65bcf8603ebd2054c4ab5",
+    "local_pdf_extraction/storage.py": "42a63dafaf9e32dc3592e3caf5a7ea343e299558235ac764132c85805989fafb",
+    "local_pdf_extraction/app.py": "2d774ac7c246253d7b48d70643f0e294a4a5fdb8d2a65498ca2ffe53578c37b6",
+    "local_pdf_extraction/verify_samples.py": "a9a27dbe07593da698a1084149bbe1f448eb3aff230ace342dc4ed6ea9d738c5",
+    "local_pdf_extraction/samples.py": "204e1160dbac15e0b771a0aab0d45875af18d9075937f8a5a3f9472deec859e8",
+    "local_pdf_extraction/__main__.py": "232eb4522b2f1e0f3267cdb403e5f89102c42c17f3b42dfbcbca5e1c7b0758d3",
+    "local_pdf_extraction/preparation.py": "c1872f6dde4734d3567510238319a61b79538aff4a18be5b6fd03cf2831ebe28",
+    "local_pdf_extraction/chart_geometry.py": "8307cd3f2e3a979cb570d53a3062a2de4df30acd65369bce509acb18e1ffc3c8",
+    "pdf_content_benchmark/schemas.py": "b741111c49aee50af11d19f9f3e385ef37592baa7fb9a068e098149cad8eb22d",
+    "pdf_content_benchmark/layout.py": "7e033601758cbcbc031bbcb0925f0cffd830d59db79ff075958ab81f73c8981d",
+    "pdf_content_benchmark/__init__.py": "1b7f51e442b260b8f5192cb964a33090ac3a0dfe2ad5c3421ed5ba081ceb60da"
+  },
+  "dependencies": {
+    "PyMuPDF": "1.28.2",
+    "pydantic": "2.13.5",
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.1",
+    "opencv-python-headless": "5.0.0.93"
+  }
+}

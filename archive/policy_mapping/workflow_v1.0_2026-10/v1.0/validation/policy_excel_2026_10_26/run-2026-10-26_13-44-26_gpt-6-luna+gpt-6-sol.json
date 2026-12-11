@@ -1,0 +1,11 @@
+{
+  "completed_at": "2026-10-26T13:47:07.517252+00:00",
+  "elapsed_seconds": 3594.504,
+  "error": "Stopped before starting another API request or stage.",
+  "error_type": "WorkflowStopped",
+  "max_new_model_requests": 100,
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_13-44-26_gpt-6-luna+gpt-6-sol",
+  "scope": "User requested the policy actions/targets Excel workbook under the project rules",
+  "started_at": "2026-10-26T12:47:13.004056+00:00",
+  "status": "stopped"
+}

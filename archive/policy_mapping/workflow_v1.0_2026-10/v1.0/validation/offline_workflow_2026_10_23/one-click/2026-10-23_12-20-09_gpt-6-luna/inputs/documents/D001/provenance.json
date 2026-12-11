@@ -1,0 +1,49 @@
+{
+  "schema_version": "policy-content-import-v1",
+  "source_id": "D001",
+  "selected_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/synthetic-inputs/synthetic-policy/assembled.json",
+  "source_content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/synthetic-inputs/synthetic-policy/assembled.json",
+  "source_file_sha256": "60193b990230d45e5e57e2f674f78ea9b751c3fb2592b4b60d80ca5e83a359ef",
+  "source_content_sha256": "6c9463f61ed3111be0541967f000ea637b0e7c4693c7315a2905e4e8c47ace70",
+  "source_snapshot_file": "selected-assembled.json",
+  "content_sha256": "6c9463f61ed3111be0541967f000ea637b0e7c4693c7315a2905e4e8c47ace70",
+  "pdf_sha256": "8f1d0cd9dbf1bc7d5aee7c657f49fb04bdb668a067a2ddfe955bff6762c87f00",
+  "missing_source_pages": [],
+  "assets": [
+    {
+      "reference": "source.pdf",
+      "sha256": "8f1d0cd9dbf1bc7d5aee7c657f49fb04bdb668a067a2ddfe955bff6762c87f00"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "D001-P00001",
+      "pdf_page_number": 1,
+      "printed_page_label": "8",
+      "status": "complete",
+      "content_page_sha256": "ae79b29d7cf5068ab36a2263df3c522b6ff5a60c6076cd1c2957ddb997c4cef4",
+      "page_text_sha256": "a8cf0331c28ebf12b9097761dc3d08a6d2a463f3e39e74f489b15168290ffffb",
+      "warnings": [],
+      "diagnostics": {},
+      "blocks": [
+        {
+          "block_id": "synthetic-policy-P00001-B0001",
+          "block_sha256": "912e7d4873f033ed5cab7c050f54e134540494f1af602a3b1e35a9c8a6e1cd47",
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "block_type": "paragraph",
+          "text_start": 0,
+          "text_end": 222,
+          "extraction_method": "native_text",
+          "bbox": null,
+          "source_region_ids": [],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        }
+      ]
+    }
+  ],
+  "page_text_is_transport_view": true,
+  "policy_interpretation_performed": false
+}

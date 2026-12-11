@@ -1,0 +1,2 @@
+﻿source_id,policy_document,review_status,expected_pages,action_pages_processed,target_pages_processed,omission_audit_complete,actions_accepted,targets_accepted,cross_document_relationship,reason_when_zero
+D001,Synthetic Emissions Measurement Plan,Included — original or distinct commitments,2,2,2,True,1,2,Official Plan.pdf,

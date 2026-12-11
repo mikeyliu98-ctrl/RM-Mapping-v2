@@ -1,0 +1,100 @@
+{
+  "agent": "mapping_validation",
+  "attempt": 1,
+  "call_id": "2026-10-23_12-29-28_gpt-6-luna-REQ-4aad2a146ea4-1",
+  "completed_at": "2026-10-23T10:29:28.648893+00:00",
+  "duration_seconds": 0.0017620420549064875,
+  "input_file": "requests/67ad106c9dc63dbf8c4deb8da38de8248c628fa68adf00e476cfbb1c19269df8.json",
+  "input_sha256": "67ad106c9dc63dbf8c4deb8da38de8248c628fa68adf00e476cfbb1c19269df8",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D001-P00001"
+  ],
+  "parameters": {
+    "attempts": 1,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "high",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "decisions": [
+      {
+        "candidate_id": "D001-A00001",
+        "candidate_type": "policy_action",
+        "decision": "APPROVE",
+        "error_codes": [],
+        "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+        "failed_gates": [],
+        "roadmap_action_number": "0A",
+        "second_roadmap_action_number": null,
+        "terminology_check": "NOT_REQUIRED",
+        "terminology_note": "",
+        "validated_outcome": "High"
+      },
+      {
+        "candidate_id": "D001-T00001",
+        "candidate_type": "policy_target",
+        "decision": "APPROVE",
+        "error_codes": [],
+        "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+        "failed_gates": [],
+        "roadmap_action_number": "0A",
+        "second_roadmap_action_number": null,
+        "terminology_check": "NOT_REQUIRED",
+        "terminology_note": "",
+        "validated_outcome": "High"
+      }
+    ]
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_12-29-28_gpt-6-luna-REQ-4aad2a146ea4",
+  "response": {
+    "id": "OFFLINE-SYNTHETIC-0007",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"decisions\":[{\"candidate_id\":\"D001-A00001\",\"candidate_type\":\"policy_action\",\"decision\":\"APPROVE\",\"validated_outcome\":\"High\",\"roadmap_action_number\":\"0A\",\"second_roadmap_action_number\":null,\"failed_gates\":[],\"error_codes\":[],\"terminology_check\":\"NOT_REQUIRED\",\"terminology_note\":\"\",\"explanation\":\"Synthetic adversarial source and Roadmap precision checks passed.\"},{\"candidate_id\":\"D001-T00001\",\"candidate_type\":\"policy_target\",\"decision\":\"APPROVE\",\"validated_outcome\":\"High\",\"roadmap_action_number\":\"0A\",\"second_roadmap_action_number\":null,\"failed_gates\":[],\"error_codes\":[],\"terminology_check\":\"NOT_REQUIRED\",\"terminology_note\":\"\",\"explanation\":\"Synthetic adversarial source and Roadmap precision checks passed.\"}]}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "MappingValidationOutput",
+  "schema_sha256": "e794a27a15f72e8c4078616f6c530b3a11662a33d1abba0047bb8d97fac24264",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_5_mapping_validation",
+  "started_at": "2026-10-23T10:29:28.647134+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

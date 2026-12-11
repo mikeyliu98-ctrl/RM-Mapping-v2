@@ -1,0 +1,36 @@
+{
+  "bbox_coordinate_system": "PDF points; unavailable positions remain null",
+  "document_id": "synthetic-policy",
+  "filename": "synthetic-policy.pdf",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "bbox": null,
+          "block_id": "synthetic-policy-P00001-B0001",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "native_text",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "source_image_ref": null,
+          "source_region_ids": [],
+          "table": null,
+          "text": "SYNTHETIC TEST DATA. Not an official policy.\nSynthetic Emissions Measurement Plan\n2026; Synthetic Ministry\nThe Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": null
+        }
+      ],
+      "pdf_page_number": 1,
+      "printed_page_label": "8",
+      "schema_version": "pdf-content-v1",
+      "status": "complete",
+      "uncertainty_notes": []
+    }
+  ],
+  "pdf_sha256": "8f1d0cd9dbf1bc7d5aee7c657f49fb04bdb668a067a2ddfe955bff6762c87f00",
+  "schema_version": "pdf-content-v1",
+  "total_pdf_pages": 1
+}

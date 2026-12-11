@@ -1,0 +1,497 @@
+{
+  "runs": [
+    {
+      "run": "2026-10-30_09-10-23_gpt-6-luna+gpt-6-sol",
+      "calls": 370,
+      "cost": {
+        "status": "Incomplete / unavailable charges",
+        "total_estimated_cost": null,
+        "known_estimated_cost": 9.307151699999999,
+        "usage_complete": false,
+        "api_calls": 370,
+        "by_model": {
+          "gpt-6-luna": {
+            "status": "Unavailable / Not verified",
+            "input_cost": null,
+            "cached_input_cost": null,
+            "cache_write_cost": null,
+            "output_cost": null,
+            "total_estimated_cost": null,
+            "cost_per_page": null,
+            "cost_per_record": null,
+            "version": "content-cache-partition-cost-v1",
+            "reason": "At least one API attempt has unreported usage; total cannot be verified."
+          },
+          "gpt-6-sol": {
+            "status": "Estimated USD",
+            "input_cost": 0.0009240000000000022,
+            "cached_input_cost": 0.12754319999999975,
+            "cache_write_cost": 1.1355950000000001,
+            "output_cost": 7.342799999999998,
+            "total_estimated_cost": 8.606862199999998,
+            "cost_per_page": null,
+            "cost_per_record": null,
+            "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+            "version": "content-cache-partition-cost-v1",
+            "cache_write_accounting": "Disjoint input partition; no additive double counting"
+          }
+        },
+        "input_tokens": 5498015,
+        "output_tokens": 1368203
+      }
+    },
+    {
+      "run": "2026-10-30_09-27-04_gpt-6-luna+gpt-6-sol",
+      "calls": 265,
+      "cost": {
+        "status": "Incomplete / unavailable charges",
+        "total_estimated_cost": null,
+        "known_estimated_cost": 1.9094034250000014,
+        "usage_complete": false,
+        "api_calls": 265,
+        "by_model": {
+          "gpt-6-luna": {
+            "status": "Unavailable / Not verified",
+            "input_cost": null,
+            "cached_input_cost": null,
+            "cache_write_cost": null,
+            "output_cost": null,
+            "total_estimated_cost": null,
+            "cost_per_page": null,
+            "cost_per_record": null,
+            "version": "content-cache-partition-cost-v1",
+            "reason": "At least one API attempt has unreported usage; total cannot be verified."
+          }
+        },
+        "input_tokens": 30089522,
+        "output_tokens": 1102163
+      }
+    },
+    {
+      "run": "2026-10-30_09-51-07_gpt-6-luna+gpt-6-sol",
+      "calls": 59,
+      "cost": {
+        "status": "Incomplete / unavailable charges",
+        "total_estimated_cost": null,
+        "known_estimated_cost": 1.129492495,
+        "usage_complete": false,
+        "api_calls": 59,
+        "by_model": {
+          "gpt-6-luna": {
+            "status": "Unavailable / Not verified",
+            "input_cost": null,
+            "cached_input_cost": null,
+            "cache_write_cost": null,
+            "output_cost": null,
+            "total_estimated_cost": null,
+            "cost_per_page": null,
+            "cost_per_record": null,
+            "version": "content-cache-partition-cost-v1",
+            "reason": "At least one API attempt has unreported usage; total cannot be verified."
+          }
+        },
+        "input_tokens": 9150381,
+        "output_tokens": 230537
+      }
+    },
+    {
+      "run": "2026-10-30_10-23-16_gpt-6-luna+gpt-6-sol",
+      "calls": 669,
+      "cost": {
+        "status": "Incomplete / unavailable charges",
+        "total_estimated_cost": null,
+        "known_estimated_cost": 6.356249309999996,
+        "usage_complete": false,
+        "api_calls": 669,
+        "by_model": {
+          "gpt-6-luna": {
+            "status": "Unavailable / Not verified",
+            "input_cost": null,
+            "cached_input_cost": null,
+            "cache_write_cost": null,
+            "output_cost": null,
+            "total_estimated_cost": null,
+            "cost_per_page": null,
+            "cost_per_record": null,
+            "version": "content-cache-partition-cost-v1",
+            "reason": "At least one API attempt has unreported usage; total cannot be verified."
+          }
+        },
+        "input_tokens": 43874315,
+        "output_tokens": 2445127
+      }
+    }
+  ],
+  "total": {
+    "status": "Incomplete / unavailable charges",
+    "total_estimated_cost": null,
+    "known_estimated_cost": 18.702296929999996,
+    "usage_complete": false,
+    "api_calls": 1363,
+    "by_model": {
+      "gpt-6-luna": {
+        "status": "Unavailable / Not verified",
+        "input_cost": null,
+        "cached_input_cost": null,
+        "cache_write_cost": null,
+        "output_cost": null,
+        "total_estimated_cost": null,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "version": "content-cache-partition-cost-v1",
+        "reason": "At least one API attempt has unreported usage; total cannot be verified."
+      },
+      "gpt-6-sol": {
+        "status": "Estimated USD",
+        "input_cost": 0.0009240000000000022,
+        "cached_input_cost": 0.12754319999999975,
+        "cache_write_cost": 1.1355950000000001,
+        "output_cost": 7.342799999999998,
+        "total_estimated_cost": 8.606862199999998,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "version": "content-cache-partition-cost-v1",
+        "cache_write_accounting": "Disjoint input partition; no additive double counting"
+      }
+    },
+    "input_tokens": 88612233,
+    "output_tokens": 5146030
+  },
+  "by_stage": {
+    "pdf": {
+      "status": "Incomplete / unavailable charges",
+      "total_estimated_cost": null,
+      "known_estimated_cost": 0.4316703749999999,
+      "usage_complete": false,
+      "api_calls": 114,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Unavailable / Not verified",
+          "input_cost": null,
+          "cached_input_cost": null,
+          "cache_write_cost": null,
+          "output_cost": null,
+          "total_estimated_cost": null,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "version": "content-cache-partition-cost-v1",
+          "reason": "At least one API attempt has unreported usage; total cannot be verified."
+        }
+      },
+      "input_tokens": 3181205,
+      "output_tokens": 315675
+    },
+    "agent_1_action_extraction": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 4.124711345,
+      "known_estimated_cost": 4.124711345,
+      "usage_complete": true,
+      "api_calls": 86,
+      "by_model": {
+        "gpt-6-sol": {
+          "status": "Estimated USD",
+          "input_cost": 0.0004619999999999996,
+          "cached_input_cost": 0.06274560000000008,
+          "cache_write_cost": 0.5648375,
+          "output_cost": 3.4784899999999994,
+          "total_estimated_cost": 4.106535099999999,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        },
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 2.7000000000000004e-06,
+          "cached_input_cost": 0.00032192,
+          "cache_write_cost": 0.004520125,
+          "output_cost": 0.0133315,
+          "total_estimated_cost": 0.018176245,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 608274,
+      "output_tokens": 374512
+    },
+    "table_visual_source_audit": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.3621889,
+      "known_estimated_cost": 0.3621889,
+      "usage_complete": true,
+      "api_calls": 198,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 5.940000000000008e-05,
+          "cached_input_cost": 0.007536750000000026,
+          "cache_write_cost": 0.12181174999999995,
+          "output_cost": 0.232781,
+          "total_estimated_cost": 0.3621889,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 1728763,
+      "output_tokens": 465562
+    },
+    "agent_2_target_extraction": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 4.507368645,
+      "known_estimated_cost": 4.507368645,
+      "usage_complete": true,
+      "api_calls": 86,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 2.7000000000000004e-06,
+          "cached_input_cost": 0.00033272,
+          "cache_write_cost": 0.004569625,
+          "output_cost": 0.0021365,
+          "total_estimated_cost": 0.007041545,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        },
+        "gpt-6-sol": {
+          "status": "Estimated USD",
+          "input_cost": 0.0004619999999999996,
+          "cached_input_cost": 0.06479760000000004,
+          "cache_write_cost": 0.5707574999999999,
+          "output_cost": 3.86431,
+          "total_estimated_cost": 4.5003271,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 622378,
+      "output_tokens": 390704
+    },
+    "agent_3_action_matching": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.9142473900000002,
+      "known_estimated_cost": 0.9142473900000002,
+      "usage_complete": true,
+      "api_calls": 164,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 4.9200000000000064e-05,
+          "cached_input_cost": 0.005972939999999982,
+          "cache_write_cost": 0.6230047500000002,
+          "output_cost": 0.28522050000000004,
+          "total_estimated_cost": 0.9142473900000002,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 5581824,
+      "output_tokens": 570441
+    },
+    "agent_4_target_matching": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.38663749499999994,
+      "known_estimated_cost": 0.38663749499999994,
+      "usage_complete": true,
+      "api_calls": 63,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 1.8900000000000016e-05,
+          "cached_input_cost": 0.00248697,
+          "cache_write_cost": 0.25186462499999995,
+          "output_cost": 0.13226699999999997,
+          "total_estimated_cost": 0.38663749499999994,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 2263803,
+      "output_tokens": 264534
+    },
+    "agent_5_mapping_validation": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 3.7391361000000005,
+      "known_estimated_cost": 3.7391361000000005,
+      "usage_complete": true,
+      "api_calls": 277,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 8.309999999999962e-05,
+          "cached_input_cost": 0.012064249999999947,
+          "cache_write_cost": 2.9528067500000006,
+          "output_cost": 0.7741819999999998,
+          "total_estimated_cost": 3.7391361000000005,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 24829710,
+      "output_tokens": 1548364
+    },
+    "agent_5_omission_audit": {
+      "status": "Incomplete / unavailable charges",
+      "total_estimated_cost": null,
+      "known_estimated_cost": 4.039599965,
+      "usage_complete": false,
+      "api_calls": 311,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Unavailable / Not verified",
+          "input_cost": null,
+          "cached_input_cost": null,
+          "cache_write_cost": null,
+          "output_cost": null,
+          "total_estimated_cost": null,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "version": "content-cache-partition-cost-v1",
+          "reason": "At least one API attempt has unreported usage; total cannot be verified."
+        }
+      },
+      "input_tokens": 48327737,
+      "output_tokens": 1128602
+    },
+    "agent_5_final_conflict_arbitration": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.10541019,
+      "known_estimated_cost": 0.10541019,
+      "usage_complete": true,
+      "api_calls": 34,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 1.02e-05,
+          "cached_input_cost": 0.0012982399999999993,
+          "cache_write_cost": 0.08270925000000001,
+          "output_cost": 0.021392499999999995,
+          "total_estimated_cost": 0.10541019,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 791600,
+      "output_tokens": 42785
+    },
+    "agent_4_shortlist_revalidation": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.004170765,
+      "known_estimated_cost": 0.004170765,
+      "usage_complete": true,
+      "api_calls": 2,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 6.000000000000001e-07,
+          "cached_input_cost": 8.154000000000001e-05,
+          "cache_write_cost": 0.002927625,
+          "output_cost": 0.0011610000000000001,
+          "total_estimated_cost": 0.004170765,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 31581,
+      "output_tokens": 2322
+    },
+    "agent_5_shortlist_revalidation": {
+      "status": "Incomplete / unavailable charges",
+      "total_estimated_cost": null,
+      "known_estimated_cost": 0.06595880999999999,
+      "usage_complete": false,
+      "api_calls": 18,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Unavailable / Not verified",
+          "input_cost": null,
+          "cached_input_cost": null,
+          "cache_write_cost": null,
+          "output_cost": null,
+          "total_estimated_cost": null,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "version": "content-cache-partition-cost-v1",
+          "reason": "At least one API attempt has unreported usage; total cannot be verified."
+        }
+      },
+      "input_tokens": 480608,
+      "output_tokens": 32841
+    },
+    "agent_3_shortlist_revalidation": {
+      "status": "Estimated USD",
+      "total_estimated_cost": 0.021196950000000003,
+      "known_estimated_cost": 0.021196950000000003,
+      "usage_complete": true,
+      "api_calls": 10,
+      "by_model": {
+        "gpt-6-luna": {
+          "status": "Estimated USD",
+          "input_cost": 3.0000000000000005e-06,
+          "cached_input_cost": 0.00036869999999999996,
+          "cache_write_cost": 0.015981250000000002,
+          "output_cost": 0.004843999999999999,
+          "total_estimated_cost": 0.021196950000000003,
+          "cost_per_page": null,
+          "cost_per_record": null,
+          "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+          "version": "content-cache-partition-cost-v1",
+          "cache_write_accounting": "Disjoint input partition; no additive double counting"
+        }
+      },
+      "input_tokens": 164750,
+      "output_tokens": 9688
+    }
+  },
+  "status": {
+    "succeeded": 1337,
+    "failed": 26
+  },
+  "failed": {
+    "Error code: 503 - {'error': {'message': 'Sorry, something went wrong.', 'type': 'server_error', 'param': None, 'code': None}}": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9963504, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9791283, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 10000000, Requ": 5,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9654542, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9652008, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9724939, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9565665, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9979634, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9571990, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9504246, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9988933, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9744740, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9550699, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9741773, Reque": 1,
+    "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-6-luna in organization org-X9Va4Tk7noh6LW20FA96tKLp on tokens per min (TPM): Limit 10000000, Used 9666133, Reque": 1,
+    "Request timed out.": 6
+  }
+}

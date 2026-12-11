@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "created_at": "2026-10-28T11:53:13.946638+00:00",
+  "pdf_sha256": "77063173db5cb169bd64107d9f2d5fbe44e440092784dc0f304e80a1f497bec4",
+  "configuration_sha256": "801389a9d0300d89217a858cc8fb6460773addbb57f51500c95bd3552362f9ce",
+  "selected_pages": [
+    1
+  ],
+  "prompt_version": "source-id-structure-v1",
+  "page_checkpoints": {
+    "1": {
+      "sha256": "1b2232a3bbf33e5f572b6fcd6ef6f227f46301535453e04a2b04769f07f42e82",
+      "asset_hashes": {
+        "pdf/images/page-00001.png": "e30dcffee15636d39684d226091a75aece14dec4804ca3d9ce3d428adb3456ad",
+        "prepared/page-00001.json": "e96a5ea3292774f2fea45a162bc1a37de9a5b5bacfa3dd9e1b3accd1ad263d3b",
+        "diagnostics/page-00001.json": "9060b242b2536f7b50a947abf5feb4d6ed408e5c575af80edbf934f78f98c908"
+      },
+      "available_source_conservation": true
+    }
+  },
+  "server": null,
+  "input_kinds": [
+    "native_text",
+    "OCR text with measured coordinates"
+  ],
+  "vision_used": false,
+  "cloud_fallback": false,
+  "provider_api_cost_usd": 0,
+  "local_hardware_cost": "not measured",
+  "total_pdf_pages": 1,
+  "filename": "native_content_benchmark.pdf",
+  "requested_models": [
+    {
+      "model_id": "auto",
+      "provider": "local"
+    }
+  ],
+  "updated_at": "2026-10-28T11:53:14.043135+00:00",
+  "local_generation_calls": 0,
+  "status": "complete",
+  "completed_at": "2026-10-28T11:53:14.043412+00:00",
+  "processing_seconds": 0.09670912497676909,
+  "cumulative_processing_seconds": 0.09670912497676909,
+  "model_input_kinds": [],
+  "local_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "calls_with_unreported_usage": 0
+  },
+  "page_coverage": {
+    "complete": 1,
+    "partial": 0,
+    "unreadable": 0,
+    "failed": 0
+  },
+  "ocr_models": {},
+  "assembled_sha256": "ee6d33f4d145903c7f9a06833b58fe53f119da8ababb71b4fae8ad8282b1f3a2",
+  "zero_omissions_certified": false
+}

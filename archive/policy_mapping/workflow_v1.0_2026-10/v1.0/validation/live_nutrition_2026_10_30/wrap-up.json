@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "dfb0dd6dc03cc3cef587f254f93b0510d70ac3ca2989a4af1636ab5e696be0f0",
+  "completed_at": "2026-10-30T10:43:44.647773+00:00",
+  "new_api_requests": 0,
+  "omission_rounds": 3,
+  "package": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_10-23-16_gpt-6-luna+gpt-6-sol/partial-delivery-final/Policy_Mapping_Ethiopia_v001_2026-10-30_PARTIAL_delivery.zip",
+  "reason": "User stopped further processing. Three complete omission-review rounds found additional candidates; stable omission closure remains unproven. Five PDF pages retain content-preparation uncertainty. This workbook contains only saved, adjudicated policy rows.",
+  "source_pages_screened": 106,
+  "status": "partial_stopped_by_user",
+  "validated_counts": {
+    "policy_actions_rows": 30,
+    "policy_targets_rows": 17
+  },
+  "workbook": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_10-23-16_gpt-6-luna+gpt-6-sol/partial-delivery-final/Policy_Mapping_Ethiopia_v001_2026-10-30_PARTIAL.xlsx"
+}

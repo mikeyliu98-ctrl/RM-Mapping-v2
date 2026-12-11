@@ -1,0 +1,24 @@
+{
+  "workbook": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-10-26_PARTIAL.xlsx",
+  "rules_version": "2.7",
+  "methodology_version": "2.2",
+  "complete_export": false,
+  "partial_reason": "Partial workflow: all imported content snapshots have complete delivery",
+  "sheets": [
+    {
+      "sheet": "Policy Actions",
+      "rows": 3,
+      "columns": 13,
+      "all_exported_values_match_json": true
+    },
+    {
+      "sheet": "Policy Targets",
+      "rows": 0,
+      "columns": 20,
+      "all_exported_values_match_json": true
+    }
+  ],
+  "sheet_inspection": "{\"kind\":\"sheet\",\"id\":\"ws/aqgbji\",\"name\":\"Policy Actions\",\"index\":0,\"range\":\"A1:M4\",\"address\":\"A1:M4\"}\n{\"kind\":\"sheet\",\"id\":\"ws/60r2w7\",\"name\":\"Policy Targets\",\"index\":1,\"range\":\"A1:T1\",\"address\":\"A1:T1\"}",
+  "error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "note": "Read-only Artifact Tool verification. Main workbook was produced by the existing policy-rule exporter."
+}

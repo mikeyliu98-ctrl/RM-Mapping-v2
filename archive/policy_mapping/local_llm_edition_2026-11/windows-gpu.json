@@ -1,0 +1,9 @@
+{
+  "release": "b12004",
+  "runtime": {
+    "filename": "llama-b12004-bin-win-vulkan-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12004/llama-b12004-bin-win-vulkan-x64.zip",
+    "size": 37497997,
+    "sha256": "1f023b6f1ddca7809ae594c0a2f604db5652340b593f92b365fbefa7302b05b8"
+  }
+}

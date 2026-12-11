@@ -1,0 +1,639 @@
+{
+  "pdf_page_number": 1,
+  "atoms": [
+    {
+      "id": "P00001-N00001",
+      "text": "OFFLINE OCR BENCHMARK",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 27.57499885559082,
+        "x1": 299.4100341796875,
+        "y1": 53.680999755859375
+      },
+      "method": "native_text",
+      "font_size": 19.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 0,
+      "role": "header",
+      "band": -1,
+      "column": null
+    },
+    {
+      "id": "P00001-N00002",
+      "text": "Energy access summary - synthetic test figures only.",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 65.0999984741211,
+        "x1": 325.09197998046875,
+        "y1": 81.58799743652344
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 1,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00003",
+      "text": "Figure 1. Electricity access by year",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 108.0250015258789,
+        "x1": 245.83697509765625,
+        "y1": 125.88700103759766
+      },
+      "method": "native_text",
+      "font_size": 13.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 2,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00015",
+      "text": "62%",
+      "bbox": {
+        "x0": 418.0,
+        "y0": 183.10000610351562,
+        "x1": 442.0119934082031,
+        "y1": 199.58799743652344
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 3,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00004",
+      "text": "51%",
+      "bbox": {
+        "x0": 278.0,
+        "y0": 205.10000610351562,
+        "x1": 302.0119934082031,
+        "y1": 221.58799743652344
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 4,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00005",
+      "text": "42%",
+      "bbox": {
+        "x0": 138.0,
+        "y0": 223.10000610351562,
+        "x1": 162.01199340820312,
+        "y1": 239.58799743652344
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 5,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00006",
+      "text": "2023",
+      "bbox": {
+        "x0": 136.0,
+        "y0": 337.1000061035156,
+        "x1": 162.68798828125,
+        "y1": 353.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 6,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00007",
+      "text": "2024",
+      "bbox": {
+        "x0": 276.0,
+        "y0": 337.1000061035156,
+        "x1": 302.68798828125,
+        "y1": 353.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 7,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00016",
+      "text": "2025",
+      "bbox": {
+        "x0": 416.0,
+        "y0": 337.1000061035156,
+        "x1": 442.68798828125,
+        "y1": 353.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 8,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00008",
+      "text": "Table 1. Solar pumping summary",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 386.0249938964844,
+        "x1": 236.45095825195312,
+        "y1": 403.8869934082031
+      },
+      "method": "native_text",
+      "font_size": 13.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 9,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00009",
+      "text": "Indicator",
+      "bbox": {
+        "x0": 57.0,
+        "y0": 438.1000061035156,
+        "x1": 103.01998901367188,
+        "y1": 454.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 10,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00017",
+      "text": "Value",
+      "bbox": {
+        "x0": 377.0,
+        "y0": 438.1000061035156,
+        "x1": 407.6839904785156,
+        "y1": 454.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 11,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00010",
+      "text": "Sites surveyed",
+      "bbox": {
+        "x0": 57.0,
+        "y0": 478.1000061035156,
+        "x1": 135.69598388671875,
+        "y1": 494.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 12,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00018",
+      "text": "27",
+      "bbox": {
+        "x0": 377.0,
+        "y0": 478.1000061035156,
+        "x1": 390.343994140625,
+        "y1": 494.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 13,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00011",
+      "text": "Annual savings",
+      "bbox": {
+        "x0": 57.0,
+        "y0": 518.0999755859375,
+        "x1": 138.37197875976562,
+        "y1": 534.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 14,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00019",
+      "text": "18.5 MWh",
+      "bbox": {
+        "x0": 377.0,
+        "y0": 518.0999755859375,
+        "x1": 431.6839904785156,
+        "y1": 534.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 15,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00012",
+      "text": "Coverage",
+      "bbox": {
+        "x0": 57.0,
+        "y0": 558.0999755859375,
+        "x1": 109.01998901367188,
+        "y1": 574.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 16,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00020",
+      "text": "Rural areas",
+      "bbox": {
+        "x0": 377.0,
+        "y0": 558.0999755859375,
+        "x1": 439.0159912109375,
+        "y1": 574.5880126953125
+      },
+      "method": "native_text",
+      "font_size": 12.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 17,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00013",
+      "text": "Footnote: All numbers are synthetic and are not policy commitments.",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 629.25,
+        "x1": 349.0099182128906,
+        "y1": 642.989990234375
+      },
+      "method": "native_text",
+      "font_size": 10.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 18,
+      "role": "body",
+      "band": 0,
+      "column": null
+    },
+    {
+      "id": "P00001-N00014",
+      "text": "Printed page 91",
+      "bbox": {
+        "x0": 45.0,
+        "y0": 743.25,
+        "x1": 115.59998321533203,
+        "y1": 756.989990234375
+      },
+      "method": "native_text",
+      "font_size": 10.0,
+      "confidence": null,
+      "image_ref": null,
+      "order": 19,
+      "role": "body",
+      "band": 0,
+      "column": null
+    }
+  ],
+  "grids": [
+    {
+      "bbox": {
+        "x0": 45.0,
+        "y0": 425.0,
+        "x1": 555.0,
+        "y1": 585.0
+      },
+      "row_count": 4,
+      "column_count": 2,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 45.0,
+            "y0": 425.0,
+            "x1": 365.0,
+            "y1": 465.0
+          }
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 45.0,
+            "y0": 465.0,
+            "x1": 365.0,
+            "y1": 505.0
+          }
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 45.0,
+            "y0": 505.0,
+            "x1": 365.0,
+            "y1": 545.0
+          }
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 45.0,
+            "y0": 545.0,
+            "x1": 365.0,
+            "y1": 585.0
+          }
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 365.0,
+            "y0": 425.0,
+            "x1": 555.0,
+            "y1": 465.0
+          }
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 365.0,
+            "y0": 465.0,
+            "x1": 555.0,
+            "y1": 505.0
+          }
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 365.0,
+            "y0": 505.0,
+            "x1": 555.0,
+            "y1": 545.0
+          }
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 365.0,
+            "y0": 545.0,
+            "x1": 555.0,
+            "y1": 585.0
+          }
+        }
+      ],
+      "method": "native_pdf_grid",
+      "header_rows": [
+        0
+      ]
+    },
+    {
+      "bbox": {
+        "x0": 127.0,
+        "y0": 206.0,
+        "x1": 453.0,
+        "y1": 330.0
+      },
+      "row_count": 3,
+      "column_count": 2,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 136.0,
+            "y0": 337.1000061035156,
+            "x1": 162.68798828125,
+            "y1": 353.5880126953125
+          },
+          "source_ids": [
+            "P00001-N00006"
+          ]
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 223.10000610351562,
+            "x1": 162.01199340820312,
+            "y1": 239.58799743652344
+          },
+          "source_ids": [
+            "P00001-N00005"
+          ]
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 276.0,
+            "y0": 337.1000061035156,
+            "x1": 302.68798828125,
+            "y1": 353.5880126953125
+          },
+          "source_ids": [
+            "P00001-N00007"
+          ]
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 278.0,
+            "y0": 205.10000610351562,
+            "x1": 302.0119934082031,
+            "y1": 221.58799743652344
+          },
+          "source_ids": [
+            "P00001-N00004"
+          ]
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 416.0,
+            "y0": 337.1000061035156,
+            "x1": 442.68798828125,
+            "y1": 353.5880126953125
+          },
+          "source_ids": [
+            "P00001-N00016"
+          ]
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "row_span": 1,
+          "column_span": 1,
+          "bbox": {
+            "x0": 418.0,
+            "y0": 183.10000610351562,
+            "x1": 442.0119934082031,
+            "y1": 199.58799743652344
+          },
+          "source_ids": [
+            "P00001-N00015"
+          ]
+        }
+      ],
+      "method": "explicit_labelled_bar_data",
+      "header_rows": [],
+      "source_bar_boxes": [
+        {
+          "x0": 127.0,
+          "y0": 246.0,
+          "x1": 173.0,
+          "y1": 330.0
+        },
+        {
+          "x0": 267.0,
+          "y0": 228.0,
+          "x1": 313.0,
+          "y1": 330.0
+        },
+        {
+          "x0": 407.0,
+          "y0": 206.0,
+          "x1": 453.0,
+          "y1": 330.0
+        }
+      ],
+      "association_basis": "One printed value above each measured filled bar and one unique label below the same bar; no height estimation"
+    }
+  ],
+  "ocr_runs": [],
+  "warnings": [],
+  "deduplicated": [],
+  "picture_decisions": [],
+  "source_images": [
+    {
+      "ref": "pdf/images/page-00001.png",
+      "bbox": {
+        "x0": 0.0,
+        "y0": 0.0,
+        "x1": 600.0,
+        "y1": 800.0
+      },
+      "sha256": "e30dcffee15636d39684d226091a75aece14dec4804ca3d9ce3d428adb3456ad",
+      "kind": "page"
+    }
+  ],
+  "original_rotation": 0,
+  "width": 600.0,
+  "height": 800.0,
+  "printed_page_label": "91",
+  "native_reliable": true,
+  "layout": {
+    "version": "content-bands-v3",
+    "multi_column": false,
+    "left_column_start": null,
+    "right_column_start": null,
+    "gutter_x": null,
+    "spanning_bands": [],
+    "native_continuation_band_annotations": [],
+    "basis": "Native positions and wide source figure/table geometry; heuristic requiring source review"
+  },
+  "discarded_graphical_ocr": [],
+  "chart_data_tables": 1,
+  "unresolved_chart_relationships": false
+}

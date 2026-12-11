@@ -1,0 +1,14 @@
+--- PDF page 1 ---
+OFFLINE OCR BENCHMARK
+Energy access summary - synthetic test figures only.
+Figure 1. Electricity access by year
+2023 | 42%
+2024 | 51%
+2025 | 62%
+Table 1. Solar pumping summary
+Indicator | Value
+Sites surveyed | 27
+Annual savings | 18.5 MWh
+Coverage | Rural areas
+Footnote: All numbers are synthetic and are not policy commitments.
+Printed page 91

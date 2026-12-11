@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "json_and_log_bytes": 21401043,
+    "audit_storage_bytes": 9533459,
+    "total_bytes": 27781667,
+    "analytical_rows_identical_after_resume": true,
+    "real_api_calls": 0
+  },
+  "optimized": {
+    "mode": "optimized-final",
+    "json_and_log_bytes": 9482254,
+    "audit_storage_bytes": 1478701,
+    "total_bytes": 14804397,
+    "analytical_rows_identical_after_resume": true,
+    "real_api_calls": 0
+  },
+  "reductions_percent": {
+    "json_and_log_bytes": 55.69,
+    "audit_storage_bytes": 84.49,
+    "total_bytes": 46.71
+  },
+  "method": "Same synthetic two-document inputs and scripted clients; one-click and pause/resume execution. Includes frozen provenance and all JSON/log artifacts.",
+  "historical_user_files_modified": false,
+  "real_api_calls": 0
+}

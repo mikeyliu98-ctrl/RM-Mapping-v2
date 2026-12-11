@@ -1,0 +1,212 @@
+{
+  "advisory_diagnostics": {
+    "19": "Native wording is present; a portrait name badge is uncertain. No body-text omission detected by native comparison.",
+    "22_and_28": "Strict page status remains partial from source picture/table geometry; content auditor accepted both. Delivery continues automatically.",
+    "23": "Native text preserves the ligature fragment identiﬁ ed; its asymmetric normalization causes a false missing-word flag. Percent ranges are correctly split into Value and Unit columns; literal field matching still warns.",
+    "30": "All native words are retained, including the locally recovered Finishers label. Diagram association/conversion remains uncertain; source image is retained."
+  },
+  "audit_pages": [
+    16,
+    19,
+    22,
+    23,
+    24,
+    28,
+    30,
+    40
+  ],
+  "cost_note": "Workflow manifest counts only new requests. Nested content workflow also retains the 21 reused successful receipts; its cumulative cost is not the price of this test.",
+  "document_sha256": "aa074422b49860fd0c4bcaab8b5474e2fe0594c354e321553a2b7b9035905f29",
+  "duration_note": "Driver elapsed_seconds measures the actual recovery test, including final logbook delivery. Nested raw extraction timing is inherited from the historical seed; nested efficient-workflow timing measures its post-recovery audit/assembly phase.",
+  "elapsed_seconds": 187.561,
+  "failed_new_api_calls": 0,
+  "failed_pages": [],
+  "frozen_verification": "passed",
+  "handoff_ordered_block_copy_verified": true,
+  "historical_plus_current_reported_cost": {
+    "scope": "Raw extraction plus verification reported token charges; incomplete usage stays unavailable",
+    "status": "verified estimates",
+    "total_estimated_cost": 0.23763950499999995
+  },
+  "human_review_required": false,
+  "import_status": "completed_with_warnings",
+  "imported_page_units": 44,
+  "logbook_hash_chain_rows": 216,
+  "missing_source_images": [],
+  "model_settings": {
+    "audit_workers": 100,
+    "auditor": {
+      "attempts": 1,
+      "max_output_tokens": 16000,
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "reasoning_effort": "high",
+      "timeout_seconds": 180
+    },
+    "document_workers": 200,
+    "extractor": {
+      "attempts": 2,
+      "max_output_tokens": 32000,
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "reasoning_effort": "low",
+      "timeout_seconds": 600
+    },
+    "page_workers": 100,
+    "preparation": {
+      "content_rules_version": 5,
+      "detail_dpi": 300,
+      "estimate_chart_values": false,
+      "image_detail": "high",
+      "image_selection_strategy": "selective",
+      "input_mode": "hybrid",
+      "max_detail_crops": 8,
+      "max_detail_pixels": 4000000,
+      "max_pdf_pages": 1000,
+      "max_render_pixels": 20000000,
+      "max_visual_pixels": 4000000,
+      "max_visual_regions": 12,
+      "min_image_area_ratio": 0.04,
+      "min_native_characters": 80,
+      "ocr": true,
+      "ocr_dpi": 200,
+      "ocr_language": "eng",
+      "ocr_tessdata": null,
+      "preparation_workers": 10,
+      "render_dpi": 180,
+      "send_detail_crops": true,
+      "source_comparison_version": 3,
+      "visual_content_policy": "text_and_chart_tables",
+      "visual_ocr": true,
+      "visual_ocr_dpi": 400
+    }
+  },
+  "new_api_calls": 24,
+  "new_audit_calls": 8,
+  "new_cost": {
+    "api_calls": 24,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_accounting": "Disjoint input partition; no additive double counting",
+        "cache_write_cost": 0.000835,
+        "cached_input_cost": 0.0008644799999999999,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": 0.09777260000000004,
+        "output_cost": 0.03424699999999999,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "status": "Estimated USD",
+        "total_estimated_cost": 0.13371908000000005,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 1070854,
+    "known_estimated_cost": 0.13371908000000005,
+    "output_tokens": 68494,
+    "status": "Estimated USD",
+    "total_estimated_cost": 0.13371908000000005,
+    "usage_complete": true
+  },
+  "new_extraction_calls": 16,
+  "page_status_counts": {
+    "complete": 41,
+    "partial": 3
+  },
+  "pages": 44,
+  "peak_concurrent_api_calls": 15,
+  "regression_tests": {
+    "network_recovery": 7,
+    "result": "passed"
+  },
+  "reused_pages": 28,
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_09-48-45_gpt-6-luna+gpt-6-sol",
+  "schema_valid": true,
+  "scope": "PDF extraction, selective content audit and local policy handoff validation; no policy-model calls",
+  "source_image_refs": 119,
+  "spot_checks": {
+    "page_36_attribution": true,
+    "page_36_university_quote": true,
+    "page_37_footnote": true,
+    "page_3_title": true,
+    "page_41_title": true,
+    "page_43_blank_no_invented_text": true
+  },
+  "status": "passed_with_advisory_warnings",
+  "table_handoff": {
+    "notes": "Local source-image preparation only. No downstream policy model calls were made.",
+    "pages": 44,
+    "table_pages": [
+      {
+        "image_exists": true,
+        "image_sha256": "ec4422e75e59c62c1e9145a64b14b01e29375ea01d7d1aa4e69cdb8e29aef3fd",
+        "pdf_page_number": 16,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "b6acdc07373ba0addfd1a15429bcc244b558fd8162851e098418e0288aef14f3",
+        "pdf_page_number": 23,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "871c92e107e42e4a854cba734da542d9ec1e569625c58054d24feeb0c96af18c",
+        "pdf_page_number": 24,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "a11dad034f304bb9d453d8786fbc985e3d85d7ab7e5df049aec79aa1d82b45a5",
+        "pdf_page_number": 38,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "105d492f45c501232923aa5564b291de79f86cf49229bc2fa94b2c1f905bcad1",
+        "pdf_page_number": 39,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "dae9b44031f9790b8e8c0df6dbed141cf2a3c3c91a139f8d29a39681bf28554a",
+        "pdf_page_number": 40,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      },
+      {
+        "image_exists": true,
+        "image_sha256": "331a3d797249afeddad6781e3b9ef26df0dfbcda58f70d5d827a43665b076169",
+        "pdf_page_number": 41,
+        "source": "verified_frozen_pdf",
+        "table_image_primary": "true"
+      }
+    ]
+  },
+  "warning_pages": [
+    2,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    28,
+    30,
+    32,
+    33,
+    34,
+    36,
+    37,
+    40,
+    41
+  ],
+  "zero_omissions_certified": false
+}

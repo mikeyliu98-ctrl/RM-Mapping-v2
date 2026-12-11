@@ -1,0 +1,117 @@
+{
+  "agent": "target_extraction",
+  "attempt": 1,
+  "call_id": "2026-10-23_12-20-09_gpt-6-luna-REQ-4dd908270193-1",
+  "completed_at": "2026-10-23T10:20:09.578281+00:00",
+  "duration_seconds": 0.001733332988806069,
+  "input_file": "requests/1768a2c251a1a18d25f517c54c5c4d2a16d11b4407ca9f347eec2ba76ca74cfc.json",
+  "input_sha256": "1768a2c251a1a18d25f517c54c5c4d2a16d11b4407ca9f347eec2ba76ca74cfc",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D001-P00001"
+  ],
+  "parameters": {
+    "attempts": 1,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "low",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "completion": {
+      "assigned_page_ids": [
+        "D001-P00001"
+      ],
+      "chunk_id": "D001-C0001",
+      "completion_status": "COMPLETE",
+      "failed_or_unresolved_page_ids": [],
+      "processed_page_ids": [
+        "D001-P00001"
+      ]
+    },
+    "rejected_candidates": [],
+    "targets": [
+      {
+        "atomic_measure": "measurement coverage endpoint",
+        "audit_notes": "",
+        "baseline_value": null,
+        "baseline_year": null,
+        "beneficiary_or_coverage": "",
+        "by_when": "2030",
+        "candidate_status": "Pending",
+        "document_context_page_ids": [],
+        "domain": "Data",
+        "evidence_quote": "Increase measurement coverage to 30 percent by 2030.",
+        "extraction_explanation": "",
+        "page_or_section": "PDF p. 1; printed p. 8",
+        "policy_document": "Synthetic Emissions Measurement Plan",
+        "publisher": "Synthetic Ministry",
+        "semantic_relation": null,
+        "source_language": "",
+        "source_term": "",
+        "source_unit_ids": [
+          "D001-P00001"
+        ],
+        "target": "Increase measurement coverage to 30 percent",
+        "target_context": "Absolute increase target value",
+        "target_description": "Increase measurement coverage",
+        "target_numeric_value": 30.0,
+        "terminology_check_required": false,
+        "terminology_note": "",
+        "terminology_reference": "",
+        "units": "percent",
+        "year": "2026"
+      }
+    ]
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_12-20-09_gpt-6-luna-REQ-4dd908270193",
+  "response": {
+    "id": "OFFLINE-SYNTHETIC-0003",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"completion\":{\"chunk_id\":\"D001-C0001\",\"assigned_page_ids\":[\"D001-P00001\"],\"processed_page_ids\":[\"D001-P00001\"],\"failed_or_unresolved_page_ids\":[],\"completion_status\":\"COMPLETE\"},\"targets\":[{\"terminology_check_required\":false,\"source_term\":\"\",\"source_language\":\"\",\"document_context_page_ids\":[],\"terminology_reference\":\"\",\"semantic_relation\":null,\"terminology_note\":\"\",\"proposed_domain\":\"Data\",\"proposed_target_description\":\"Increase measurement coverage\",\"target\":\"Increase measurement coverage to 30 percent\",\"target_numeric_value\":30.0,\"units\":\"percent\",\"evidence_span\":\"Increase measurement coverage to 30 percent by 2030.\",\"locator\":\"PDF p. 1; printed p. 8\",\"page_ids\":[\"D001-P00001\"],\"atomic_measure\":\"measurement coverage endpoint\",\"by_when\":\"2030\",\"baseline_value\":null,\"baseline_year\":null,\"proposed_target_context\":\"Absolute increase target value\",\"beneficiary_or_coverage\":\"\",\"audit_notes\":\"\",\"candidate_status\":\"Pending\",\"year\":\"2026\",\"policy_document\":\"Synthetic Emissions Measurement Plan\",\"publisher\":\"Synthetic Ministry\",\"extraction_explanation\":\"\"}],\"rejected_candidates\":[]}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "ChunkTargetExtractionOutput",
+  "schema_sha256": "ba46a8928913c6625b6b1d619a78f1963b777904b43751b9da050bb363b64786",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_2_target_extraction",
+  "started_at": "2026-10-23T10:20:09.576550+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

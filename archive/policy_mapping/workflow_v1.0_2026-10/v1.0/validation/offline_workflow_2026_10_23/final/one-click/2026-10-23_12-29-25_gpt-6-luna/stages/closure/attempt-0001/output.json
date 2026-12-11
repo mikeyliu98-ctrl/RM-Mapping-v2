@@ -1,0 +1,680 @@
+{
+  "documents": [
+    {
+      "chunk_audit": [
+        {
+          "attempts": 1,
+          "chunk_id": "D001-C0001",
+          "context_unit_ids": [],
+          "error": "",
+          "primary_unit_ids": [
+            "D001-P00001"
+          ],
+          "source_id": "D001",
+          "split_depth": 0,
+          "stage": "agent_5_omission_audit_pass_1",
+          "status": "complete"
+        }
+      ],
+      "filename": "synthetic-policy.pdf",
+      "mapping": {
+        "action_matches": [
+          {
+            "candidate_id": "D001-A00001",
+            "evaluated_options": [
+              {
+                "actor_or_beneficiary_match": true,
+                "assessment": "Synthetic test fixture: complete 0A criteria supplied and evaluated.",
+                "disqualifier_triggered": false,
+                "failure_codes": [],
+                "intervention_match": true,
+                "mandatory_qualifiers_match": true,
+                "mechanism_match": true,
+                "object_match": true,
+                "outcome_match": true,
+                "roadmap_action_number": "0A",
+                "scale_match": true,
+                "stronger_candidate_exists": false
+              }
+            ],
+            "explanation": "Synthetic fixture matches supplied full 0A criteria.",
+            "instrument_check": "",
+            "outcome": "High",
+            "roadmap_action_number": "0A",
+            "stronger_alternative_test": "",
+            "terminology_check": "NOT_REQUIRED",
+            "terminology_note": ""
+          }
+        ],
+        "action_rows": [
+          {
+            "alignment_with_roadmap": "High",
+            "country": "Synthetic Demonstration Country",
+            "domain": "Data",
+            "evidence_quote": "The Ministry shall establish farm-level emissions measurement.",
+            "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+            "instrument_type": "Data system",
+            "links_to_which_Roadmap_Action": "Improve emissions measurement at the farm and project level",
+            "links_to_which_Roadmap_Action_number": "0A",
+            "page_or_section": "PDF p. 1; printed p. 8",
+            "policy_action": "Establish farm-level emissions measurement",
+            "policy_document": "Synthetic Emissions Measurement Plan",
+            "publisher": "Synthetic Ministry",
+            "year": "2026"
+          }
+        ],
+        "extraction": {
+          "action_origin_pages": {
+            "D001-C0001": [
+              "D001-P00001"
+            ]
+          },
+          "actions": [
+            {
+              "atomic_measure": "farm-level emissions measurement system",
+              "audit_notes": "",
+              "candidate_id": "D001-A00001",
+              "candidate_status": "Pending",
+              "document_context_page_ids": [],
+              "domain": "Data",
+              "evidence_quote": "The Ministry shall establish farm-level emissions measurement.",
+              "extraction_explanation": "",
+              "instrument_type": "Data system",
+              "numeric_target_present": false,
+              "origin_chunk_id": "D001-C0001",
+              "page_or_section": "PDF p. 1; printed p. 8",
+              "policy_action": "Establish farm-level emissions measurement",
+              "policy_document": "Synthetic Emissions Measurement Plan",
+              "publisher": "Synthetic Ministry",
+              "semantic_relation": null,
+              "source_id": "D001",
+              "source_language": "",
+              "source_term": "",
+              "source_unit_ids": [
+                "D001-P00001"
+              ],
+              "terminology_check_required": false,
+              "terminology_note": "",
+              "terminology_reference": "",
+              "year": "2026"
+            }
+          ],
+          "chunk_audit": [
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0001",
+              "context_unit_ids": [],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00001"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_1_action_extraction",
+              "status": "complete"
+            },
+            {
+              "attempts": 1,
+              "chunk_id": "D001-C0001",
+              "context_unit_ids": [],
+              "error": "",
+              "primary_unit_ids": [
+                "D001-P00001"
+              ],
+              "source_id": "D001",
+              "split_depth": 0,
+              "stage": "agent_2_target_extraction",
+              "status": "complete"
+            }
+          ],
+          "extraction_decisions": [],
+          "next_action_sequence": 2,
+          "next_target_sequence": 2,
+          "runtime": {
+            "authoritative_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D001/source.pdf",
+            "chunks": [
+              {
+                "chunk_id": "D001-C0001",
+                "context_after_ids": [],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D001-P00001"
+                ],
+                "source_id": "D001",
+                "split_depth": 0
+              }
+            ],
+            "reader_notes": [
+              "Imported frozen PDF content; no PDF re-extraction was performed."
+            ],
+            "record": {
+              "accessibility_status": "Accessible",
+              "action_coverage_complete": true,
+              "action_processed_page_ids": [
+                "D001-P00001"
+              ],
+              "actions_accepted": 1,
+              "actions_found": 1,
+              "actions_rejected": 0,
+              "authoritative_pdf_sha256": "607beef647cc60cfdf290d9c77f1e36a8441d3f2926b67d9ca3a3c8d45a4e4af",
+              "candidate_adjudication_complete": true,
+              "candidate_search_complete": true,
+              "complete_official_title": "Synthetic Emissions Measurement Plan",
+              "country": "Synthetic Demonstration Country",
+              "current_review_state": "Final disposition",
+              "duplicate_of_source_id": null,
+              "exact_uploaded_filename": "synthetic-policy.pdf",
+              "expected_page_ids": [
+                "D001-P00001"
+              ],
+              "failure_reason": "",
+              "file_identifier": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D001/assembled.json",
+              "file_sha256": "607beef647cc60cfdf290d9c77f1e36a8441d3f2926b67d9ca3a3c8d45a4e4af",
+              "final_disposition": "Included — original or distinct commitments",
+              "legal_status": "",
+              "normalized_text_sha256": "a8cf0331c28ebf12b9097761dc3d08a6d2a463f3e39e74f489b15168290ffffb",
+              "official_status": "",
+              "omission_audit_complete": true,
+              "omission_audit_passes": 1,
+              "publisher": "Synthetic Ministry",
+              "source_id": "D001",
+              "state_history": [
+                {
+                  "at_utc": "2026-10-23T10:29:26.004444+00:00",
+                  "from_state": "Queued",
+                  "reason": "Independent frozen Agent 1/2 branches passed all-page coverage.",
+                  "to_state": "Agent 1/2 extraction complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.082814+00:00",
+                  "from_state": "Agent 1/2 extraction complete",
+                  "reason": "Agents 3 and 4 adjudicated all current candidates.",
+                  "to_state": "Agent 3/4 matching complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.151940+00:00",
+                  "from_state": "Agent 3/4 matching complete",
+                  "reason": "Agent 5 completed adversarial precision validation.",
+                  "to_state": "Agent 5 precision validation complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.253316+00:00",
+                  "from_state": "Agent 5 precision validation complete",
+                  "reason": "Agent 5 mandatory omission audit pass 1 started.",
+                  "to_state": "Agent 5 omission audit pending"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.273351+00:00",
+                  "from_state": "Agent 5 omission audit pending",
+                  "reason": "Controlled workflow document closure completed.",
+                  "to_state": "Final disposition"
+                }
+              ],
+              "target_coverage_complete": true,
+              "target_processed_page_ids": [
+                "D001-P00001"
+              ],
+              "targets_accepted": 1,
+              "targets_found": 1,
+              "targets_rejected": 0,
+              "total_pdf_pages": 1,
+              "year": "2026",
+              "zero_row_challenge_complete": false
+            },
+            "review": {
+              "accessibility_status": "Accessible",
+              "action_candidates_accepted": 1,
+              "action_candidates_found": 1,
+              "action_candidates_rejected": 0,
+              "action_processed_page_ids": [
+                "D001-P00001"
+              ],
+              "complete_official_title": "Synthetic Emissions Measurement Plan",
+              "current_review_state": "Final disposition",
+              "exact_filename": "synthetic-policy.pdf",
+              "expected_page_ids": [
+                "D001-P00001"
+              ],
+              "final_document_disposition": "Included — original or distinct commitments",
+              "omission_audit_summary": "Synthetic document and complete candidate ledger rechecked; no missed commitments.",
+              "publication_or_adoption_year": "2026",
+              "publisher": "Synthetic Ministry",
+              "rejection_records": [],
+              "source_id": "D001",
+              "target_candidates_accepted": 1,
+              "target_candidates_found": 1,
+              "target_candidates_rejected": 0,
+              "target_processed_page_ids": [
+                "D001-P00001"
+              ],
+              "total_pdf_pages": 1,
+              "zero_row_challenge_summary": ""
+            },
+            "source_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D001/assembled.json",
+            "units": [
+              {
+                "image_path": null,
+                "layout_sensitive": false,
+                "locator": "PDF p. 1; printed p. 8",
+                "metadata": {
+                  "authoritative_pdf_page": "1",
+                  "content_block_refs": "[\"synthetic-policy-P00001-B0001\"]",
+                  "content_page_sha256": "ae79b29d7cf5068ab36a2263df3c522b6ff5a60c6076cd1c2957ddb997c4cef4",
+                  "document_id": "synthetic-policy",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "607beef647cc60cfdf290d9c77f1e36a8441d3f2926b67d9ca3a3c8d45a4e4af",
+                  "printed_page_label": "8",
+                  "provenance_ref": "documents/D001/provenance.json#/pages/0",
+                  "tables": "[]"
+                },
+                "page_number": 1,
+                "section_title": "",
+                "text": "SYNTHETIC TEST DATA. Not an official policy.\nSynthetic Emissions Measurement Plan\n2026; Synthetic Ministry\nThe Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+                "unit_id": "D001-P00001",
+                "unreadable": false
+              }
+            ]
+          },
+          "target_origin_pages": {
+            "D001-C0001": [
+              "D001-P00001"
+            ]
+          },
+          "targets": [
+            {
+              "atomic_measure": "measurement coverage endpoint",
+              "audit_notes": "",
+              "baseline_value": null,
+              "baseline_year": null,
+              "beneficiary_or_coverage": "",
+              "by_when": "2030",
+              "candidate_id": "D001-T00001",
+              "candidate_status": "Pending",
+              "document_context_page_ids": [],
+              "domain": "Data",
+              "evidence_quote": "Increase measurement coverage to 30 percent by 2030.",
+              "extraction_explanation": "",
+              "origin_chunk_id": "D001-C0001",
+              "page_or_section": "PDF p. 1; printed p. 8",
+              "policy_document": "Synthetic Emissions Measurement Plan",
+              "publisher": "Synthetic Ministry",
+              "semantic_relation": null,
+              "source_id": "D001",
+              "source_language": "",
+              "source_term": "",
+              "source_unit_ids": [
+                "D001-P00001"
+              ],
+              "target": "Increase measurement coverage to 30 percent",
+              "target_context": "Absolute increase target value",
+              "target_description": "Increase measurement coverage",
+              "target_numeric_value": 30.0,
+              "terminology_check_required": false,
+              "terminology_note": "",
+              "terminology_reference": "",
+              "units": "percent",
+              "year": "2026"
+            }
+          ]
+        },
+        "mapping_validations": [
+          {
+            "candidate_id": "D001-A00001",
+            "candidate_type": "policy_action",
+            "decision": "APPROVE",
+            "error_codes": [],
+            "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+            "failed_gates": [],
+            "roadmap_action_number": "0A",
+            "second_roadmap_action_number": null,
+            "terminology_check": "NOT_REQUIRED",
+            "terminology_note": "",
+            "validated_outcome": "High"
+          },
+          {
+            "candidate_id": "D001-T00001",
+            "candidate_type": "policy_target",
+            "decision": "APPROVE",
+            "error_codes": [],
+            "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+            "failed_gates": [],
+            "roadmap_action_number": "0A",
+            "second_roadmap_action_number": null,
+            "terminology_check": "NOT_REQUIRED",
+            "terminology_note": "",
+            "validated_outcome": "High"
+          }
+        ],
+        "target_matches": [
+          {
+            "candidate_id": "D001-T00001",
+            "evaluated_options": [
+              {
+                "actor_or_beneficiary_match": true,
+                "assessment": "Synthetic test fixture: complete 0A criteria supplied and evaluated.",
+                "disqualifier_triggered": false,
+                "failure_codes": [],
+                "intervention_match": true,
+                "mandatory_qualifiers_match": true,
+                "mechanism_match": true,
+                "object_match": true,
+                "outcome_match": true,
+                "roadmap_action_number": "0A",
+                "scale_match": true,
+                "stronger_candidate_exists": false
+              }
+            ],
+            "explanation": "Synthetic fixture matches supplied full 0A criteria.",
+            "outcome": "High",
+            "roadmap_action_number": "0A",
+            "second_roadmap_action_number": null,
+            "stronger_alternative_test": "",
+            "target_semantics_check": "",
+            "terminology_check": "NOT_REQUIRED",
+            "terminology_note": ""
+          }
+        ],
+        "target_rows": [
+          {
+            "alignment_with_roadmap": "High",
+            "baseline_value": null,
+            "baseline_year": null,
+            "by_when": "2030",
+            "country": "Synthetic Demonstration Country",
+            "domain": "Data",
+            "evidence_quote": "Increase measurement coverage to 30 percent by 2030.",
+            "explanation": "Synthetic adversarial source and Roadmap precision checks passed.",
+            "links_to_which_Roadmap_Action": "Improve emissions measurement at the farm and project level",
+            "links_to_which_Roadmap_Action_number": "0A",
+            "page_or_section": "PDF p. 1; printed p. 8",
+            "policy_document": "Synthetic Emissions Measurement Plan",
+            "publisher": "Synthetic Ministry",
+            "second_Roadmap_Action_linkage": null,
+            "target": "Increase measurement coverage to 30 percent",
+            "target_context": "Absolute increase target value",
+            "target_description": "Increase measurement coverage",
+            "target_numeric_value": 30.0,
+            "units": "percent",
+            "year": "2026"
+          }
+        ]
+      },
+      "omission_audits": [
+        {
+          "audit_explanation": "Synthetic document and complete candidate ledger rechecked; no missed commitments.",
+          "challenge_complete": true,
+          "new_actions_found": 0,
+          "new_targets_found": 0,
+          "pass_number": 1,
+          "processed_page_ids": [
+            "D001-P00001"
+          ],
+          "source_id": "D001"
+        }
+      ],
+      "source_id": "D001",
+      "status": "complete",
+      "upstream_content_partial": false
+    },
+    {
+      "chunk_audit": [
+        {
+          "attempts": 1,
+          "chunk_id": "D002-C0001",
+          "context_unit_ids": [],
+          "error": "",
+          "primary_unit_ids": [
+            "D002-P00001"
+          ],
+          "source_id": "D002",
+          "split_depth": 0,
+          "stage": "agent_5_omission_audit_pass_1",
+          "status": "complete"
+        },
+        {
+          "attempts": 1,
+          "chunk_id": "D002-C0001",
+          "context_unit_ids": [],
+          "error": "",
+          "primary_unit_ids": [
+            "D002-P00001"
+          ],
+          "source_id": "D002",
+          "split_depth": 0,
+          "stage": "agent_5_zero_row_challenge_pass_1",
+          "status": "complete"
+        }
+      ],
+      "filename": "synthetic-background.pdf",
+      "mapping": {
+        "action_matches": [],
+        "action_rows": [],
+        "extraction": {
+          "action_origin_pages": {
+            "D002-C0001": [
+              "D002-P00001"
+            ]
+          },
+          "actions": [],
+          "chunk_audit": [
+            {
+              "attempts": 1,
+              "chunk_id": "D002-C0001",
+              "context_unit_ids": [],
+              "error": "",
+              "primary_unit_ids": [
+                "D002-P00001"
+              ],
+              "source_id": "D002",
+              "split_depth": 0,
+              "stage": "agent_1_action_extraction",
+              "status": "complete"
+            },
+            {
+              "attempts": 1,
+              "chunk_id": "D002-C0001",
+              "context_unit_ids": [],
+              "error": "",
+              "primary_unit_ids": [
+                "D002-P00001"
+              ],
+              "source_id": "D002",
+              "split_depth": 0,
+              "stage": "agent_2_target_extraction",
+              "status": "complete"
+            }
+          ],
+          "extraction_decisions": [],
+          "next_action_sequence": 1,
+          "next_target_sequence": 1,
+          "runtime": {
+            "authoritative_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D002/source.pdf",
+            "chunks": [
+              {
+                "chunk_id": "D002-C0001",
+                "context_after_ids": [],
+                "context_before_ids": [],
+                "primary_unit_ids": [
+                  "D002-P00001"
+                ],
+                "source_id": "D002",
+                "split_depth": 0
+              }
+            ],
+            "reader_notes": [
+              "Imported frozen PDF content; no PDF re-extraction was performed."
+            ],
+            "record": {
+              "accessibility_status": "Accessible",
+              "action_coverage_complete": true,
+              "action_processed_page_ids": [
+                "D002-P00001"
+              ],
+              "actions_accepted": 0,
+              "actions_found": 0,
+              "actions_rejected": 0,
+              "authoritative_pdf_sha256": "1e58cec70ea6e8a9368caf42405de106991fb615a210464dfc4a0f8e1f2d6ced",
+              "candidate_adjudication_complete": true,
+              "candidate_search_complete": true,
+              "complete_official_title": "synthetic-background.pdf",
+              "country": "Synthetic Demonstration Country",
+              "current_review_state": "Final disposition",
+              "duplicate_of_source_id": null,
+              "exact_uploaded_filename": "synthetic-background.pdf",
+              "expected_page_ids": [
+                "D002-P00001"
+              ],
+              "failure_reason": "",
+              "file_identifier": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D002/assembled.json",
+              "file_sha256": "1e58cec70ea6e8a9368caf42405de106991fb615a210464dfc4a0f8e1f2d6ced",
+              "final_disposition": "Reviewed — no qualifying actions or targets",
+              "legal_status": "",
+              "normalized_text_sha256": "7d65bf6384473b1def79e554f45047b3bd31ad009d0e552c7639f70794c7b2f4",
+              "official_status": "",
+              "omission_audit_complete": true,
+              "omission_audit_passes": 1,
+              "publisher": "",
+              "source_id": "D002",
+              "state_history": [
+                {
+                  "at_utc": "2026-10-23T10:29:26.005799+00:00",
+                  "from_state": "Queued",
+                  "reason": "Independent frozen Agent 1/2 branches passed all-page coverage.",
+                  "to_state": "Agent 1/2 extraction complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.153479+00:00",
+                  "from_state": "Agent 1/2 extraction complete",
+                  "reason": "Agents 3 and 4 adjudicated all current candidates.",
+                  "to_state": "Agent 3/4 matching complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.155838+00:00",
+                  "from_state": "Agent 3/4 matching complete",
+                  "reason": "Agent 5 completed adversarial precision validation.",
+                  "to_state": "Agent 5 precision validation complete"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.274814+00:00",
+                  "from_state": "Agent 5 precision validation complete",
+                  "reason": "Agent 5 mandatory omission audit pass 1 started.",
+                  "to_state": "Agent 5 omission audit pending"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.293569+00:00",
+                  "from_state": "Agent 5 omission audit pending",
+                  "reason": "Enhanced zero-row challenge pass 1 started.",
+                  "to_state": "Agent 5 zero-row challenge pending"
+                },
+                {
+                  "at_utc": "2026-10-23T10:29:26.312249+00:00",
+                  "from_state": "Agent 5 zero-row challenge pending",
+                  "reason": "Controlled workflow document closure completed.",
+                  "to_state": "Final disposition"
+                }
+              ],
+              "target_coverage_complete": true,
+              "target_processed_page_ids": [
+                "D002-P00001"
+              ],
+              "targets_accepted": 0,
+              "targets_found": 0,
+              "targets_rejected": 0,
+              "total_pdf_pages": 1,
+              "year": "",
+              "zero_row_challenge_complete": true
+            },
+            "review": {
+              "accessibility_status": "Accessible",
+              "action_candidates_accepted": 0,
+              "action_candidates_found": 0,
+              "action_candidates_rejected": 0,
+              "action_processed_page_ids": [
+                "D002-P00001"
+              ],
+              "complete_official_title": "synthetic-background.pdf",
+              "current_review_state": "Final disposition",
+              "exact_filename": "synthetic-background.pdf",
+              "expected_page_ids": [
+                "D002-P00001"
+              ],
+              "final_document_disposition": "Reviewed — no qualifying actions or targets",
+              "omission_audit_summary": "Synthetic document and complete candidate ledger rechecked; no missed commitments.",
+              "publication_or_adoption_year": "",
+              "publisher": "",
+              "rejection_records": [],
+              "source_id": "D002",
+              "target_candidates_accepted": 0,
+              "target_candidates_found": 0,
+              "target_candidates_rejected": 0,
+              "target_processed_page_ids": [
+                "D002-P00001"
+              ],
+              "total_pdf_pages": 1,
+              "zero_row_challenge_summary": "Synthetic background source rechecked; no operative commitments."
+            },
+            "source_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/final/one-click/2026-10-23_12-29-25_gpt-6-luna/inputs/documents/D002/assembled.json",
+            "units": [
+              {
+                "image_path": null,
+                "layout_sensitive": false,
+                "locator": "PDF p. 1; printed p. 8",
+                "metadata": {
+                  "authoritative_pdf_page": "1",
+                  "content_block_refs": "[\"synthetic-background-P00001-B0001\"]",
+                  "content_page_sha256": "7c013e1c5fdda25f7d64eba41e1955a1014c8aa6b4b88b4207e6a469b552702a",
+                  "document_id": "synthetic-background",
+                  "extraction_status": "complete",
+                  "extraction_warnings": "[]",
+                  "pdf_sha256": "1e58cec70ea6e8a9368caf42405de106991fb615a210464dfc4a0f8e1f2d6ced",
+                  "printed_page_label": "8",
+                  "provenance_ref": "documents/D002/provenance.json#/pages/0",
+                  "tables": "[]"
+                },
+                "page_number": 1,
+                "section_title": "",
+                "text": "SYNTHETIC TEST DATA. Not an official policy.\nSynthetic Emissions Measurement Plan\n2026; Synthetic Ministry\nThis document describes historical conditions only.",
+                "unit_id": "D002-P00001",
+                "unreadable": false
+              }
+            ]
+          },
+          "target_origin_pages": {
+            "D002-C0001": [
+              "D002-P00001"
+            ]
+          },
+          "targets": []
+        },
+        "mapping_validations": [],
+        "target_matches": [],
+        "target_rows": []
+      },
+      "omission_audits": [
+        {
+          "audit_explanation": "Synthetic document and complete candidate ledger rechecked; no missed commitments.",
+          "challenge_complete": true,
+          "new_actions_found": 0,
+          "new_targets_found": 0,
+          "pass_number": 1,
+          "processed_page_ids": [
+            "D002-P00001"
+          ],
+          "source_id": "D002"
+        }
+      ],
+      "source_id": "D002",
+      "status": "complete",
+      "upstream_content_partial": false
+    }
+  ],
+  "partial": false,
+  "schema_version": "policy-mapping-stage-bridge-v1",
+  "stage": "closure",
+  "summary": {
+    "completed": 2,
+    "documents": 2,
+    "failed": 0
+  }
+}

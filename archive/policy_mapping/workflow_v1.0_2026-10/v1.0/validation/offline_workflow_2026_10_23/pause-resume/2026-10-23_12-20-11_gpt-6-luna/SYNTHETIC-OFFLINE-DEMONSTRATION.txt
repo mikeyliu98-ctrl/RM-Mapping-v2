@@ -1,0 +1,1 @@
+Synthetic documents and scripted SDK responses only. No real API requests or charges. See ../../README.md and verification.json for proof and limitations.

@@ -1,0 +1,237 @@
+{
+  "agent5_calls": 0,
+  "agents_called": {
+    "action_extraction": 14,
+    "target_extraction": 17
+  },
+  "api_calls": 31,
+  "api_statuses": {
+    "succeeded": 31
+  },
+  "assessment": "Analytical run failed; empty PARTIAL delivery is diagnostic, not a finding of no policy commitments.",
+  "estimated_cost_usd": 0.072073275,
+  "execution_seconds": 413.487565,
+  "extraction": {
+    "actions": {
+      "accepted_page_ids": [
+        "D001-P00001",
+        "D001-P00002",
+        "D001-P00003",
+        "D001-P00004",
+        "D001-P00005",
+        "D001-P00006",
+        "D001-P00007",
+        "D001-P00008",
+        "D001-P00009",
+        "D001-P00010",
+        "D001-P00011",
+        "D001-P00012",
+        "D001-P00013",
+        "D001-P00014",
+        "D001-P00015",
+        "D001-P00016",
+        "D001-P00017",
+        "D001-P00018",
+        "D001-P00031",
+        "D001-P00032",
+        "D001-P00033",
+        "D001-P00034",
+        "D001-P00035",
+        "D001-P00036",
+        "D001-P00043",
+        "D001-P00044"
+      ],
+      "coverage_accepted_pages": 26,
+      "failed_original_chunks": [
+        {
+          "chunk_id": "D001-C0004",
+          "error": "agent_1_action_extraction failed for D001-C0004-L-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00019",
+            "D001-P00020",
+            "D001-P00021",
+            "D001-P00022",
+            "D001-P00023",
+            "D001-P00024"
+          ]
+        },
+        {
+          "chunk_id": "D001-C0005",
+          "error": "agent_1_action_extraction failed for D001-C0005-L-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00025",
+            "D001-P00026",
+            "D001-P00027",
+            "D001-P00028",
+            "D001-P00029",
+            "D001-P00030"
+          ]
+        },
+        {
+          "chunk_id": "D001-C0007",
+          "error": "agent_1_action_extraction failed for D001-C0007-L-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00037",
+            "D001-P00038",
+            "D001-P00039",
+            "D001-P00040",
+            "D001-P00041",
+            "D001-P00042"
+          ]
+        }
+      ],
+      "retained_unvalidated_drafts": 29,
+      "total_pages": 44,
+      "unaccepted_page_ids": [
+        "D001-P00019",
+        "D001-P00020",
+        "D001-P00021",
+        "D001-P00022",
+        "D001-P00023",
+        "D001-P00024",
+        "D001-P00025",
+        "D001-P00026",
+        "D001-P00027",
+        "D001-P00028",
+        "D001-P00029",
+        "D001-P00030",
+        "D001-P00037",
+        "D001-P00038",
+        "D001-P00039",
+        "D001-P00040",
+        "D001-P00041",
+        "D001-P00042"
+      ]
+    },
+    "targets": {
+      "accepted_page_ids": [
+        "D001-P00001",
+        "D001-P00002",
+        "D001-P00003",
+        "D001-P00004",
+        "D001-P00005",
+        "D001-P00006",
+        "D001-P00007",
+        "D001-P00008",
+        "D001-P00009",
+        "D001-P00010",
+        "D001-P00011",
+        "D001-P00012",
+        "D001-P00013",
+        "D001-P00014",
+        "D001-P00015",
+        "D001-P00016",
+        "D001-P00017",
+        "D001-P00018",
+        "D001-P00031",
+        "D001-P00032",
+        "D001-P00033",
+        "D001-P00034",
+        "D001-P00035",
+        "D001-P00036",
+        "D001-P00043",
+        "D001-P00044"
+      ],
+      "coverage_accepted_pages": 26,
+      "failed_original_chunks": [
+        {
+          "chunk_id": "D001-C0004",
+          "error": "agent_2_target_extraction failed for D001-C0004-L-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00019",
+            "D001-P00020",
+            "D001-P00021",
+            "D001-P00022",
+            "D001-P00023",
+            "D001-P00024"
+          ]
+        },
+        {
+          "chunk_id": "D001-C0005",
+          "error": "agent_2_target_extraction failed for D001-C0005-L-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00025",
+            "D001-P00026",
+            "D001-P00027",
+            "D001-P00028",
+            "D001-P00029",
+            "D001-P00030"
+          ]
+        },
+        {
+          "chunk_id": "D001-C0007",
+          "error": "agent_2_target_extraction failed for D001-C0007-R-L: Completion metadata did not prove exact assigned-page coverage.",
+          "page_ids": [
+            "D001-P00037",
+            "D001-P00038",
+            "D001-P00039",
+            "D001-P00040",
+            "D001-P00041",
+            "D001-P00042"
+          ]
+        }
+      ],
+      "retained_unvalidated_drafts": 6,
+      "total_pages": 44,
+      "unaccepted_page_ids": [
+        "D001-P00019",
+        "D001-P00020",
+        "D001-P00021",
+        "D001-P00022",
+        "D001-P00023",
+        "D001-P00024",
+        "D001-P00025",
+        "D001-P00026",
+        "D001-P00027",
+        "D001-P00028",
+        "D001-P00029",
+        "D001-P00030",
+        "D001-P00037",
+        "D001-P00038",
+        "D001-P00039",
+        "D001-P00040",
+        "D001-P00041",
+        "D001-P00042"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "issue": "Whole-document gates blocked every retained candidate after partial coverage. Both branches accepted only 26/44 pages; failed parent groups cover19–30 and37–42.",
+      "severity": "critical"
+    },
+    {
+      "issue": "Inherited low-priority PDF visual uncertainties became analytical page-completion failures. Page19 target response explicitly cites unresolved visual content as its reason not to clear the page.",
+      "severity": "high"
+    },
+    {
+      "issue": "Every source warning is attached to every page in transport provenance; page-local diagnostic scope is lost.",
+      "severity": "high"
+    },
+    {
+      "issue": "First unresolved split leaf aborts its parent batch queue, so other sibling pages can be skipped and successful sibling work can be absent from the stage checkpoint. Raw calls remain available.",
+      "severity": "high"
+    },
+    {
+      "issue": "Controller labels all-failed source stages completed_with_warnings and advances to downstream stages that have no valid source input. Matching/closure did not actually invoke their agents.",
+      "severity": "high"
+    },
+    {
+      "issue": "Five draft target deadlines on actualPDF16/printed12 use2025 although the frozen structured table header is2025/6 plan. Preserve the source period rather than silently shortening it.",
+      "severity": "medium"
+    }
+  ],
+  "matched_actions": 0,
+  "matched_targets": 0,
+  "no_live_requests_made_for_this_review": true,
+  "recommended_order": [
+    "Correct failed/blocked status reporting and retain diagnostic exports.",
+    "Separate readable page screening completion from upstream visual/fidelity warnings; keep candidate-level uncertainty.",
+    "Scope diagnostics to the source page; avoid repeating all document warnings per page.",
+    "Preserve parent/child responses and continue independent sibling work; resume only affected scope.",
+    "Run evidence/matching/Agent5 on verified available candidates with explicit partial coverage, then recover unresolved pages without claiming complete coverage.",
+    "Preserve source target periods and challenge composite/generic actions in precision validation."
+  ],
+  "run_id": "2026-10-23_13-45-51_gpt-6-luna",
+  "run_status": "completed_with_warnings"
+}

@@ -1,0 +1,19 @@
+{
+  "saved_workflows": 16,
+  "history_seconds": 0.0147,
+  "startup_after_dependency_imports_seconds": 0.1977,
+  "country_rerun_seconds": 0.0463,
+  "catalog_reads": [
+    "openai"
+  ],
+  "upload_controls_visible": true,
+  "historical_receipt_reads": 0,
+  "model_api_calls": 0,
+  "regression": {
+    "tests": 48,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "web_server_health": "HTTP 200 ok"
+}

@@ -1,0 +1,62 @@
+{
+  "api_calls": 89,
+  "artifacts": {
+    "audit": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-10-26_PARTIAL_audit.json",
+    "coverage": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-10-26_PARTIAL_coverage.csv",
+    "package": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-10-26_PARTIAL_delivery.zip",
+    "result": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/policy-mapping-result.json",
+    "system_log": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/policy_mapping_system_log_2026-10-26_14-48-33_gpt-6-luna_gpt-6-sol.xlsx",
+    "workbook": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-10-26_PARTIAL.xlsx"
+  },
+  "complete_export": false,
+  "completed_at": "2026-10-26T14:19:36.067672+00:00",
+  "cost": {
+    "api_calls": 89,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_accounting": "Disjoint input partition; no additive double counting",
+        "cache_write_cost": 0.681475625,
+        "cached_input_cost": 0.004789459999999997,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": 2.670000000000003e-05,
+        "output_cost": 0.08243750000000001,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "status": "Estimated USD",
+        "total_estimated_cost": 0.768729285,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 5931018,
+    "known_estimated_cost": 0.768729285,
+    "output_tokens": 164875,
+    "status": "Estimated USD",
+    "total_estimated_cost": 0.768729285,
+    "usage_complete": true
+  },
+  "elapsed_seconds": 1685.943,
+  "max_new_model_requests": 100,
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol",
+  "scope": "User requested the policy actions/targets Excel workbook under the project rules",
+  "stages": {
+    "actions": "completed_with_warnings",
+    "closure": "completed_with_warnings",
+    "evidence": "completed_with_warnings",
+    "export": "completed_with_warnings",
+    "import": "completed_with_warnings",
+    "mapping": "completed_with_warnings",
+    "pdf": "completed",
+    "targets": "completed_with_warnings"
+  },
+  "started_at": "2026-10-26T13:51:30.120655+00:00",
+  "status": "completed_with_warnings",
+  "summary": {
+    "included_original_or_distinct": 1,
+    "included_reaffirmation_or_continuity": 0,
+    "policy_actions_rows": 3,
+    "policy_targets_rows": 0,
+    "reviewed_zero_rows": 0,
+    "total_policy_documents": 1,
+    "unreadable_or_unresolved": 0
+  }
+}

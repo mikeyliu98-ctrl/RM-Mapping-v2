@@ -1,0 +1,188 @@
+{
+  "configuration": {
+    "content_rules_version": 5,
+    "visual_content_policy": "text_and_chart_tables",
+    "input_mode": "hybrid",
+    "image_detail": "high",
+    "render_dpi": 180,
+    "max_render_pixels": 20000000,
+    "ocr": false,
+    "ocr_language": "eng",
+    "ocr_dpi": 200,
+    "min_native_characters": 80,
+    "min_image_area_ratio": 0.04,
+    "max_pdf_pages": 1000,
+    "estimate_chart_values": false,
+    "send_detail_crops": false,
+    "detail_dpi": 300,
+    "max_detail_crops": 8,
+    "max_detail_pixels": 4000000,
+    "ocr_tessdata": null,
+    "visual_ocr": false,
+    "visual_ocr_dpi": 400,
+    "max_visual_regions": 12,
+    "max_visual_pixels": 4000000,
+    "preparation_workers": 2,
+    "source_comparison_version": 3,
+    "image_selection_strategy": "selective"
+  },
+  "pdf_engine": "PyMuPDF",
+  "pdf_engine_version": "1.28.2",
+  "ocr_engine": "PyMuPDF/Tesseract",
+  "ocr_preflight": {
+    "status": "disabled",
+    "language": "eng",
+    "tessdata": null,
+    "files": {}
+  },
+  "reading_order": "content-bands-v3",
+  "bbox_coordinate_system": "PDF points, unrotated page, top-left origin",
+  "native_reliability_basis": "No replacement/null glyphs or unexpected control characters; heuristic only",
+  "ocr_text_basis": "Full OCR or OCR-assisted native text with embedded image transcription",
+  "preparation_execution": {
+    "configured_workers": 2,
+    "worker_limit": 1,
+    "backend": "batch_shared_spawn_process_pool",
+    "wall_seconds": 0.1750278330873698,
+    "pages": [
+      {
+        "pdf_page_number": 1,
+        "process_id": 67315,
+        "duration_seconds": 0.04684250010177493,
+        "started_monotonic": 956779.838136041,
+        "finished_monotonic": 956779.884978541
+      }
+    ]
+  },
+  "total_pdf_pages": 1,
+  "pages": [
+    {
+      "pdf_page_number": 1,
+      "total_pdf_pages": 1,
+      "width_points": 595.0,
+      "height_points": 842.0,
+      "content_rules_version": 5,
+      "source_comparison_version": 3,
+      "visual_content_policy": "text_and_chart_tables",
+      "pdf_page_label_metadata": null,
+      "source_rotation": 0,
+      "table_detection_candidates": [],
+      "source_images": [
+        {
+          "ref": "pdf/images/page-00001.png",
+          "kind": "page",
+          "bbox": {
+            "x0": 0.0,
+            "y0": 0.0,
+            "x1": 595.0,
+            "y1": 842.0
+          },
+          "sha256": "d368d1824d5b5feda2409c8c7faad7dc28ad9c2b684c0401bcc82ae0d96dc21e",
+          "pixel_width": 1488,
+          "pixel_height": 2105
+        }
+      ],
+      "native_reliable": true,
+      "multi_column": false,
+      "ocr_required": false,
+      "ocr_status": "not_needed",
+      "errors": [],
+      "status": "ready",
+      "painted_table_geometry": {
+        "version": "source-painted-cell-tiling-v1",
+        "report": {
+          "actual_pdf_page_number": 1,
+          "version": "source-painted-cell-tiling-v1",
+          "limits": {
+            "coordinate_tolerance_points": 0.05,
+            "max_rectangles_per_page": 2000,
+            "max_grid_slots": 20000,
+            "minimum_rows": 3,
+            "minimum_columns": 2,
+            "minimum_rectangle_area": 20,
+            "minimum_edge_points": 2
+          },
+          "atomic_rectangle_count": 0,
+          "candidates": [],
+          "rejections": [],
+          "fidelity_certified": false,
+          "human_reviewed": false,
+          "status": "no_proven_tiling"
+        },
+        "text_complete_certified": false,
+        "table_semantics_certified": false
+      },
+      "layout": {
+        "version": "content-bands-v3",
+        "multi_column": false,
+        "left_column_start": null,
+        "right_column_start": null,
+        "gutter_x": null,
+        "spanning_bands": [],
+        "native_continuation_band_annotations": [],
+        "basis": "Native positions and wide source figure/table geometry; heuristic requiring source review"
+      },
+      "native_quality": {
+        "replacement_or_null_characters": 0,
+        "unexpected_controls": 0
+      },
+      "image_count": 0,
+      "vector_drawings_present": false,
+      "visual_requirements": [],
+      "source_contract": {
+        "version": "source-visual-contract-v2",
+        "classifications": [],
+        "limitations": "Narrow source formatting rules; unknown pictures, charts and languages remain subject to source review. Native extraction can be imperfect."
+      },
+      "visual_coverage": {
+        "version": "visual-occurrence-coverage-v2",
+        "coordinate_system": "PDF points, unrotated page, top-left origin",
+        "status": "disabled",
+        "regions": [],
+        "occurrences": [],
+        "errors": [],
+        "configuration": {
+          "visual_ocr": false,
+          "visual_ocr_dpi": 400,
+          "max_visual_regions": 12,
+          "max_visual_pixels": 4000000,
+          "visual_content_policy": "text_and_chart_tables",
+          "content_rules_version": 5,
+          "text_presence_probe_version": "bounded-visual-text-presence-v2",
+          "text_presence_probe_dpi": 120,
+          "max_text_presence_probe_pixels": 300000,
+          "secondary_text_presence_probe_dpi": 240,
+          "max_secondary_text_presence_probe_pixels": 750000
+        },
+        "engine": "PyMuPDF/Tesseract",
+        "language": "eng",
+        "language_data_sha256": {},
+        "basis": "Bounded source crops and fallible repeated OCR observations; no fidelity certification",
+        "fidelity_certified": false,
+        "recovery": {
+          "version": "source-location-visual-ocr-recovery-v1",
+          "status": "no_op",
+          "no_op_reason": "visual_or_global_ocr_disabled_or_region_limit_zero"
+        },
+        "disabled_reason": "Visual checks disabled, global OCR disabled, or region limit zero",
+        "duration_seconds": 7.08398874849081e-06
+      },
+      "picture_scope_candidates": [],
+      "picture_scope_preparation": {
+        "version": "measured-picture-scope-inventory-v3",
+        "source_hash_binding": "python-picture-source-hash-v1",
+        "status": "ready",
+        "candidate_count": 0,
+        "unavailable_candidate_ids": [],
+        "inventory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "classification_basis": "Source geometry only; no sentence/nontext/model/human classification inferred",
+        "unassigned_visual_region_ids": []
+      },
+      "blank_candidate": false,
+      "native_text_sha256": "7d65bf6384473b1def79e554f45047b3bd31ad009d0e552c7639f70794c7b2f4",
+      "ocr_text_sha256": null,
+      "image_fallback_available": true,
+      "prepared_page_sha256": "8743396f2c8e7873e8eddefecba90e0a9e921524ba95f7724e326e5c21a790ae"
+    }
+  ]
+}

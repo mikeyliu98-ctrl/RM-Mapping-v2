@@ -1,0 +1,11 @@
+{
+  "authorization": "[REDACTED]",
+  "models_access_verified": [
+    "gpt-6-luna",
+    "gpt-6-sol"
+  ],
+  "pdf_sha256": "5a34ea46d0f37bb3625aaa7d5061c95617b84982e6267964d28f3e07b2bd66f1",
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_10-23-16_gpt-6-luna+gpt-6-sol",
+  "started_at": "2026-10-30T09:24:28.722938+00:00",
+  "status": "running"
+}

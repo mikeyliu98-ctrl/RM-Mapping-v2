@@ -1,0 +1,24 @@
+{
+  "automated_screening_retry_pages": [
+    105,
+    106
+  ],
+  "child": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_17-29-37_gpt-6-luna",
+  "frozen_inputs_and_code_verified": true,
+  "historical_visual_decisions_reusable": 417,
+  "new_api_calls": 0,
+  "new_api_cost": 0,
+  "pending_new_visual_audit_pages": 29,
+  "regression": {
+    "errors": "0",
+    "failures": "0",
+    "tests": "246",
+    "time": "41.152"
+  },
+  "regression_by_scope": {
+    "production": 29,
+    "workflow": 217
+  },
+  "status": "ready",
+  "web_server_health": "HTTP 200 ok"
+}

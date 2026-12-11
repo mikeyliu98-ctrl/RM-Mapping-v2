@@ -1,0 +1,7 @@
+-r ../../requirements.txt
+docling==2.145.0
+rapidocr>=3.10,<4
+onnxruntime>=1.20,<2
+Pillow>=10,<13
+PyYAML>=6,<7
+# Optional multilingual OCR: pip install "easyocr>=1.7,<2"

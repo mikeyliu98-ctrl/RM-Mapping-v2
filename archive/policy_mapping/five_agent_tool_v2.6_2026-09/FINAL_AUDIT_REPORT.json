@@ -1,0 +1,54 @@
+{
+  "package": "AI Agent Policy Mapping Tool",
+  "methodology_version": "2.1",
+  "rules_version": "2.6",
+  "passed": false,
+  "checks": [
+    {
+      "name": "authoritative source hashes",
+      "passed": true,
+      "detail": "{\"FAO_Global_Roadmap_AI_Agent_Policy_Mapping_Tool_Methodological_Note_v2.1.docx\": \"8a87642c1c021a908316f1c0b4fa65b3dfa2a6f1091465198e3e327a44495940\", \"Roadmap_Actions_with_Matching_Criteria.xlsx\": \"acd9ba9c4a27c56dcb755cd01764e755c80797543f6ef73277e70cbc2d18e083\", \"policy_mapping_rules_v2.6_agent_1_action_extraction_HUMAN_READABLE.docx\": \"60f27e5775e7557c690c4e8a59e3d18251bf16a6b6e41c6c4d790d879690262a\", \"policy_mapping_rules_v2.6_agent_2_target_extraction_HUMAN_READABLE.docx\": \"e999e7bd6c32c52e60b69733928a015d0e72d2c82911ceb851a4822b4f169c36\", \"policy_mapping_rules_v2.6_agent_3_action_matching_HUMAN_READABLE.docx\": \"03a54ad7effb7e92a37d0f3c5e4977e4f1f9495c16fc139d3f1542a1c09cd5bb\", \"policy_mapping_rules_v2.6_agent_4_target_matching_HUMAN_READABLE.docx\": \"8ad389786b81cc3e8588247b4daca554dd3699adc6e28b7e69d0d67c3cb94077\", \"policy_mapping_rules_v2.6_agent_5_adversarial_validation_HUMAN_READABLE.docx\": \"33bc8287b64ac3928cef5f7f9d86645ade07d37f1e2f88ffcf6e4f12b90e74f4\"}"
+    },
+    {
+      "name": "five executable rule modules include mandatory controls",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "normalized Roadmap inventory has 129 actions",
+      "passed": true,
+      "detail": "count=129"
+    },
+    {
+      "name": "exact workbook column counts",
+      "passed": true,
+      "detail": "actions=13, targets=20"
+    },
+    {
+      "name": "separate system-log workbook sheet contract",
+      "passed": true,
+      "detail": "[\"Run_Summary\", \"Event_Log\", \"Agent_IO\", \"Candidate_History\", \"Field_Changes\", \"Page_Coverage\", \"Agent5_Audit\", \"Terminology_Log\", \"Errors_Retries\", \"Reconciliation\", \"Payload_Parts\"]"
+    },
+    {
+      "name": "no font files distributed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no caches or secrets in delivery tree",
+      "passed": false,
+      "detail": "['.streamlit/secrets.toml', '__pycache__/roadmap_retriever.cpython-312.pyc', '__pycache__/schemas.cpython-312.pyc', '__pycache__/orchestrator.cpython-312.pyc', '__pycache__/knowledge_loader.cpython-312.pyc', '__pycache__/config.cpython-312.pyc', '__pycache__/corpus_repository.cpython-312.pyc', '__pycache__/deterministic_validator.cpython-312.pyc', '__pycache__/excel_writer.cpython-312.pyc', '__pycache__/audit_logging.cpython-312.pyc', '__pycache__/openai_utils.cpython-312.pyc', '__pycache__/incremental_diff.cpython-312.pyc', '__pycache__/reconciliation.cpython-312.pyc', '__pycache__/terminology.cpython-312.pyc', '__pycache__/export_validator.cpython-312.pyc', '__pycache__/artifacts.cpython-312.pyc', 'agents/__pycache__/action_extraction_agent.cpython-312.pyc', 'agents/__pycache__/base.cpython-312.pyc', 'agents/__pycache__/target_matching_agent.cpython-312.pyc', 'agents/__pycache__/result_validation_agent.cpython-312.pyc', 'agents/__pycache__/action_matching_agent.cpython-312.pyc', 'agents/__pycache__/__init__.cpython-312.pyc', 'agents/__pycache__/target_extraction_agent.cpython-312.pyc', 'document_processing/__pycache__/audit.cpython-312.pyc', 'document_processing/__pycache__/chunking.cpython-312.pyc', 'document_processing/__pycache__/workspace.cpython-312.pyc', 'document_processing/__pycache__/__init__.cpython-312.pyc', 'document_processing/__pycache__/readers.cpython-312.pyc', 'document_processing/__pycache__/manifest.cpython-312.pyc', 'document_processing/__pycache__/payloads.cpython-312.pyc']"
+    },
+    {
+      "name": "all Python files parse",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "offline test suite",
+      "passed": true,
+      "detail": "...........................................                              [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute"
+    }
+  ],
+  "test_summary": "...........................................                              [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute"
+}

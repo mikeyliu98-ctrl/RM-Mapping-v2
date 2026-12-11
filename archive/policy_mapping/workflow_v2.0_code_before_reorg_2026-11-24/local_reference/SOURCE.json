@@ -1,0 +1,10 @@
+{
+  "source": "local_llm_pdf_extraction.zip",
+  "members_prefix": "local_pdf_extraction/",
+  "sha256": {
+    "client.py": "4646d1570f58b77b92f3f610d093f09530d8fe9ef3c5239940db9a0a2aa7945b",
+    "storage.py": "42a63dafaf9e32dc3592e3caf5a7ea343e299558235ac764132c85805989fafb",
+    "__init__.py": "d3cc43973910f2d77c97f0bd10b718692c9e99b0fd828a7780d6f43bde058214",
+    "exports.py": "ca52726dbdb6a65e720076c38da29d3028ddffbc9c81104106e96da73171c8ad"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "bytes": 1034,
+      "filename": "synthetic-policy.pdf",
+      "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+      "source_id": "D001",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/inputs/uploads/D001/source.pdf",
+      "status": "pending",
+      "total_pdf_pages": 1
+    },
+    {
+      "bytes": 994,
+      "filename": "synthetic-background.pdf",
+      "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+      "source_id": "D002",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/pdf_upload_2026_10_23/offline-demo/runs/2026-10-23_15-48-01_gpt-6-luna+gpt-6-sol/inputs/uploads/D002/source.pdf",
+      "status": "pending",
+      "total_pdf_pages": 1
+    }
+  ],
+  "previous": {}
+}

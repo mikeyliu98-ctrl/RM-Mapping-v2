@@ -1,0 +1,2 @@
+-r ../../requirements.txt
+-r ../../local_pdf_extraction/requirements.txt

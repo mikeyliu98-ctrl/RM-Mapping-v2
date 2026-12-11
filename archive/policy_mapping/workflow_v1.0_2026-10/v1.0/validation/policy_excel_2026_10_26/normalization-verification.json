@@ -1,0 +1,9 @@
+{
+  "completed_rejections_recoverable_locally": 2,
+  "new_api_calls": 0,
+  "scope": "Explicit REJECT/EXCLUDE stale-ID correction only; quotes, explanations, outcomes and original provider receipts preserved",
+  "source_run": "2026-10-26_11-45-17_gpt-6-luna+gpt-6-sol",
+  "transport_failures_not_reusable": 1,
+  "verified_successful_outputs_unchanged": 97,
+  "workflow_tests_passed": 169
+}

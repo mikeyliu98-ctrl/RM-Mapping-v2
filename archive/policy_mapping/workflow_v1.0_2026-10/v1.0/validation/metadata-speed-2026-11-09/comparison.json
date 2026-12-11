@@ -1,0 +1,372 @@
+{
+  "baseline": {
+    "actions": [
+      {
+        "alignment_with_roadmap": "Medium",
+        "links_to_which_Roadmap_Action_number": "1C",
+        "page_or_section": "PDF p. 7; printed p. 15",
+        "policy_action": "Support animal health care, veterinary, and extension services."
+      }
+    ],
+    "active": [],
+    "closure_seconds": 210.68277733307332,
+    "complete_export": false,
+    "export": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_10-54-05_gpt-6-luna+local-auto/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-11-09_PARTIAL.xlsx",
+    "failed_assertions": [
+      "included manifest titles reconcile exactly with workbook titles",
+      "all imported content snapshots have complete delivery"
+    ],
+    "new_omission_calls": 24,
+    "responses_reused": {
+      "agent_3_action_matching": 10,
+      "agent_4_shortlist_revalidation": 8,
+      "agent_4_target_matching": 14,
+      "agent_5_final_conflict_arbitration": 4,
+      "agent_5_mapping_validation": 22,
+      "agent_5_shortlist_revalidation": 2
+    },
+    "rounds": [
+      {
+        "added_actions": 0,
+        "added_targets": 1,
+        "full_closure": false,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00005",
+          "D001-P00006",
+          "D001-P00007",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 1
+      },
+      {
+        "added_actions": 0,
+        "added_targets": 1,
+        "full_closure": false,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00005",
+          "D001-P00006",
+          "D001-P00007",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 2
+      },
+      {
+        "added_actions": 0,
+        "added_targets": 0,
+        "full_closure": true,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00005",
+          "D001-P00006",
+          "D001-P00007",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 3
+      }
+    ],
+    "run": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_10-54-05_gpt-6-luna+local-auto",
+    "settled_known_usd": 0.490966695,
+    "stages": {
+      "actions": "completed_with_warnings",
+      "closure": "completed_with_warnings",
+      "evidence": "completed_with_warnings",
+      "export": "completed_with_warnings",
+      "import": "completed_with_warnings",
+      "mapping": "completed_with_warnings",
+      "pdf": "completed",
+      "targets": "completed_with_warnings"
+    },
+    "status": "completed_with_warnings",
+    "targets": [
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3B",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Increase to 12 diversified nutrient-dense crops",
+        "target_description": "Increase the number of diversified nutrient-dense crops",
+        "target_numeric_value": 12.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "4J",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Promote 4 bio-fortified crops",
+        "target_description": "Promote bio-fortified crops",
+        "target_numeric_value": 4.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "4J",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Develop 4 bio-fortified crops",
+        "target_description": "Develop bio-fortified crops",
+        "target_numeric_value": 4.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3A",
+        "page_or_section": "PDF p. 4 (printed p. 12), continuation table",
+        "target": "Increase by 10%",
+        "target_description": "Increase the yield of bio-fortified staple food crops",
+        "target_numeric_value": 10.0,
+        "units": "%"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3B",
+        "page_or_section": "PDF p. 4 (printed p. 12), continuation table",
+        "target": "Increase to 12 crops",
+        "target_description": "Increase the number of nutrient-dense crops promoted using irrigation",
+        "target_numeric_value": 12.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3D",
+        "page_or_section": "PDF p. 5 (printed p. 13)",
+        "target": "Increase area coverage by 21 percent",
+        "target_description": "Increase area coverage in organic fertilizer use",
+        "target_numeric_value": 21.0,
+        "units": "percent"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3K",
+        "page_or_section": "PDF p. 6",
+        "target": "Increase by 21%",
+        "target_description": "Increase farmers’ and pastoralists’ adoption of technologies",
+        "target_numeric_value": 21.0,
+        "units": "%"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "1B",
+        "page_or_section": "PDF p. 6",
+        "target": "Increase to 9 varieties",
+        "target_description": "Increase the number of high-yielding nutritious forage varieties",
+        "target_numeric_value": 9.0,
+        "units": "varieties"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "1C",
+        "page_or_section": "PDF p. 7; printed p. 15",
+        "target": "Capacitate 26 animal health facilities (two each region)",
+        "target_description": "Capacitate animal health facilities (two each region)",
+        "target_numeric_value": 26.0,
+        "units": "facilities"
+      }
+    ],
+    "total_new_attempts": 87,
+    "usage_complete": true
+  },
+  "focused": {
+    "actions": [
+      {
+        "alignment_with_roadmap": "Medium",
+        "links_to_which_Roadmap_Action_number": "1C",
+        "page_or_section": "PDF p. 7; printed p. 15",
+        "policy_action": "Support animal health care, veterinary, and extension services."
+      }
+    ],
+    "active": [],
+    "closure_seconds": 266.7267380000558,
+    "complete_export": false,
+    "export": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_11-18-51_gpt-6-luna/stages/export/attempt-0001/artifacts/Policy_Mapping_Ethiopia_v001_2026-11-09_PARTIAL.xlsx",
+    "failed_assertions": [
+      "every substantively reviewable document completed the mandatory omission audit",
+      "every manifest entry has exactly one final disposition",
+      "pending_document_count == 0",
+      "included manifest titles reconcile exactly with workbook titles",
+      "every non-Included source contributes zero workbook rows",
+      "final-disposition category counts sum exactly to N_corpus",
+      "stable omission closure proven for D001",
+      "all imported content snapshots have complete delivery"
+    ],
+    "new_omission_calls": 14,
+    "responses_reused": {
+      "agent_3_action_matching": 9,
+      "agent_4_shortlist_revalidation": 8,
+      "agent_4_target_matching": 13,
+      "agent_5_final_conflict_arbitration": 4,
+      "agent_5_mapping_validation": 19,
+      "agent_5_omission_audit": 8,
+      "agent_5_shortlist_revalidation": 1
+    },
+    "rounds": [
+      {
+        "added_actions": 0,
+        "added_targets": 1,
+        "full_closure": false,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00005",
+          "D001-P00006",
+          "D001-P00007",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 1
+      },
+      {
+        "added_actions": 0,
+        "added_targets": 1,
+        "full_closure": false,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00005",
+          "D001-P00006",
+          "D001-P00007",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 2
+      },
+      {
+        "added_actions": 0,
+        "added_targets": 0,
+        "full_closure": false,
+        "pages": [
+          "D001-P00001",
+          "D001-P00002",
+          "D001-P00003",
+          "D001-P00004",
+          "D001-P00006",
+          "D001-P00008",
+          "D001-P00009"
+        ],
+        "round": 3
+      }
+    ],
+    "run": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/outputs/2026-11-09_11-18-51_gpt-6-luna",
+    "settled_known_usd": 0.16669884000000001,
+    "stages": {
+      "actions": "completed_with_warnings",
+      "closure": "partial",
+      "evidence": "completed_with_warnings",
+      "export": "completed_with_warnings",
+      "import": "completed_with_warnings",
+      "mapping": "completed_with_warnings",
+      "pdf": "completed",
+      "targets": "completed_with_warnings"
+    },
+    "status": "partial",
+    "targets": [
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3B",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Increase to 12 diversified nutrient-dense crops",
+        "target_description": "Increase the number of diversified nutrient-dense crops",
+        "target_numeric_value": 12.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "4J",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Promote 4 bio-fortified crops",
+        "target_description": "Promote bio-fortified crops",
+        "target_numeric_value": 4.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "4J",
+        "page_or_section": "PDF p. 3; printed p. 11",
+        "target": "Develop 4 bio-fortified crops",
+        "target_description": "Develop bio-fortified crops",
+        "target_numeric_value": 4.0,
+        "units": "crops"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3D",
+        "page_or_section": "PDF p. 5 (printed p. 13)",
+        "target": "Increase area coverage by 21 percent",
+        "target_description": "Increase area coverage in organic fertilizer use",
+        "target_numeric_value": 21.0,
+        "units": "percent"
+      },
+      {
+        "alignment_with_roadmap": "Medium",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "3K",
+        "page_or_section": "PDF p. 6",
+        "target": "Increase by 21%",
+        "target_description": "Increase farmers’ and pastoralists’ adoption of technologies",
+        "target_numeric_value": 21.0,
+        "units": "%"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "1B",
+        "page_or_section": "PDF p. 6",
+        "target": "Increase to 9 varieties",
+        "target_description": "Increase the number of high-yielding nutritious forage varieties",
+        "target_numeric_value": 9.0,
+        "units": "varieties"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "1B",
+        "page_or_section": "PDF p. 6",
+        "target": "Increase to 8 ton/ha",
+        "target_description": "Increase forage yield",
+        "target_numeric_value": 8.0,
+        "units": "ton/ha"
+      },
+      {
+        "alignment_with_roadmap": "Low",
+        "by_when": "2030",
+        "links_to_which_Roadmap_Action_number": "1C",
+        "page_or_section": "PDF p. 7; printed p. 15",
+        "target": "Capacitate 26 animal health facilities (two each region)",
+        "target_description": "Capacitate animal health facilities (two each region)",
+        "target_numeric_value": 26.0,
+        "units": "facilities"
+      }
+    ],
+    "total_new_attempts": 29,
+    "usage_complete": true
+  },
+  "metadata_only_export": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/v1.0/validation/metadata-speed-2026-11-09/offline-reconciled/Policy_Mapping_Ethiopia_v001_2026-11-09_PARTIAL.xlsx"
+}

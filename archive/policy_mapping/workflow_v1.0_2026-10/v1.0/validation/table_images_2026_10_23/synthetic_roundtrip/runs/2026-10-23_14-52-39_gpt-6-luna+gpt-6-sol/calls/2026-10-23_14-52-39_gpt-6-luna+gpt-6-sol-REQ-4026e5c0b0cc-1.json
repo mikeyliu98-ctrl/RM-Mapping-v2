@@ -1,0 +1,90 @@
+{
+  "agent": "omission_audit",
+  "attempt": 1,
+  "call_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-4026e5c0b0cc-1",
+  "completed_at": "2026-10-23T12:52:40.330776+00:00",
+  "duration_seconds": 0.0017487910808995366,
+  "field_normalizations": [],
+  "input_file": "requests/91b37f1f5942737d0892ed886193401c4146ed27fbadc6bd6f93d7ad1ad6f228.json",
+  "input_route": "body_text",
+  "input_sha256": "91b37f1f5942737d0892ed886193401c4146ed27fbadc6bd6f93d7ad1ad6f228",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D001-P00002"
+  ],
+  "parameters": {
+    "attempts": 2,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "high",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "audit_explanation": "Synthetic document and complete candidate ledger rechecked; no missed commitments.",
+    "challenge_complete": true,
+    "completion": {
+      "assigned_page_ids": [
+        "D001-P00002"
+      ],
+      "chunk_id": "D001-C0002",
+      "completion_status": "COMPLETE",
+      "failed_or_unresolved_page_ids": [],
+      "processed_page_ids": [
+        "D001-P00002"
+      ]
+    },
+    "missed_actions": [],
+    "missed_targets": [],
+    "rejected_candidates": []
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-4026e5c0b0cc",
+  "response": {
+    "id": "OFFLINE-SYNTHETIC-0010",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"completion\":{\"chunk_id\":\"D001-C0002\",\"assigned_page_ids\":[\"D001-P00002\"],\"processed_page_ids\":[\"D001-P00002\"],\"failed_or_unresolved_page_ids\":[],\"completion_status\":\"COMPLETE\"},\"missed_actions\":[],\"missed_targets\":[],\"rejected_candidates\":[],\"challenge_complete\":true,\"audit_explanation\":\"Synthetic document and complete candidate ledger rechecked; no missed commitments.\"}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "OmissionAuditOutput",
+  "schema_sha256": "d7fb13949717056b19afa1af61afc9d8aea55b3bc3c84803bde482518e069694",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_5_omission_audit",
+  "started_at": "2026-10-23T12:52:40.329031+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

@@ -1,0 +1,757 @@
+{
+  "case_id": "C0001",
+  "model_id": "gpt-6-luna",
+  "status": "completed",
+  "timestamp": "2026-10-23T13:48:01.603902+00:00",
+  "grounding_policy_version": "source-grounding-v5",
+  "visual_policy": {
+    "version": "visual-content-output-v2",
+    "policy": "text_and_chart_tables",
+    "pages": {
+      "1": {}
+    }
+  },
+  "configuration": {
+    "catalog": {
+      "model_id": "gpt-6-luna",
+      "pricing": {
+        "cached_input": 0.1,
+        "currency": "USD",
+        "input": 1.0,
+        "output": 2.0,
+        "status": "verified",
+        "unit": "per_million_tokens"
+      },
+      "provider": "openai",
+      "case_id": "C0001"
+    },
+    "parameters": {
+      "reasoning_effort": "low",
+      "temperature": null,
+      "max_output_tokens": 32000,
+      "timeout_seconds": 600,
+      "attempts": 2,
+      "max_split_depth": 0,
+      "endpoint": "responses",
+      "cache_strategy": "shared_prefix",
+      "omitted_parameters": {
+        "reasoning_effort": null,
+        "temperature": "API default"
+      },
+      "service_tier": "default",
+      "store": false,
+      "sdk_retries": 0
+    },
+    "optimization": {
+      "version": "efficient-content-v1",
+      "native_first": true,
+      "selective_images": true,
+      "shared_prefix_cache": true,
+      "extraction_passes": 1,
+      "targeted_audit": true
+    }
+  },
+  "calls": [],
+  "errors": [],
+  "recoveries": [],
+  "document": {
+    "schema_version": "pdf-content-v1",
+    "document_id": "PDF-ba497b3abaa03852",
+    "filename": "synthetic-policy.pdf",
+    "pdf_sha256": "ba497b3abaa03852228b0c1c47007d2cf400dc8f3d34369aa52f31f22e3bcfb6",
+    "total_pdf_pages": 1,
+    "bbox_coordinate_system": "PDF points, unrotated page, top-left origin",
+    "pages": [
+      {
+        "schema_version": "pdf-content-v1",
+        "pdf_page_number": 1,
+        "printed_page_label": null,
+        "status": "complete",
+        "blocks": [
+          {
+            "block_id": "P00001-native-N00001",
+            "pdf_page_number": 1,
+            "block_type": "header",
+            "reading_order": 0,
+            "text": "SYNTHETIC TEST DATA. Not an official policy.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 40.000022888183594,
+              "x1": 294.06396484375,
+              "y1": 56.4880256652832
+            },
+            "source_region_ids": [
+              "N00001"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00002",
+            "pdf_page_number": 1,
+            "block_type": "header",
+            "reading_order": 1,
+            "text": "Synthetic Emissions Measurement Plan",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 57.724571228027344,
+              "x1": 251.4039764404297,
+              "y1": 74.21257019042969
+            },
+            "source_region_ids": [
+              "N00002"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00003",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 2,
+            "text": "2026; Synthetic Ministry",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 75.44918060302734,
+              "x1": 167.37998962402344,
+              "y1": 91.93717956542969
+            },
+            "source_region_ids": [
+              "N00003"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00004",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 3,
+            "text": "The Ministry shall establish farm-level emissions measurement.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 93.17378997802734,
+              "x1": 376.74395751953125,
+              "y1": 109.66178894042969
+            },
+            "source_region_ids": [
+              "N00004"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00005",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 4,
+            "text": "Increase measurement coverage to 30 percent by 2030.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 110.89839935302734,
+              "x1": 338.15191650390625,
+              "y1": 127.38639831542969
+            },
+            "source_region_ids": [
+              "N00005"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          }
+        ],
+        "uncertainty_notes": []
+      }
+    ]
+  },
+  "coverage": {
+    "expected_pages": [
+      1
+    ],
+    "reported_complete_pages": [
+      1
+    ],
+    "partial_pages": [],
+    "failed_or_unresolved_pages": [],
+    "note": "Model-reported page completion does not prove text fidelity or visual completeness",
+    "review_required_pages": [],
+    "recovered_pages": [],
+    "raw_schema_valid_pages": []
+  },
+  "input_manifest": [
+    {
+      "pdf_page_number": 1,
+      "input_kinds": {
+        "original_pdf": false,
+        "page_images": false,
+        "native_text": true,
+        "ocr_text": false
+      },
+      "input_sha256": "6f10d06cd9b8115feb81e124030ecd5fe822ff5527c9225f6fc9a85f0c8a6ecf",
+      "input_file": "inputs/6f10d06cd9b8115feb81e124030ecd5fe822ff5527c9225f6fc9a85f0c8a6ecf.json",
+      "prepared_page_sha256": "c0314ea6a5d4305b72513fced1a8cd2514065dd76de309d0334f79c145595d44",
+      "transmitted_images": [],
+      "routing": {
+        "version": "efficient-content-v1",
+        "route": "native_text",
+        "reasons": [
+          "Reliable plain native text; no table, picture, chart or unresolved visual obligation"
+        ],
+        "native_word_coverage_checked": true,
+        "fidelity_certified": false,
+        "source_region_ids": [
+          "N00001",
+          "N00002",
+          "N00003",
+          "N00004",
+          "N00005"
+        ],
+        "candidate_sha256": "0164c0c3d01063d88a53e5bf46068ebe8240eb4fd9041d2c5c52ad39dc89535b",
+        "source_audit": {
+          "pdf_page_number": 1,
+          "requires_review": false,
+          "review_priority": "none",
+          "flags": [],
+          "source_picture_adjudication": {
+            "incidental_region_ids": [],
+            "flags": [],
+            "basis": "Selected source-bound AI assessment; raw judgments remain unchanged"
+          },
+          "selected_picture_scope_flags": [],
+          "native_text_agreement": {
+            "expected_word_occurrences": 30,
+            "missing_word_occurrences": 0,
+            "missing_words": [],
+            "word_occurrence_recall": 1.0
+          },
+          "ocr_text_agreement": null,
+          "native_comparison": {
+            "version": "native-typography-comparison-v3",
+            "authoritative_text_changed": false,
+            "footnote_markers": [],
+            "collocated_layer_adjustments": [],
+            "line_end_hyphen_adjustments": [],
+            "ligature_expansion": true,
+            "superscript_digit_expansion": true,
+            "ligature_fragment_joins_require_matching_output_word": true,
+            "limitations": "Source typography/overprint normalization is diagnostic only; real repeated locations and numeric marker counts are retained.",
+            "complete_cell_hyphen_adjustments": [],
+            "scope_excluded_native_word_occurrences": 0,
+            "scope_excluded_native_region_ids": []
+          },
+          "layout": {
+            "version": "content-bands-v3",
+            "basis": "Existing source columns; insufficient geometry to derive bands",
+            "derived_from_version": "content-bands-v3",
+            "spanning_bands": []
+          },
+          "uncertainty_classification": {
+            "version": "continuation-notes-v1",
+            "continuation_annotations": [],
+            "substantive_uncertainty_notes": []
+          },
+          "visual_coverage": {
+            "version": "visual-occurrence-coverage-v3",
+            "flags": [],
+            "missing_occurrences": [],
+            "comparisons": [],
+            "uncertain_regions": [],
+            "preparation_status": "disabled",
+            "fidelity_certified": false,
+            "block_count_is_completeness": false,
+            "picture_scope": {
+              "version": "sentence-bearing-picture-scope-v1",
+              "excluded_picture_region_ids": [],
+              "excluded_owned_region_ids": [],
+              "unresolved_picture_region_ids": [],
+              "flags": []
+            },
+            "scope_excluded_occurrence_ids": []
+          },
+          "source_line_reading_order": {
+            "flags": [],
+            "issues": [],
+            "status": "No measured multi-column source flow; existing line checks remain applicable"
+          },
+          "source_region_resolutions": {
+            "version": "source-region-resolution-v1",
+            "decisions": [],
+            "resolved_region_ids": [],
+            "flags": [],
+            "fidelity_certified": false
+          },
+          "machine_source_review": null,
+          "machine_source_review_error": null,
+          "literal_cell_reviews": [],
+          "literal_cell_review_error": null,
+          "visual_location_coverage": {
+            "version": "visual-source-location-coverage-v2",
+            "pdf_page_number": 1,
+            "flags": [],
+            "supported_source_location_count": 0,
+            "grounded_source_location_count": 0,
+            "missing_occurrences": [],
+            "matches": [],
+            "unlocated_output_occurrences": [],
+            "ambiguous_matches": [],
+            "conflicting_source_locations": [],
+            "source_ocr_is_reference_truth": false,
+            "fidelity_certified": false,
+            "block_count_is_completeness": false,
+            "basis": "Distinct fallible OCR source locations and specific output citations/geometry; counts alone do not establish coverage",
+            "scope_excluded_occurrence_ids": [],
+            "picture_scope_version": "sentence-bearing-picture-scope-v1"
+          },
+          "chart_contract_issues": [],
+          "visual_content_scope": {
+            "policy": "text_and_chart_tables",
+            "picture_captions_in_scope": false,
+            "pictures_without_text_in_scope": false,
+            "chart_representation": "structured_data_table",
+            "intentional_exclusions": [],
+            "source_classified_picture_caption_region_ids": [],
+            "unverified_caption_exclusions": [],
+            "policy_diagnostic_flags": [],
+            "policy_diagnostic_issues": [],
+            "ocr_comparison_scope": "Whole-page OCR remains advisory; OCR text without caption localization is not silently filtered.",
+            "picture_text_absence_certified": false,
+            "exclusion_count_is_completeness": false,
+            "source_classification_is_fidelity_certificate": false,
+            "limitations": "Picture descriptions and picture captions are outside the selective output scope. Only source-classified caption regions are removed from native coverage expectations; model caption labels alone are insufficient. An empty OCR probe does not establish that a picture contains no text. Chart structure checks do not establish accurate values or complete chart discovery.",
+            "picture_scope": {
+              "version": "sentence-bearing-picture-scope-v1",
+              "content_rules_version": 5,
+              "decisions": {},
+              "excluded_picture_region_ids": [],
+              "excluded_owned_region_ids": [],
+              "unresolved_picture_region_ids": [],
+              "issues": [],
+              "flags": [],
+              "picture_scope_input": {
+                "original_pdf": false,
+                "transmitted_picture_refs": []
+              },
+              "diagnostic_blocks": [],
+              "human_reviewed": false,
+              "fidelity_certified": false,
+              "scope_certified_by_ocr": false,
+              "paired_agreement_certified": false
+            },
+            "picture_sentence_minimum": 1,
+            "native_body_overlays_preserved": true,
+            "charts_and_meaningful_data_diagrams_in_scope": true,
+            "picture_classification_is_machine_judgment": true,
+            "picture_classification_is_fidelity_certificate": false
+          },
+          "extra_words_vs_native_not_proof_of_invention": 0,
+          "column_order_issues": [],
+          "uncertain_table_candidates": [],
+          "source_images": [
+            "pdf/images/page-00001.png"
+          ]
+        }
+      },
+      "local_native_page": {
+        "schema_version": "pdf-content-v1",
+        "pdf_page_number": 1,
+        "printed_page_label": null,
+        "status": "complete",
+        "blocks": [
+          {
+            "block_id": "P00001-native-N00001",
+            "pdf_page_number": 1,
+            "block_type": "header",
+            "reading_order": 0,
+            "text": "SYNTHETIC TEST DATA. Not an official policy.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 40.000022888183594,
+              "x1": 294.06396484375,
+              "y1": 56.4880256652832
+            },
+            "source_region_ids": [
+              "N00001"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00002",
+            "pdf_page_number": 1,
+            "block_type": "header",
+            "reading_order": 1,
+            "text": "Synthetic Emissions Measurement Plan",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 57.724571228027344,
+              "x1": 251.4039764404297,
+              "y1": 74.21257019042969
+            },
+            "source_region_ids": [
+              "N00002"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00003",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 2,
+            "text": "2026; Synthetic Ministry",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 75.44918060302734,
+              "x1": 167.37998962402344,
+              "y1": 91.93717956542969
+            },
+            "source_region_ids": [
+              "N00003"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00004",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 3,
+            "text": "The Ministry shall establish farm-level emissions measurement.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 93.17378997802734,
+              "x1": 376.74395751953125,
+              "y1": 109.66178894042969
+            },
+            "source_region_ids": [
+              "N00004"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          },
+          {
+            "block_id": "P00001-native-N00005",
+            "pdf_page_number": 1,
+            "block_type": "paragraph",
+            "reading_order": 4,
+            "text": "Increase measurement coverage to 30 percent by 2030.",
+            "heading_level": null,
+            "list_items": [],
+            "bbox": {
+              "x0": 40.0,
+              "y0": 110.89839935302734,
+              "x1": 338.15191650390625,
+              "y1": 127.38639831542969
+            },
+            "source_region_ids": [
+              "N00005"
+            ],
+            "extraction_method": "native_text",
+            "uncertainty_notes": [],
+            "source_image_ref": null,
+            "visual_extraction_notes": null,
+            "estimated_chart_values": [],
+            "table": null
+          }
+        ],
+        "uncertainty_notes": []
+      },
+      "requires_api_extraction": false,
+      "api_input_transmitted": false
+    }
+  ],
+  "duration_seconds": 0.004276124993339181,
+  "tokens": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "reasoning_tokens": 0,
+    "api_calls": 0,
+    "usage_complete": true,
+    "unreported_usage_calls": 0
+  },
+  "source_audit": {
+    "version": "source-disagreement-v5",
+    "basis": "Agreement with local native/OCR evidence and inferred layout; requires human review",
+    "fidelity_certified": false,
+    "block_count_is_completeness": false,
+    "exclusion_count_is_completeness": false,
+    "limitations": "Native/OCR text can be wrong or incomplete. Image-only text and invented content need reviewed references. No flags does not prove completeness.",
+    "review_required_pages": [],
+    "pages": [
+      {
+        "pdf_page_number": 1,
+        "requires_review": false,
+        "review_priority": "none",
+        "flags": [],
+        "source_picture_adjudication": {
+          "incidental_region_ids": [],
+          "flags": [],
+          "basis": "Selected source-bound AI assessment; raw judgments remain unchanged"
+        },
+        "selected_picture_scope_flags": [],
+        "native_text_agreement": {
+          "expected_word_occurrences": 30,
+          "missing_word_occurrences": 0,
+          "missing_words": [],
+          "word_occurrence_recall": 1.0
+        },
+        "ocr_text_agreement": null,
+        "native_comparison": {
+          "version": "native-typography-comparison-v3",
+          "authoritative_text_changed": false,
+          "footnote_markers": [],
+          "collocated_layer_adjustments": [],
+          "line_end_hyphen_adjustments": [],
+          "ligature_expansion": true,
+          "superscript_digit_expansion": true,
+          "ligature_fragment_joins_require_matching_output_word": true,
+          "limitations": "Source typography/overprint normalization is diagnostic only; real repeated locations and numeric marker counts are retained.",
+          "complete_cell_hyphen_adjustments": [],
+          "scope_excluded_native_word_occurrences": 0,
+          "scope_excluded_native_region_ids": []
+        },
+        "layout": {
+          "version": "content-bands-v3",
+          "basis": "Existing source columns; insufficient geometry to derive bands",
+          "derived_from_version": "content-bands-v3",
+          "spanning_bands": []
+        },
+        "uncertainty_classification": {
+          "version": "continuation-notes-v1",
+          "continuation_annotations": [],
+          "substantive_uncertainty_notes": []
+        },
+        "visual_coverage": {
+          "version": "visual-occurrence-coverage-v3",
+          "flags": [],
+          "missing_occurrences": [],
+          "comparisons": [],
+          "uncertain_regions": [],
+          "preparation_status": "disabled",
+          "fidelity_certified": false,
+          "block_count_is_completeness": false,
+          "picture_scope": {
+            "version": "sentence-bearing-picture-scope-v1",
+            "excluded_picture_region_ids": [],
+            "excluded_owned_region_ids": [],
+            "unresolved_picture_region_ids": [],
+            "flags": []
+          },
+          "scope_excluded_occurrence_ids": []
+        },
+        "source_line_reading_order": {
+          "flags": [],
+          "issues": [],
+          "status": "No measured multi-column source flow; existing line checks remain applicable"
+        },
+        "source_region_resolutions": {
+          "version": "source-region-resolution-v1",
+          "decisions": [],
+          "resolved_region_ids": [],
+          "flags": [],
+          "fidelity_certified": false
+        },
+        "machine_source_review": null,
+        "machine_source_review_error": null,
+        "literal_cell_reviews": [],
+        "literal_cell_review_error": null,
+        "visual_location_coverage": {
+          "version": "visual-source-location-coverage-v2",
+          "pdf_page_number": 1,
+          "flags": [],
+          "supported_source_location_count": 0,
+          "grounded_source_location_count": 0,
+          "missing_occurrences": [],
+          "matches": [],
+          "unlocated_output_occurrences": [],
+          "ambiguous_matches": [],
+          "conflicting_source_locations": [],
+          "source_ocr_is_reference_truth": false,
+          "fidelity_certified": false,
+          "block_count_is_completeness": false,
+          "basis": "Distinct fallible OCR source locations and specific output citations/geometry; counts alone do not establish coverage",
+          "scope_excluded_occurrence_ids": [],
+          "picture_scope_version": "sentence-bearing-picture-scope-v1"
+        },
+        "chart_contract_issues": [],
+        "visual_content_scope": {
+          "policy": "text_and_chart_tables",
+          "picture_captions_in_scope": false,
+          "pictures_without_text_in_scope": false,
+          "chart_representation": "structured_data_table",
+          "intentional_exclusions": [],
+          "source_classified_picture_caption_region_ids": [],
+          "unverified_caption_exclusions": [],
+          "policy_diagnostic_flags": [],
+          "policy_diagnostic_issues": [],
+          "ocr_comparison_scope": "Whole-page OCR remains advisory; OCR text without caption localization is not silently filtered.",
+          "picture_text_absence_certified": false,
+          "exclusion_count_is_completeness": false,
+          "source_classification_is_fidelity_certificate": false,
+          "limitations": "Picture descriptions and picture captions are outside the selective output scope. Only source-classified caption regions are removed from native coverage expectations; model caption labels alone are insufficient. An empty OCR probe does not establish that a picture contains no text. Chart structure checks do not establish accurate values or complete chart discovery.",
+          "picture_scope": {
+            "version": "sentence-bearing-picture-scope-v1",
+            "content_rules_version": 5,
+            "decisions": {},
+            "excluded_picture_region_ids": [],
+            "excluded_owned_region_ids": [],
+            "unresolved_picture_region_ids": [],
+            "issues": [],
+            "flags": [],
+            "picture_scope_input": {
+              "original_pdf": false,
+              "transmitted_picture_refs": []
+            },
+            "diagnostic_blocks": [],
+            "human_reviewed": false,
+            "fidelity_certified": false,
+            "scope_certified_by_ocr": false,
+            "paired_agreement_certified": false
+          },
+          "picture_sentence_minimum": 1,
+          "native_body_overlays_preserved": true,
+          "charts_and_meaningful_data_diagrams_in_scope": true,
+          "picture_classification_is_machine_judgment": true,
+          "picture_classification_is_fidelity_certificate": false
+        },
+        "extra_words_vs_native_not_proof_of_invention": 0,
+        "column_order_issues": [],
+        "uncertain_table_candidates": [],
+        "source_images": [
+          "pdf/images/page-00001.png"
+        ]
+      }
+    ]
+  },
+  "evaluation": {
+    "metrics": {
+      "scorer_version": "page-text-table-agreement-v1",
+      "basis": "No human-reviewed reference supplied",
+      "block_count_is_completeness": false,
+      "reviewed_reference_pages": null,
+      "exact_text_page_rate": null,
+      "ordered_token_similarity": null,
+      "missing_reference_tokens": null,
+      "extra_extracted_tokens": null,
+      "token_recall": null,
+      "token_precision": null,
+      "table_structure_exact_rate": null,
+      "page_reference_accuracy": null,
+      "printed_page_label_accuracy": null
+    },
+    "pages": [],
+    "human_reviews": [
+      {
+        "pdf_page_number": 1,
+        "text_fidelity": "Unreviewed",
+        "missing_content": "Unreviewed",
+        "invented_content": "Unreviewed",
+        "reading_order": "Unreviewed",
+        "table_structure": "Unreviewed",
+        "page_accuracy": "Unreviewed",
+        "review_notes": ""
+      }
+    ],
+    "output_basis": "Efficient hybrid delivery: local native pages and model-routed pages, including retained partial recovery"
+  },
+  "raw_evaluation": {
+    "metrics": {
+      "scorer_version": "page-text-table-agreement-v1",
+      "basis": "No human-reviewed reference supplied",
+      "block_count_is_completeness": false,
+      "reviewed_reference_pages": null,
+      "exact_text_page_rate": null,
+      "ordered_token_similarity": null,
+      "missing_reference_tokens": null,
+      "extra_extracted_tokens": null,
+      "token_recall": null,
+      "token_precision": null,
+      "table_structure_exact_rate": null,
+      "page_reference_accuracy": null,
+      "printed_page_label_accuracy": null
+    },
+    "pages": [],
+    "human_reviews": [
+      {
+        "pdf_page_number": 1,
+        "text_fidelity": "Unreviewed",
+        "missing_content": "Unreviewed",
+        "invented_content": "Unreviewed",
+        "reading_order": "Unreviewed",
+        "table_structure": "Unreviewed",
+        "page_accuracy": "Unreviewed",
+        "review_notes": ""
+      }
+    ],
+    "output_basis": "Efficient hybrid candidate: local native pages and successful model responses; not a pure model benchmark"
+  },
+  "cost": {
+    "status": "Estimated USD",
+    "input_cost": 0.0,
+    "cached_input_cost": 0.0,
+    "cache_write_cost": 0.0,
+    "output_cost": 0.0,
+    "total_estimated_cost": 0.0,
+    "cost_per_page": 0.0,
+    "scope": "Standard token charges",
+    "version": "content-cache-partition-cost-v1",
+    "cache_write_accounting": "Disjoint input partition; no additive double counting",
+    "scope_note": "Published token rates applied to reported usage; image/PDF modality surcharges are not independently verified"
+  }
+}

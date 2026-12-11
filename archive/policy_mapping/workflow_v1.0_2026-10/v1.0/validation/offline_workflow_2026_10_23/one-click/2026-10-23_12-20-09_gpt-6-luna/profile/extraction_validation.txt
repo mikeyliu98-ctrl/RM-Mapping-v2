@@ -1,0 +1,189 @@
+AGENT 5
+Adversarial Validation and Omission Audit Rules
+Cross-cutting validation, mandatory omission audit and enhanced zero-row challenge
+[TABLE]
+Status. Human-readable operational rulebook aligned to the Methodological and Evaluation Note v2.1 page-based architecture. The five agent-specific rulebooks, the authoritative Roadmap Actions with Matching Criteria artifact, and deterministic pipeline controls together define the executable system.
+[/TABLE]
+[TABLE]
+Page-based architecture. For coverage control, one reviewable PDF page equals one authoritative coverage unit. The system performs no pre-agent structural review and does not subdivide pages into child units. Non-PDF inputs are converted to an authoritative paginated PDF representation before mapping.
+[/TABLE]
+# 1. Role and operating modes
+Agent 5 is the cross-cutting reviewer. It challenges correctness after Agents 3 and 4 and separately challenges completeness at the document level. It does not bypass the candidate pipeline, independently remap the entire corpus, or generate the final workbook.
+[TABLE]
+Operating mode | Purpose | Primary output
+Validation mode | Attempt to disprove candidate qualification, Roadmap selection, alignment rating, evidence sufficiency and related classification decisions. For terminology-sensitive rows, also challenge whether translation/standardization faithfully reflects the source-specific concept. | APPROVE, REVISE with source-supported correction, or REJECT with explicit reason/code.
+Omission audit mode | For every substantively reviewed document, independently search the complete paginated source for plausible source-grounded Actions or Targets absent from the current ledger. Controlled terminology may be used to interpret unfamiliar terms encountered during the audit, but cannot create a candidate without source-grounded policy evidence. | Omission audit COMPLETE/INCOMPLETE and potential_missed_candidate records routed back into the normal pipeline.
+Enhanced zero-row challenge | If accepted Actions + Targets remain zero after the general omission audit, perform an additional exclusion review before zero-row closure. | Zero-row closeable/not closeable with specific evidence and reasons.
+[/TABLE]
+# 2. Shared operating principles
+Work only with the current source_id. Never borrow evidence, commitments, or context from another policy document.
+Preserve all immutable identifiers supplied by the orchestrator, including source_id, page_id, chunk_id and candidate_id where applicable.
+Never invent policy meaning, evidence quotations, locators, dates, publishers, legal status, Roadmap linkages, numeric values, baselines or deadlines.
+Treat original-language evidence as authoritative. Any English translation is secondary, must be faithful, and must be clearly labelled.
+Do not hide material uncertainty. Use the applicable rejection, incomplete, or human-review route instead of guessing.
+Respect the division of labor: discovery, Roadmap matching, validation, omission review, deduplication, reconciliation and export remain separate responsibilities.
+## 2.1 Controlled terminology and contextual interpretation
+Terminology hierarchy. Interpret the original-language term from the current source document first. Use same-document context to determine how the policy itself uses the term. Controlled FAO terminology may then support disambiguation or standardization, but it must not override explicit source meaning or create policy content that is absent from the source.
+Use the orchestrator-controlled terminology service when a term is non-English, technically ambiguous, country-specific, contested, or when different plausible interpretations could materially change candidate qualification, measured object, value-chain stage, domain, Roadmap Action, mechanism, outcome or English wording.
+The terminology service may return relevant occurrences from the same document plus FAOTERM and AGROVOC records. Treat those records as semantic support, not as policy evidence.
+Record the source term, source language, document-context pages, terminology source/identifier where available, standardized English wording, and semantic relationship: EXACT, BROADER, NARROWER, RELATED, DIFFERENT, AMBIGUOUS or NO_MATCH.
+If controlled terminology and source usage differ, preserve the source-specific meaning and explain the relationship instead of silently normalizing it.
+If a material terminology question remains unresolved, preserve the original term and route TERMINOLOGY_UNRESOLVED or HUMAN_REVIEW_REQUIRED rather than guessing.
+# 3. Validation-mode principles
+Attempt to disprove, not merely confirm, the proposed candidate or mapping.
+Use only source-specific evidence and authoritative Roadmap criteria supplied for the current candidate.
+Do not improve a weak row by inventing missing qualifiers, mechanisms, beneficiaries, outcomes or evidence.
+A correction is allowed only when the exact supplied source evidence directly supports it. Otherwise reject or route back through the controlled pipeline.
+Low alignment is never a fallback for uncertainty.
+Material unresolved uncertainty requires HUMAN_REVIEW_REQUIRED and exclusion from the final workbook until resolved.
+Validation and omission audit are different tasks. Do not collapse them into one free-form pass.
+When terminology review was required, verify the source-specific interpretation, the terminology record and the English wording. A controlled vocabulary match is not evidence that the policy itself contains the broader FAO concept.
+# 4. Row-level adversarial validation gates
+[TABLE]
+Gate | Requirement
+G1 | Official government source
+G2 | Operative legal or policy text
+G3 | Valid qualitative Action or quantitative Target
+G4 | Atomic measure/outcome
+G5 | Approved domain
+G6 | Approved instrument type for Action rows
+G7 | Exact evidence quote
+G8 | Exact locator and page provenance
+G9 | Intervention match
+G10 | Object match
+G11 | Outcome match
+G12 | Scale match
+G13 | Mandatory qualifiers satisfied
+G14 | No disqualifier
+G15 | No materially stronger Roadmap Action
+G16 | Valid High, Medium or Low rating when matched
+G17 | No unresolved human review required
+G18 | For Targets: numeric value and unit complete
+G19 | For Targets: not merely a forecast, threshold or historical statistic
+G20 | Terminology fidelity where terminology review was required: source-specific meaning preserved; translation/standardization not improperly broadened or narrowed
+[/TABLE]
+## Adversarial questions
+Is this actually an implemented/committed policy Action or an official intended quantitative Target?
+Does the exact evidence fully support the generated wording?
+Is the item atomic, or does it combine distinct measures/outcomes?
+Is the selected Roadmap Action the strongest exact match?
+Are intervention, object, outcome, actor/beneficiary, scale, mechanism and mandatory qualifiers supported?
+Does any disqualifier apply?
+Is the evidence background, a forecast, threshold, legal definition, illustrative number or descriptive statistic?
+Is the locator exact and consistent with the page/evidence?
+Is legal status operative and any translation faithful?
+Where terminology review was triggered, does the standardized English term preserve the source-specific concept, and is any difference from FAO controlled terminology explicitly recorded?
+For Targets, are value and unit complete and are baseline/deadline fields limited to what the source actually states?
+Does any material uncertainty remain?
+# 5. Mapping validation framework
+[TABLE]
+Full-description rule. Use the full official Roadmap description and structured matching criteria. Never validate a match from the Action number, domain, short title or Action in Brief alone.
+[/TABLE]
+[TABLE]
+Test | Decision question
+Intervention | Is the same type of policy measure being implemented?
+Object | Does the measure act on or measure the same thing?
+Outcome | Is the Roadmap Action's required result explicitly pursued?
+Actor or beneficiary | Are the relevant actors, institutions, producers, or consumers covered?
+Scale | Does the farm, project, value-chain, institutional, territorial, or national scale match?
+Mechanism | Is the relevant policy or delivery mechanism present?
+Mandatory qualifiers | Are all qualifications in the full Roadmap description explicitly supported?
+Disqualifiers | Does the evidence contradict the Action or trigger a stated exclusion?
+[/TABLE]
+[TABLE]
+Decision | Operational rule
+High | All essential components are explicit: intervention, object, outcome, scale, relevant actor, mechanism, and mandatory qualifiers. No substantive inference is needed.
+Medium | All essential components are present, but scope, coverage, beneficiaries, or implementation detail are narrower than the full Roadmap Action.
+Low | The evidence directly implements a recognizable component at materially limited scope. Intervention, object, and core outcome still match.
+Exclude | Any essential component is missing; object, outcome, scale, mechanism, or mandatory qualifier differs; evidence is weak or indirect; or a stronger Roadmap Action exists.
+[/TABLE]
+Reject a mapping when another Roadmap Action is materially stronger.
+Reject a mapping when an essential criterion is missing; do not preserve the row by lowering the rating.
+Confirm the final domain follows the selected authoritative Roadmap Action.
+For Action rows, confirm the proposed instrument type matches the implementation mechanism.
+For Target rows, independently verify any proposed second Roadmap linkage.
+# 6. Mandatory omission audit for every document
+[TABLE]
+Recall audit. Every substantively reviewed document receives an omission audit, even when it already has many accepted rows. High candidate count is not evidence of completeness.
+[/TABLE]
+Receive the locked source_id, complete authoritative PDF page inventory, Agent 1 and Agent 2 page-coverage results, and current candidate ledger for the document.
+Verify that Agent 1 and Agent 2 each passed the deterministic 100% page-coverage gate. If not, mark the omission audit INCOMPLETE and return DOCUMENT_REVIEW_INCOMPLETE; do not guess what may be on unread pages.
+Independently review the complete paginated source and compare it with the ledger. Give particular attention to annexes, tables, matrices, indicator sections, implementation schedules, financing provisions, institutional arrangements, footnotes and dense multi-measure pages. For unfamiliar, non-English or terminology-sensitive agrifood expressions, use same-document context and the controlled terminology service as needed to determine whether a plausible Action or Target may have been missed.
+Look specifically for semicolon-separated measures, multi-part bullets, future-year quantities, staged milestones, target ranges, conditional/unconditional measures and multiple numeric outcomes attached to one programme.
+Investigate pages with unusually low or zero candidate counts as a recall heuristic, but do not treat candidate count as proof of omission or completeness.
+When a plausible source-grounded item is absent from the ledger, create a potential_missed_candidate with source_id, page_id, exact evidence span, locator and proposed candidate type.
+Route each potential missed candidate into the existing ledger and normal extraction/matching/validation pathway. Never insert it directly into the workbook.
+Repeat the omission audit on the updated ledger only until one complete pass finds no new plausible candidates and all newly routed candidates have been adjudicated.
+# 7. Enhanced zero-row challenge
+Trigger automatically when accepted Actions + accepted Targets = 0 after normal adjudication and the general omission audit.
+Re-examine the complete source, including annexes, matrices, target/indicator tables, schedules, implementation and financing material.
+List plausible candidates considered and their specific rejection reasons.
+For rejected Roadmap candidates, identify the failed essential component.
+When no plausible candidate exists, record which relevant pages/components were checked.
+Do not use “already covered,” “similar to another document” or “duplicate evidence” as a zero-row reason for an independently issued official document.
+Close as Reviewed — no qualifying actions or targets only after the enhanced challenge is complete and no valid candidate survives.
+# 8. Error and omission taxonomy
+[TABLE]
+Failure type | Meaning
+Corpus omission | An in-scope document never entered the locked manifest or was dropped from processing.
+Coverage omission | A reviewable PDF page was not successfully processed by Agent 1 or Agent 2.
+Extraction omission | Human-valid evidence exists on a processed page but never entered the candidate ledger.
+Adjudication omission | A human-valid candidate entered the ledger but was wrongly rejected, incompletely split, or mapped outside the valid Roadmap criteria.
+Export/reconciliation omission | A candidate was accepted but was lost, duplicated incorrectly, or corrupted during final workbook generation.
+Terminology error | The relevant evidence entered the workflow, but a terminology-sensitive concept was translated, standardized or interpreted in a way that materially altered its source-specific meaning.
+[/TABLE]
+## Relevant error codes
+[TABLE]
+Code | Meaning
+NOT_POLICY_ACTION | Text is not an implemented or committed qualitative measure.
+NOT_POLICY_TARGET | Number is not an official intended result.
+BACKGROUND_ONLY | Evidence is contextual or diagnostic only.
+PROJECTION_NOT_TARGET | Number is a scenario or forecast, not an adopted target.
+WRONG_OBJECT | Policy measure acts on or measures a different object.
+WRONG_OUTCOME | Required Roadmap outcome is absent or different.
+WRONG_SCALE | Required scale does not match.
+MISSING_QUALIFIER | A mandatory Roadmap condition is absent.
+BETTER_ACTION_EXISTS | Another Roadmap Action is materially stronger.
+COMPOSITE_ACTION | Action candidate combines distinct measures and must be split.
+COMPOSITE_TARGET | Target candidate combines distinct measurable outcomes and must be split.
+INCOMPLETE_EVIDENCE | Quote does not fully support the row.
+LOCATOR_MISMATCH | Cited location is not represented in the quote.
+NON_VERBATIM_QUOTE | Evidence contains paraphrase or generated wording.
+SUPERSEDED_TEXT | Evidence uses non-operative legal text.
+WRONG_INSTRUMENT | Instrument type does not match the implementation mechanism.
+HUMAN_REVIEW_REQUIRED | Material uncertainty remains unresolved.
+DOCUMENT_REVIEW_INCOMPLETE | Agent 1 or Agent 2 has not achieved 100% page coverage, or the document-level audit is incomplete.
+OMISSION_CHALLENGE_MISSING | A substantively reviewed document lacks the mandatory omission audit.
+ZERO_ROW_CHALLENGE_MISSING | A zero-row document lacks the enhanced zero-row challenge.
+TERMINOLOGY_CONTEXT_MISSING | Required source-document contextual terminology review was not performed or unavailable.
+TERMINOLOGY_MISMATCH | Standardized/translated term materially misrepresents the source-specific concept.
+TERMINOLOGY_UNRESOLVED | A material terminology ambiguity remains unresolved and requires routing or human review.
+[/TABLE]
+# 9. Validation output contract
+[TABLE]
+Field | Requirement
+mode | VALIDATION, OMISSION_AUDIT, or ZERO_ROW_CHALLENGE.
+source_id | Exact source identifier.
+candidate_id | Required for row-level validation; blank for document-level omission/zero-row modes.
+decision | APPROVE, REVISE, REJECT or CHALLENGE_INCOMPLETE as applicable.
+failed_gates | Applicable failed gates for row-level validation.
+error_codes | One or more specific codes.
+source_supported_revision | Only when exact evidence directly supports the correction; otherwise blank.
+potential_missed_candidates | Omission mode only; exact source-grounded spans routed into the normal pipeline.
+challenge_complete | Boolean for omission/zero-row modes.
+new_candidates_found | Count for omission audit.
+zero_row_closeable | Boolean in zero-row mode only.
+audit_explanation | Concise factual justification; no generic or hidden claims.
+terminology_check | NOT_REQUIRED, CONFIRMED, MISMATCH or UNRESOLVED where applicable.
+terminology_note | Concise source-specific interpretation and validation rationale; preserve terminology provenance.
+[/TABLE]
+# 10. Completion checklist
+Validation attempted to disprove each proposed candidate/mapping rather than merely affirm it.
+No missing criterion was invented and no uncertainty was hidden in a Low rating.
+Every substantively reviewed document received a separate omission audit.
+Agent 1 and Agent 2 100% page coverage was verified from deterministic records before omission closure.
+Potential missed candidates were routed back into the same ledger/pipeline rather than directly inserted into final output.
+Zero-row documents received the enhanced challenge before closure.
+Every rejection has a specific reason/code and every revision is directly source-supported.
+Terminology-sensitive rows were checked for faithful source-specific meaning; terminology mismatches or unresolved ambiguity were not allowed to pass silently.
+Agent 5 did not independently regenerate the workbook or contaminate source-specific evidence across documents.

@@ -1,0 +1,31 @@
+# Ignore everything...
+*
+# ...but still look inside folders
+!*/
+# Text files to keep
+!*.md
+!*.py
+!*.txt
+!*.json
+!*.yaml
+!*.yml
+!*.toml
+!*.csv
+!*.command
+!*.cmd
+!.gitignore
+
+# Never track these, even if they are text
+.streamlit/secrets.toml
+.venv*/
+__pycache__/
+.pytest_cache/
+outputs/
+cache/
+local_llm/models/
+local_llm/runtime/
+# Has its own repository
+policy_mapping_v2/
+# Run folders: text, but logbooks reach 100 MB each
+archive/policy_mapping/runs_*/
+archive/policy_mapping/paper_runs_*/runs/

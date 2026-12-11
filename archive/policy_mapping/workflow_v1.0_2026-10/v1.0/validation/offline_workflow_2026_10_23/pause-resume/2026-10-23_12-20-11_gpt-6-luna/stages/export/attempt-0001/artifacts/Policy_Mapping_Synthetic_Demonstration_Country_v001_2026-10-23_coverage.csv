@@ -1,0 +1,3 @@
+﻿source_id,policy_document,review_status,expected_pages,action_pages_processed,target_pages_processed,omission_audit_complete,actions_accepted,targets_accepted,cross_document_relationship,reason_when_zero
+D001,Synthetic Emissions Measurement Plan,Included — original or distinct commitments,1,1,1,True,1,1,,
+D002,synthetic-background.pdf,Reviewed — no qualifying actions or targets,1,1,1,True,0,0,,Synthetic background source rechecked; no operative commitments.

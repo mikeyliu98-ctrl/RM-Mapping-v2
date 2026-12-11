@@ -1,0 +1,36 @@
+{
+  "bbox_coordinate_system": "PDF points; unavailable positions remain null",
+  "document_id": "synthetic-background",
+  "filename": "synthetic-background.pdf",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "bbox": null,
+          "block_id": "synthetic-background-P00001-B0001",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "native_text",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "source_image_ref": null,
+          "source_region_ids": [],
+          "table": null,
+          "text": "SYNTHETIC TEST DATA. Not an official policy.\nSynthetic Emissions Measurement Plan\n2026; Synthetic Ministry\nThis document describes historical conditions only.",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": null
+        }
+      ],
+      "pdf_page_number": 1,
+      "printed_page_label": "8",
+      "schema_version": "pdf-content-v1",
+      "status": "complete",
+      "uncertainty_notes": []
+    }
+  ],
+  "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+  "schema_version": "pdf-content-v1",
+  "total_pdf_pages": 1
+}

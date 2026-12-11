@@ -1,0 +1,14 @@
+{
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_14-48-33_gpt-6-luna+gpt-6-sol",
+  "max_new_api_calls": 100,
+  "omission_audit_max_passes": 6,
+  "omission_context_version": "evidence-ledger-v2",
+  "parent_run": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_13-44-26_gpt-6-luna+gpt-6-sol",
+  "policy_page_workers": 100,
+  "resume_passes": {
+    "D001": 4
+  },
+  "reuse": "Completed screening/evidence/mapping and journal-bound omission pool; exact response reuse",
+  "shared_page_limit": 100,
+  "workflow_tests_passed": 193
+}

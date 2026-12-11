@@ -1,0 +1,52 @@
+{
+  "api_calls": 24,
+  "authorization": "[REDACTED]",
+  "cost": {
+    "api_calls": 24,
+    "by_model": {
+      "gpt-6-luna": {
+        "cache_write_accounting": "Disjoint input partition; no additive double counting",
+        "cache_write_cost": 0.000835,
+        "cached_input_cost": 0.0008644799999999999,
+        "cost_per_page": null,
+        "cost_per_record": null,
+        "input_cost": 0.09777260000000004,
+        "output_cost": 0.03424699999999999,
+        "scope": "Standard short-context token rates, including separately priced cache writes; regional premiums and other service tiers excluded",
+        "status": "Estimated USD",
+        "total_estimated_cost": 0.13371908000000005,
+        "version": "content-cache-partition-cost-v1"
+      }
+    },
+    "input_tokens": 1070854,
+    "known_estimated_cost": 0.13371908000000005,
+    "output_tokens": 68494,
+    "status": "Estimated USD",
+    "total_estimated_cost": 0.13371908000000005,
+    "usage_complete": true
+  },
+  "document_sha256": "aa074422b49860fd0c4bcaab8b5474e2fe0594c354e321553a2b7b9035905f29",
+  "elapsed_seconds": 187.561,
+  "finished_at": "2026-10-26T08:55:34.039192+00:00",
+  "last_error": "",
+  "live_model_calls": true,
+  "preflight": {
+    "model_id": "gpt-6-luna",
+    "request_type": "read-only model access check; no PDF payload",
+    "status": "passed"
+  },
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_09-48-45_gpt-6-luna+gpt-6-sol",
+  "stages": {
+    "actions": "pending",
+    "closure": "pending",
+    "evidence": "pending",
+    "export": "pending",
+    "import": "pending",
+    "mapping": "pending",
+    "pdf": "completed",
+    "targets": "pending"
+  },
+  "started_at": "2026-10-26T08:52:26.477406+00:00",
+  "status": "paused",
+  "stop_after": "pdf"
+}

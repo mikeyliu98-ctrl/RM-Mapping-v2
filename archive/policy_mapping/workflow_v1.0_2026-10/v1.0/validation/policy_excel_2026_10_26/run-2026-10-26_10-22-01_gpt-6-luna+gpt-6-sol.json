@@ -1,0 +1,11 @@
+{
+  "completed_at": "2026-10-26T10:16:48.587341+00:00",
+  "elapsed_seconds": 3239.167,
+  "error": "Maximum API request count reached.",
+  "error_type": "WorkflowBudgetReached",
+  "max_new_model_requests": 100,
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-26_10-22-01_gpt-6-luna+gpt-6-sol",
+  "scope": "User requested the policy actions/targets Excel workbook under the project rules",
+  "started_at": "2026-10-26T09:22:49.404448+00:00",
+  "status": "stopped"
+}

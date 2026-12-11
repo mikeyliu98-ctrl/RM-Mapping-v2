@@ -1,0 +1,44 @@
+{
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-27-04_gpt-6-luna+gpt-6-sol",
+  "status": "running",
+  "stages": {
+    "actions": "completed_with_warnings",
+    "closure": "pending",
+    "evidence": "completed_with_warnings",
+    "export": "pending",
+    "import": "completed_with_warnings",
+    "mapping": "running",
+    "pdf": "completed",
+    "targets": "completed_with_warnings"
+  },
+  "complete_pipeline": false,
+  "checks": {
+    "all_actual_pdf_pages_present": true,
+    "document_hash_matches_uploaded_pdf": true,
+    "actual_page_91_retains_17_point_7": true,
+    "block_page_references_correct": true,
+    "no_estimated_chart_values": true,
+    "imported_page_units_106": true,
+    "actions_all_pages_screened": true,
+    "targets_all_pages_screened": true
+  },
+  "limitations": [
+    "Structural checks do not establish perfect policy interpretation or exhaustive semantic recall."
+  ],
+  "content_page_statuses": {
+    "partial": 5,
+    "complete": 101
+  },
+  "actions": {
+    "status": "complete",
+    "processed_pages": 106,
+    "total_pages": 106,
+    "error": ""
+  },
+  "targets": {
+    "status": "complete",
+    "processed_pages": 106,
+    "total_pages": 106,
+    "error": ""
+  }
+}

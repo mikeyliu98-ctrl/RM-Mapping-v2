@@ -1,0 +1,57 @@
+{
+  "automated_suites": [
+    {
+      "suite": "Controlled workflow, production and original model benchmark startup",
+      "tests": "285",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "51.998"
+    },
+    {
+      "suite": "Existing PDF benchmark",
+      "tests": "58",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "10.682"
+    },
+    {
+      "suite": "Focused local extraction and integration",
+      "tests": "21",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.719"
+    },
+    {
+      "suite": "Earlier local workflow UI and integration",
+      "tests": "48",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "8.686"
+    }
+  ],
+  "standalone_streamlit_startup": "passed",
+  "parallel_preparation": "Two scanned pages, two spawn workers, real RapidOCR; passed",
+  "windows_bundle": "Tested after extraction on macOS with existing Python; native Windows execution pending",
+  "live_qwen": "Not tested; request contract tested with a simulated llama.cpp server",
+  "primary_sources": [
+    "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+    "https://github.com/RapidAI/RapidOCR"
+  ],
+  "portable_bundle_smoke": {
+    "passed": true,
+    "files_verified": 29,
+    "sha256": "297f4b65810f85a8c6ddf129ba1546c8b96fc7a4f9d3b0c07ccad3bc6ac8dec2",
+    "bytes": 176686,
+    "checks": [
+      "Every bundled file hash",
+      "CLI version/help",
+      "Native extraction with two spawned preparation workers",
+      "17 bundled unit tests"
+    ],
+    "execution_host": "macOS, not native Windows"
+  }
+}

@@ -1,0 +1,39 @@
+# AGENTS.md: AI Agent Policy Mapping Tool
+
+Extracts policy actions and quantitative policy targets from government policy documents and matches each
+to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database.
+
+## Layout
+- `policy_mapping_v2/`: the product, its own git repo. Read `policy_mapping_v2/AGENTS.md` before changing code.
+- `Indonesia_validation/`: review of the Indonesia database workbook (Excel work, no code).
+- `archive/`: earlier tools, versions and runs. Read-only reference; v2 imports nothing from it.
+- `policy_mapping_workflow`: link to `archive/policy_mapping/workflow_v1.0_2026-10` so paths saved in old runs
+  still resolve (it holds a `v2.0` link back to `policy_mapping_v2`). Never delete, rename or "fix" these links.
+
+## Always
+- The project author decides every policy-interpretation question: what counts as a commitment vs. a
+  recommendation, multi-sector targets, broad "Other" codes, one row vs. several. Ask; never encode your own ruling.
+- Never start anything that calls a paid model (workflow runs, stages 3-7) without an explicit go-ahead.
+  One law run costs about USD 5-6.
+- Never print, log or commit API keys (`policy_mapping_v2/.streamlit/secrets.toml`).
+- Ask before deleting or moving files. Keep folders lean, but remove a file only after its content is verified
+  elsewhere and the user has agreed.
+- iCloud Drive syncs this folder and creates conflict copies named `... 2.md`. Never treat them as real data;
+  report them, don't delete them.
+- Write notes and docs in plain, short English for a non-programmer reader.
+
+## Indonesia_validation/
+- `Database_Indonesia_validated.xlsx` is the master. Edit it only at XML level (sheet2 = Policy Actions,
+  columns Y-AC; sheet3 = Metrics, columns AB-AF) so pivots and external links survive. Never re-save it
+  with openpyxl, pandas or Excel automation.
+- `Database_Indonesia.xlsx` is the original Codex output: never change it.
+- Back up the master before editing it; keep only the latest backup (ask before removing the older one).
+- All logs go into the sheets of `Indonesia_validation_log.xlsx` (Change log, Source check log, Documents,
+  Findings, ...). No new CSV or Markdown logs. That workbook has no formulas or pivots, so openpyxl is fine there.
+- Sources: `Policy documents/`, and `Web page PDFs/` named `DOC-ID_<registered title>.pdf`. Downloading
+  sources is allowed without asking. Saved Safari pages carry header/footer lines: never quote them.
+- Source check (Y/N): is the described content in the document, including every specific element (numbers,
+  dates, names)? A wrong value in Metrics keeps Y with a note. This convention is not yet confirmed by the
+  author, so put doubtful rows in the Findings sheets instead of flipping them.
+- Roadmap check: a wrong code with no qualifying replacement is N, "No qualifying Roadmap Action – exclude",
+  never mapped to Other.

@@ -1,0 +1,140 @@
+{
+  "api_requests": 0,
+  "local_preparation_only": true,
+  "log": {
+    "agent5_audit": [],
+    "agent_io": [],
+    "candidate_history": [],
+    "errors_retries": [],
+    "events": [
+      {
+        "agent_name": "",
+        "agent_number": null,
+        "attempt_number": null,
+        "candidate_ids_json": "[]",
+        "component": "Python",
+        "document_name": "",
+        "event_id": "LOCAL-TABLE-PREPARATION-CHECK-E00000001",
+        "event_sequence": 1,
+        "event_type": "SOURCE_IMAGES_PREPARED",
+        "operating_mode": "",
+        "page_ids_json": "[\"D001-P00016\",\"D001-P00023\",\"D001-P00024\",\"D001-P00030\",\"D001-P00038\",\"D001-P00039\",\"D001-P00040\",\"D001-P00041\",\"D001-P00042\"]",
+        "parent_candidate_id": "",
+        "payload_json": "{\"cached_page_ids\":[\"D001-P00039\",\"D001-P00041\"],\"failures\":[],\"maximum_dimension_pixels\":2400,\"maximum_dpi\":144,\"rendered_page_ids\":[\"D001-P00016\",\"D001-P00023\",\"D001-P00024\",\"D001-P00030\",\"D001-P00038\",\"D001-P00040\",\"D001-P00042\"],\"source_pdf_sha256\":\"aa074422b49860fd0c4bcaab8b5474e2fe0594c354e321553a2b7b9035905f29\"}",
+        "pipeline_stage": "source_image_preparation",
+        "request_id": "",
+        "retry_of_event_id": "",
+        "run_id": "LOCAL-TABLE-PREPARATION-CHECK",
+        "source_id": "D001",
+        "status": "COMPLETE",
+        "summary": "Prepared optional source evidence page images locally.",
+        "timestamp_utc": "2026-10-23T12:45:39.446870+00:00"
+      }
+    ],
+    "field_changes": [],
+    "logging_errors": [],
+    "page_coverage": [],
+    "reconciliation": [],
+    "run_id": "LOCAL-TABLE-PREPARATION-CHECK",
+    "run_summary": {
+      "run_id": "LOCAL-TABLE-PREPARATION-CHECK",
+      "started_at_utc": "2026-10-23T12:45:39.199687+00:00"
+    },
+    "schema_version": "1.0",
+    "started_at_utc": "2026-10-23T12:45:39.199687+00:00",
+    "terminology_log": []
+  },
+  "pages": [
+    {
+      "actual_pdf_page": 16,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00016.png",
+      "image_sha256": "ec4422e75e59c62c1e9145a64b14b01e29375ea01d7d1aa4e69cdb8e29aef3fd",
+      "page_id": "D001-P00016",
+      "printed_label": "12",
+      "table_ids": [
+        "P00016-b9"
+      ]
+    },
+    {
+      "actual_pdf_page": 23,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00023.png",
+      "image_sha256": "b6acdc07373ba0addfd1a15429bcc244b558fd8162851e098418e0288aef14f3",
+      "page_id": "D001-P00023",
+      "printed_label": "19",
+      "table_ids": [
+        "P00023-p23-b8"
+      ]
+    },
+    {
+      "actual_pdf_page": 24,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00024.png",
+      "image_sha256": "871c92e107e42e4a854cba734da542d9ec1e569625c58054d24feeb0c96af18c",
+      "page_id": "D001-P00024",
+      "printed_label": "20",
+      "table_ids": [
+        "P00024-b7"
+      ]
+    },
+    {
+      "actual_pdf_page": 30,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00030.png",
+      "image_sha256": "12ee1183144e4685f525b758c515914ac77d0e471a20943fe7a7505ee9be9526",
+      "page_id": "D001-P00030",
+      "printed_label": "26",
+      "table_ids": [
+        "P00030-P00030-b19"
+      ]
+    },
+    {
+      "actual_pdf_page": 38,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00038.png",
+      "image_sha256": "a11dad034f304bb9d453d8786fbc985e3d85d7ab7e5df049aec79aa1d82b45a5",
+      "page_id": "D001-P00038",
+      "printed_label": "34",
+      "table_ids": [
+        "P00038-b4"
+      ]
+    },
+    {
+      "actual_pdf_page": 39,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00039.png",
+      "image_sha256": "105d492f45c501232923aa5564b291de79f86cf49229bc2fa94b2c1f905bcad1",
+      "page_id": "D001-P00039",
+      "printed_label": "35",
+      "table_ids": [
+        "P00039-p39-b3"
+      ]
+    },
+    {
+      "actual_pdf_page": 40,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00040.png",
+      "image_sha256": "dae9b44031f9790b8e8c0df6dbed141cf2a3c3c91a139f8d29a39681bf28554a",
+      "page_id": "D001-P00040",
+      "printed_label": "36",
+      "table_ids": [
+        "P00040-p40-b6"
+      ]
+    },
+    {
+      "actual_pdf_page": 41,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00041.png",
+      "image_sha256": "331a3d797249afeddad6781e3b9ef26df0dfbcda58f70d5d827a43665b076169",
+      "page_id": "D001-P00041",
+      "printed_label": "37",
+      "table_ids": [
+        "P00041-p41-b3"
+      ]
+    },
+    {
+      "actual_pdf_page": 42,
+      "image_file": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/prepared_images/D001/page-00042.png",
+      "image_sha256": "687d03e753595b9ac004b52c7732bfc4a9c5af81bee6f956ba5018927bc73f86",
+      "page_id": "D001-P00042",
+      "printed_label": "38",
+      "table_ids": [
+        "P00042-b4"
+      ]
+    }
+  ],
+  "source_pdf_sha256": "aa074422b49860fd0c4bcaab8b5474e2fe0594c354e321553a2b7b9035905f29"
+}

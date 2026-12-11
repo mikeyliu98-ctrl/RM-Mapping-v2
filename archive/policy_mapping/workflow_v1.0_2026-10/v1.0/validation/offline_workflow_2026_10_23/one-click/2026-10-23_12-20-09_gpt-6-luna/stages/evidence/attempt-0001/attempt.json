@@ -1,0 +1,20 @@
+{
+  "attempt": 1,
+  "completed_at": "2026-10-23T10:20:09.651499+00:00",
+  "configuration_sha256": "26d3d0b4a03d4ffdf7d920981ae285b2fca8cbe220d0a28a0af2356f80c94e9f",
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/one-click/2026-10-23_12-20-09_gpt-6-luna/stages/evidence/attempt-0001",
+  "duration_seconds": 0.012412750045768917,
+  "input_sha256": "c4c168094cff78c0c9c6c1fd36e5f8d3253b2b8be3493342b7cc908fd8797593",
+  "output_sha256": "63d5f04d67d5b46c3201bc5ecdc25d8df9ca5df0c256331d6ed8434a41e93f20",
+  "started_at": "2026-10-23T10:20:09.627450+00:00",
+  "status": "completed",
+  "summary": {
+    "completed": 2,
+    "documents": 2,
+    "failed": 0
+  },
+  "upstream": {
+    "actions": "022454e3a202bfad1f18030979813913488749d1c36a520405e7eb8ca45b7de3",
+    "targets": "3f3bc343988264345182461439ee4933b5eed218bd48b3519577313e8e15bad2"
+  }
+}

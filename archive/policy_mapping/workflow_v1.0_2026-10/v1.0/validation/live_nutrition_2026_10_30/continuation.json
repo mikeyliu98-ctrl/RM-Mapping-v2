@@ -1,0 +1,7 @@
+{
+  "directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-27-04_gpt-6-luna+gpt-6-sol",
+  "parent": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-10-23_gpt-6-luna+gpt-6-sol",
+  "parent_requests": 370,
+  "reason": "Bounded parallel matching/validation; completed evidence reused",
+  "remaining_request_limit": 4630
+}

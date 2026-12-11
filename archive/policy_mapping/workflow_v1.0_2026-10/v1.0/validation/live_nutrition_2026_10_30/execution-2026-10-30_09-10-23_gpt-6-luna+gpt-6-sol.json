@@ -1,0 +1,15 @@
+{
+  "authorization": "[REDACTED]",
+  "elapsed_seconds": 835.8131291668396,
+  "error": "Stopped before starting another API request or stage.",
+  "error_type": "WorkflowStopped",
+  "finished_at": "2026-10-30T08:24:19.204048+00:00",
+  "models_access_verified": [
+    "gpt-6-luna",
+    "gpt-6-sol"
+  ],
+  "pdf_sha256": "5a34ea46d0f37bb3625aaa7d5061c95617b84982e6267964d28f3e07b2bd66f1",
+  "run_directory": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/outputs/2026-10-30_09-10-23_gpt-6-luna+gpt-6-sol",
+  "started_at": "2026-10-30T08:10:23.386191+00:00",
+  "status": "failed"
+}

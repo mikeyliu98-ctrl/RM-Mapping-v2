@@ -1,0 +1,40 @@
+[
+  {
+    "model_id": "claude-haiku-5-5",
+    "name": "Claude Haiku 5.5",
+    "provider": "claude",
+    "account_available": null,
+    "vision": true,
+    "structured_outputs": true,
+    "reasoning_efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "max_output_tokens": 128000,
+    "documentation_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "reasoning_support_basis": {
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "checked_at": "2026-10-23"
+    },
+    "refreshed_at": "2026-10-23",
+    "pricing": {
+      "status": "verified",
+      "input": 0.1,
+      "output": 0.5,
+      "cached_input": 0.01,
+      "cache_write": 0.125,
+      "base_tier_max_input_tokens": 100000,
+      "conditional_pricing": true,
+      "currency": "USD",
+      "unit": "per_million_tokens",
+      "source_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+      "refreshed_at": "2026-10-23",
+      "cached": true,
+      "scope": "Standard Claude API prompts up to 100,000 tokens; 5-minute cache writes; batch, regional and long-context rates excluded",
+      "verification_method": "Official model pricing and effort documentation inspected using web retrieval on 2026-10-23; bundled observation, not account discovery"
+    }
+  }
+]

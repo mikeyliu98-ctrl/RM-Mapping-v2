@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "created_at": "2026-10-28T11:50:07.788751+00:00",
+  "pdf_sha256": "e13d496de8fcd0f7b27c55c769530df623411cd28009136ed1f00b2e5b27fa07",
+  "configuration_sha256": "ffe78c8f74f18eecf2d892e606d82ed0f1a0c45526c07f4b2694ed6e2f460561",
+  "selected_pages": [
+    1
+  ],
+  "prompt_version": "source-id-structure-v1",
+  "page_checkpoints": {
+    "1": {
+      "sha256": "e5d4758eee3b96186a03822df1cc81c1487b9de0dfa26f422512fda287a7ee06",
+      "asset_hashes": {
+        "pdf/images/page-00001.png": "f30fab0c2b447d3a361da6f78948dff6aef707a8077cc7c1bcca87cc80ed6033",
+        "prepared/page-00001.json": "f801e89ff9c173b4a5c5b2ee7963431942961d591e290c136576a9ea58dd289f",
+        "diagnostics/page-00001.json": "ea40c7ade5d1a1839b78447b21d173badbedf443fa8b18521974dca861c6fa06"
+      },
+      "available_source_conservation": true
+    }
+  },
+  "server": null,
+  "input_kinds": [
+    "native_text",
+    "OCR text with measured coordinates"
+  ],
+  "vision_used": false,
+  "cloud_fallback": false,
+  "provider_api_cost_usd": 0,
+  "local_hardware_cost": "not measured",
+  "total_pdf_pages": 1,
+  "filename": "scanned_ocr_benchmark.pdf",
+  "requested_models": [
+    {
+      "model_id": "auto",
+      "provider": "local"
+    }
+  ],
+  "ocr_models": {
+    "Det": {
+      "filename": "PP-OCRv6_det_small.onnx",
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f"
+    },
+    "Cls": {
+      "filename": "ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+    },
+    "Rec": {
+      "filename": "PP-OCRv6_rec_small.onnx",
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+    }
+  },
+  "updated_at": "2026-10-28T11:50:09.728397+00:00",
+  "local_generation_calls": 0,
+  "status": "complete",
+  "completed_at": "2026-10-28T11:50:09.728721+00:00",
+  "processing_seconds": 1.939913583919406,
+  "assembled_sha256": "0aa899fa33f36034511d3110e73c254a5d2bffe60665d77fd36fc30afda06e12",
+  "zero_omissions_certified": false
+}

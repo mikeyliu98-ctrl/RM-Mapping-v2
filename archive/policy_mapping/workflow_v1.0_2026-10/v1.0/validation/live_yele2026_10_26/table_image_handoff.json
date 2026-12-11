@@ -1,0 +1,55 @@
+{
+  "pages": 44,
+  "table_pages": [
+    {
+      "pdf_page_number": 16,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "ec4422e75e59c62c1e9145a64b14b01e29375ea01d7d1aa4e69cdb8e29aef3fd"
+    },
+    {
+      "pdf_page_number": 23,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "b6acdc07373ba0addfd1a15429bcc244b558fd8162851e098418e0288aef14f3"
+    },
+    {
+      "pdf_page_number": 24,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "871c92e107e42e4a854cba734da542d9ec1e569625c58054d24feeb0c96af18c"
+    },
+    {
+      "pdf_page_number": 38,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "a11dad034f304bb9d453d8786fbc985e3d85d7ab7e5df049aec79aa1d82b45a5"
+    },
+    {
+      "pdf_page_number": 39,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "105d492f45c501232923aa5564b291de79f86cf49229bc2fa94b2c1f905bcad1"
+    },
+    {
+      "pdf_page_number": 40,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "dae9b44031f9790b8e8c0df6dbed141cf2a3c3c91a139f8d29a39681bf28554a"
+    },
+    {
+      "pdf_page_number": 41,
+      "table_image_primary": "true",
+      "source": "verified_frozen_pdf",
+      "image_exists": true,
+      "image_sha256": "331a3d797249afeddad6781e3b9ef26df0dfbcda58f70d5d827a43665b076169"
+    }
+  ],
+  "notes": "Local source-image preparation only. No downstream policy model calls were made."
+}

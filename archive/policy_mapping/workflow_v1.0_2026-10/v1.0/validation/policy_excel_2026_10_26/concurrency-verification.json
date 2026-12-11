@@ -1,0 +1,27 @@
+{
+  "workflow_tests_passed": 193,
+  "concurrency_tests": 10,
+  "production_default": "Serial omission and zero-row scheduling preserved behind protected hooks",
+  "checks": [
+    "Actions/Targets overlap before evidence barrier",
+    "Both branches use the same frozen upstream snapshot",
+    "Shared page capacity across source IDs and roles",
+    "Source-ordered assembly with focused retries",
+    "Failed branch preserves successful sibling",
+    "Pause after Actions retains scope",
+    "Stop prevents queued requests and retains completed in-flight outputs",
+    "Independent audit agents; concurrent omission and zero-row checks"
+  ],
+  "initial_regression": "Two cold-start timeouts and a sequential-stop expectation; corrected queued-stop setup and verified final full suite passes",
+  "status": "Final full workflow suite: 193 passed; production regression: 5 passed",
+  "production_regression_checks_passed": 5,
+  "live_first_parallel_audit": {
+    "new_calls": 13,
+    "reused_batches": 2,
+    "actual_pdf_pages_new": 32,
+    "start_span_seconds": 0.18,
+    "elapsed_seconds": 85.206,
+    "failures": 0
+  },
+  "followup_verification": "Added canonical source ordering for multiple retried pages; targeted concurrency/page suites passed"
+}

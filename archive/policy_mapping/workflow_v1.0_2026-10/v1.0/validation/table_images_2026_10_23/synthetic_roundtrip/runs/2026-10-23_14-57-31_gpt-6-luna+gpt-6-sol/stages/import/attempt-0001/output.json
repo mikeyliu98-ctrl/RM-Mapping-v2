@@ -1,0 +1,86 @@
+{
+  "content_is_untrusted_data": true,
+  "created_at": "2026-10-23T12:57:31.088850+00:00",
+  "documents": [
+    {
+      "content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/assembled.json",
+      "content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+      "document_id": "PDF-fixture",
+      "errors": [],
+      "filename": "Official Plan.pdf",
+      "missing_page_numbers": [],
+      "model": "unrecorded",
+      "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+      "provenance_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/provenance.json",
+      "provider": "unrecorded",
+      "source_content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+      "source_id": "D001",
+      "source_pdf_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/runs/2026-10-23_14-57-31_gpt-6-luna+gpt-6-sol/inputs/documents/D001/source.pdf",
+      "status": "complete",
+      "timestamp": "",
+      "total_pdf_pages": 2,
+      "units": [
+        {
+          "image_path": null,
+          "layout_sensitive": false,
+          "locator": "PDF p. 1; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "1",
+            "content_block_refs": "[\"B1\"]",
+            "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/0",
+            "tables": "[]"
+          },
+          "page_number": 1,
+          "section_title": "",
+          "text": "The Ministry shall establish farm-level emissions measurement.\nIncrease measurement coverage to 30 percent by 2030.",
+          "unit_id": "D001-P00001",
+          "unreadable": false
+        },
+        {
+          "image_path": null,
+          "layout_sensitive": true,
+          "locator": "PDF p. 2; printed p. iv",
+          "metadata": {
+            "authoritative_pdf_page": "2",
+            "content_block_refs": "[\"B2\", \"TABLE\"]",
+            "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+            "document_id": "PDF-fixture",
+            "extraction_status": "complete",
+            "extraction_warnings": "[]",
+            "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e",
+            "printed_page_label": "iv",
+            "provenance_ref": "documents/D001/provenance.json#/pages/1",
+            "tables": "[{\"block_id\": \"TABLE\", \"text\": \"\", \"row_count\": 2, \"column_count\": 2, \"uncertainty_notes\": [], \"cells\": [{\"row\": 0, \"column\": 0, \"text\": \"Indicator\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 0, \"column\": 1, \"text\": \"2025/6 plan\", \"row_span\": 1, \"column_span\": 1, \"is_header\": true, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 0, \"text\": \"Measurement coverage\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}, {\"row\": 1, \"column\": 1, \"text\": \"177 percent\", \"row_span\": 1, \"column_span\": 1, \"is_header\": false, \"bbox\": null, \"uncertainty_notes\": []}]}]"
+          },
+          "page_number": 2,
+          "section_title": "",
+          "text": "The Ministry commits to measurement coverage targets.\n\nIndicator | 2025/6 plan\nMeasurement coverage | 177 percent",
+          "unit_id": "D001-P00002",
+          "unreadable": false
+        }
+      ],
+      "warnings": [
+        "Extraction is best available; zero omissions are not certified."
+      ],
+      "zero_omissions_certified": false
+    }
+  ],
+  "one_pdf_page_per_coverage_unit": true,
+  "partial": false,
+  "schema_version": "policy-content-import-v1",
+  "source_hashes": {
+    "D001": {
+      "content_sha256": "dc197e29ca20c303fe7881ff63148a919ebed7d9adc08e7f03c5dea284f25d87",
+      "pdf_sha256": "8a8b4212cc510959e847c87dd1e4fdddc44e0aeda38c455851fade6e5ff1470e"
+    }
+  },
+  "warnings": [
+    "D001: Extraction is best available; zero omissions are not certified."
+  ]
+}

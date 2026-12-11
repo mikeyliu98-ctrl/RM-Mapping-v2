@@ -1,0 +1,11 @@
+{
+  "api_calls_simulated": 4,
+  "completed_checkpoint_hashes": {
+    "actions": "bc6f254912783070aa629b236e1f9a060aeeff523e1e0983e261b8a3d4d2a2a3",
+    "evidence": "92763f01b3a9d9deba1c1147dfc795ab1aa1b99bf943f12d561502452830f085",
+    "import": "eaf86a1c32260f9ca3b39957502f40f3497b8a75decffbcd3329686f6ac84422",
+    "targets": "25cd2f9b1816f878d263d29b6b0eddbeb71a18c9ab9888c7f959d1e6e5b8da7c"
+  },
+  "run_dir": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/offline_workflow_2026_10_23/pause-resume/2026-10-23_12-20-11_gpt-6-luna",
+  "status": "paused"
+}

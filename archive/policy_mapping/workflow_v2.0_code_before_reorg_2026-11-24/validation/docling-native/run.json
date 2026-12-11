@@ -1,0 +1,42 @@
+{
+  "adapter": "docling-policy-content-v1",
+  "adapter_sha256": "1068226382afbfb296a260fe827058558ca077e3680219ada303fdfeda19d5f2",
+  "api_cost_usd": 0,
+  "assembled_sha256": "4ae9e3209480ea0fb76eddaf86270f61d51ac84018dacdbc131807f3e4cd751c",
+  "docling_version": "2.145.0",
+  "hardware_cost": "not measured",
+  "local_generation_calls": 0,
+  "pdf_sha256": "77063173db5cb169bd64107d9f2d5fbe44e440092784dc0f304e80a1f497bec4",
+  "requested_models": [
+    {
+      "model": "docling",
+      "provider": "local"
+    }
+  ],
+  "settings": {
+    "artifacts_path": "",
+    "document_timeout": 600,
+    "dpi": 144,
+    "force_full_page_ocr": false,
+    "local_llm": {
+      "attempts": 1,
+      "context_tokens": 2048,
+      "enable_thinking": false,
+      "enabled": false,
+      "max_output_tokens": 512,
+      "max_requests": 5000,
+      "model": "auto",
+      "server": "http://127.0.0.1:8080",
+      "temperature": 0,
+      "timeout": 600
+    },
+    "ocr": true,
+    "ocr_engine": "rapidocr",
+    "ocr_languages": [
+      "en"
+    ]
+  },
+  "status": "partial",
+  "timestamp": "2026-10-30T10:54:33.913644+00:00",
+  "zero_omissions_certified": false
+}

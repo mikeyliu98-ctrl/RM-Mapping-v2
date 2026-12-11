@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-10-28T11:53:15.869919+00:00",
+  "phase": "finished",
+  "status": "complete",
+  "pdf_page_number": 1,
+  "total_pdf_pages": 1,
+  "message": "Extraction and source conservation complete",
+  "pages": {
+    "1": {
+      "status": "complete",
+      "phase": "finished",
+      "message": "Extraction and source conservation complete"
+    }
+  }
+}

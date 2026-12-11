@@ -1,0 +1,142 @@
+{
+  "schema_version": "policy-content-import-v1",
+  "source_id": "D001",
+  "selected_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/source/assembled.json",
+  "source_content_path": "/Users/michaelliu/Documents/Codex/AI Agent Policy Mapping Tool/policy_mapping_workflow/validation/table_images_2026_10_23/synthetic_roundtrip/source/assembled.json",
+  "source_file_sha256": "b477026f45c5b63a76a6e8184b79cf9be7b1686fac02b5dfade8b9962a07acb8",
+  "source_content_sha256": "04c7a830dd5ecdd54c5479b2c5edc2fc0ec7466f10ef2686092e5d6fc4658b28",
+  "source_snapshot_file": "selected-assembled.json",
+  "content_sha256": "04c7a830dd5ecdd54c5479b2c5edc2fc0ec7466f10ef2686092e5d6fc4658b28",
+  "pdf_sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af",
+  "missing_source_pages": [],
+  "assets": [
+    {
+      "reference": "source.pdf",
+      "sha256": "0d04fc580bb681a5756b52fc7a926644bae10a36c0ac8ffa9361ae85dbe957af"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "D001-P00001",
+      "pdf_page_number": 1,
+      "printed_page_label": "iv",
+      "status": "complete",
+      "content_page_sha256": "95c5634bc7f6d52807656c4813c5c38ab3e80afd8387451f512ead0831fe0008",
+      "page_text_sha256": "acc5659bcd0e7922cd8f70119c4bbe8a0dbe1f5a33745eb41eb55a20276800b8",
+      "warnings": [],
+      "diagnostics": {},
+      "blocks": [
+        {
+          "block_id": "B1",
+          "block_sha256": "06b80945ea2920eae9013606fa1ddfc091b7e979e1157b79f6e47350a4556dee",
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "block_type": "paragraph",
+          "text_start": 0,
+          "text_end": 115,
+          "extraction_method": "mixed",
+          "bbox": null,
+          "source_region_ids": [
+            "B1-native"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        }
+      ]
+    },
+    {
+      "page_id": "D001-P00002",
+      "pdf_page_number": 2,
+      "printed_page_label": "iv",
+      "status": "complete",
+      "content_page_sha256": "dd89da54fcc910c9ad79fe7ec745ae667bfd75243ab81396019a061cc1dc4fa1",
+      "page_text_sha256": "3a0627c370ec729a03b0623106d6e9c00534737e2b4791b53f4065f6432d2f41",
+      "warnings": [],
+      "diagnostics": {},
+      "blocks": [
+        {
+          "block_id": "B2",
+          "block_sha256": "6efe7a0950ce18b60bef73e3713f52103aa4b3791526d8379bca2d4e0c9dd112",
+          "pdf_page_number": 2,
+          "reading_order": 0,
+          "block_type": "paragraph",
+          "text_start": 0,
+          "text_end": 53,
+          "extraction_method": "mixed",
+          "bbox": null,
+          "source_region_ids": [
+            "B2-native"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": []
+        },
+        {
+          "block_id": "TABLE",
+          "block_sha256": "808fa1e0603141fccf0512063cd39479ecd5223920ac16ddcde49ec41397c15b",
+          "pdf_page_number": 2,
+          "reading_order": 1,
+          "block_type": "table",
+          "text_start": 55,
+          "text_end": 113,
+          "extraction_method": "mixed",
+          "bbox": null,
+          "source_region_ids": [
+            "TABLE-native"
+          ],
+          "source_image_ref": null,
+          "uncertainty_notes": [],
+          "table_cells": [
+            {
+              "cell_ref": "TABLE:R0C0",
+              "row": 0,
+              "column": 0,
+              "text": "Indicator",
+              "row_span": 1,
+              "column_span": 1,
+              "is_header": true,
+              "bbox": null,
+              "uncertainty_notes": []
+            },
+            {
+              "cell_ref": "TABLE:R0C1",
+              "row": 0,
+              "column": 1,
+              "text": "2025/6 plan",
+              "row_span": 1,
+              "column_span": 1,
+              "is_header": true,
+              "bbox": null,
+              "uncertainty_notes": []
+            },
+            {
+              "cell_ref": "TABLE:R1C0",
+              "row": 1,
+              "column": 0,
+              "text": "Measurement coverage",
+              "row_span": 1,
+              "column_span": 1,
+              "is_header": false,
+              "bbox": null,
+              "uncertainty_notes": []
+            },
+            {
+              "cell_ref": "TABLE:R1C1",
+              "row": 1,
+              "column": 1,
+              "text": "177 percent",
+              "row_span": 1,
+              "column_span": 1,
+              "is_header": false,
+              "bbox": null,
+              "uncertainty_notes": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_text_is_transport_view": true,
+  "policy_interpretation_performed": false
+}

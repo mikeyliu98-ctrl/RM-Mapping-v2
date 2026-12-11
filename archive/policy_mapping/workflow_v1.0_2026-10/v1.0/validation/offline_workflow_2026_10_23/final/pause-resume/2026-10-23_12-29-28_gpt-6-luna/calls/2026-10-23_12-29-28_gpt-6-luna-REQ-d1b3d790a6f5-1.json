@@ -1,0 +1,85 @@
+{
+  "agent": "target_extraction",
+  "attempt": 1,
+  "call_id": "2026-10-23_12-29-28_gpt-6-luna-REQ-d1b3d790a6f5-1",
+  "completed_at": "2026-10-23T10:29:28.299022+00:00",
+  "duration_seconds": 0.001739625004120171,
+  "input_file": "requests/c3a8803276756adb2de5011d4665df245f6adc4e2c403c10650d591125f96cef.json",
+  "input_sha256": "c3a8803276756adb2de5011d4665df245f6adc4e2c403c10650d591125f96cef",
+  "model": "gpt-6-luna",
+  "model_returned": "gpt-6-luna",
+  "page_ids": [
+    "D002-P00001"
+  ],
+  "parameters": {
+    "attempts": 1,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "low",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "completion": {
+      "assigned_page_ids": [
+        "D002-P00001"
+      ],
+      "chunk_id": "D002-C0001",
+      "completion_status": "COMPLETE",
+      "failed_or_unresolved_page_ids": [],
+      "processed_page_ids": [
+        "D002-P00001"
+      ]
+    },
+    "rejected_candidates": [],
+    "targets": []
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_12-29-28_gpt-6-luna-REQ-d1b3d790a6f5",
+  "response": {
+    "id": "OFFLINE-SYNTHETIC-0004",
+    "incomplete_details": null,
+    "model": "gpt-6-luna",
+    "output_text": "{\"completion\":{\"chunk_id\":\"D002-C0001\",\"assigned_page_ids\":[\"D002-P00001\"],\"processed_page_ids\":[\"D002-P00001\"],\"failed_or_unresolved_page_ids\":[],\"completion_status\":\"COMPLETE\"},\"targets\":[],\"rejected_candidates\":[]}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "ChunkTargetExtractionOutput",
+  "schema_sha256": "ba46a8928913c6625b6b1d619a78f1963b777904b43751b9da050bb363b64786",
+  "service_tier_returned": "default",
+  "source_id": "D002",
+  "stage": "agent_2_target_extraction",
+  "started_at": "2026-10-23T10:29:28.297285+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

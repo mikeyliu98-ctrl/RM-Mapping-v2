@@ -1,0 +1,59 @@
+{
+  "version": "pdf-content-assembly-v1",
+  "schema_version": "pdf-content-v1",
+  "pdf_sha256": "c9ccea7faff2bedf01952db71e34b1d2b533b81bf22180801d5ea25da4601154",
+  "document_id": "PDF-c9ccea7faff2bedf",
+  "total_pdf_pages": 1,
+  "status": "completed",
+  "accepted_pages": [
+    1
+  ],
+  "unresolved_pages": [],
+  "candidate_document_sha256": {
+    "C0001": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f"
+  },
+  "assembled_document_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+  "pages": [
+    {
+      "pdf_page_number": 1,
+      "candidate_id": "C0001",
+      "source_document_sha256": "d1d5422a1a4748e52a82b689944c6f846827c304943f9c4e45ceab801b34de2f",
+      "source_page_sha256": "5997702adcd1ee08977c2f40e853e0d2f2504535a72c2bc3dbe54cdfc37e9831",
+      "assembled_page_sha256": "5997702adcd1ee08977c2f40e853e0d2f2504535a72c2bc3dbe54cdfc37e9831",
+      "source_status": "complete",
+      "copied_exactly": true,
+      "requested_accepted": true,
+      "accepted": true,
+      "state": "accepted",
+      "reason": "Efficient automatic delivery: no blocking text issue detected",
+      "verification": "local_source_checks",
+      "resolution_note": null
+    }
+  ],
+  "limitations": "Acceptance is an explicit decision, not proof of source fidelity. Hash checks verify preservation of selected content; they cannot detect omissions in source extractions.",
+  "quality_status": "accepted",
+  "delivery": {
+    "policy": "automatic_best_effort_v1",
+    "status": "completed",
+    "human_review_required": false,
+    "pending_human_review_pages": [],
+    "delivered_pages": [
+      1
+    ],
+    "failed_pages": [],
+    "warning_pages": [],
+    "pages": [
+      {
+        "pdf_page_number": 1,
+        "candidate_id": "C0001",
+        "status": "delivered",
+        "quality_checks_passed": true,
+        "warnings": [],
+        "errors": [],
+        "human_review_required": false
+      }
+    ],
+    "quality_unresolved_pages": [],
+    "zero_omissions_certified": false
+  }
+}

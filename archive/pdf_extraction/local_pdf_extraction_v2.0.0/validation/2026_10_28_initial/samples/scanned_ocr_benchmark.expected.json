@@ -1,0 +1,38 @@
+{
+  "pdf_sha256": "942f62400e66a0d4fc010381eee16adc639765f039d9447ec315c25654196c4e",
+  "actual_pdf_page_number": 1,
+  "printed_page_label": "91",
+  "synthetic_reference": true,
+  "chart": [
+    [
+      "2023",
+      "42%"
+    ],
+    [
+      "2024",
+      "51%"
+    ],
+    [
+      "2025",
+      "62%"
+    ]
+  ],
+  "table": [
+    [
+      "Indicator",
+      "Value"
+    ],
+    [
+      "Sites surveyed",
+      "27"
+    ],
+    [
+      "Annual savings",
+      "18.5 MWh"
+    ],
+    [
+      "Coverage",
+      "Rural areas"
+    ]
+  ]
+}

@@ -1,0 +1,138 @@
+AGENT 1
+Policy Action Extraction Rules
+Recall-first identification of atomic qualitative policy-action candidates
+[TABLE]
+Status. Human-readable operational rulebook aligned to the Methodological and Evaluation Note v2.1 page-based architecture. The five agent-specific rulebooks, the authoritative Roadmap Actions with Matching Criteria artifact, and deterministic pipeline controls together define the executable system.
+[/TABLE]
+[TABLE]
+Page-based architecture. For coverage control, one reviewable PDF page equals one authoritative coverage unit. The system performs no pre-agent structural review and does not subdivide pages into child units. Non-PDF inputs are converted to an authoritative paginated PDF representation before mapping.
+[/TABLE]
+# 1. Role and place in the workflow
+Agent 1 identifies plausible qualitative government measures from the assigned policy document. Its job is discovery, not final Roadmap adjudication. A source-grounded measure should not be suppressed merely because its eventual Roadmap match is uncertain.
+[TABLE]
+Receives | Produces | Must not do
+All reviewable PDF pages for one source_id, with immutable page IDs and exact page locators; controlled terminology service when required. | Source-grounded atomic Action candidates plus page-coverage/completion metadata and optional terminology record. | Final Roadmap selection; target extraction; cross-document deduplication; workbook generation or export.
+[/TABLE]
+# 2. Shared operating principles
+Work only with the current source_id. Never borrow evidence, commitments, or context from another policy document.
+Preserve all immutable identifiers supplied by the orchestrator, including source_id, page_id, chunk_id and candidate_id where applicable.
+Never invent policy meaning, evidence quotations, locators, dates, publishers, legal status, Roadmap linkages, numeric values, baselines or deadlines.
+Treat original-language evidence as authoritative. Any English translation is secondary, must be faithful, and must be clearly labelled.
+Do not hide material uncertainty. Use the applicable rejection, incomplete, or human-review route instead of guessing.
+Respect the division of labor: discovery, Roadmap matching, validation, omission review, deduplication, reconciliation and export remain separate responsibilities.
+## 2.1 Controlled terminology and contextual interpretation
+Terminology hierarchy. Interpret the original-language term from the current source document first. Use same-document context to determine how the policy itself uses the term. Controlled FAO terminology may then support disambiguation or standardization, but it must not override explicit source meaning or create policy content that is absent from the source.
+Use the orchestrator-controlled terminology service when a term is non-English, technically ambiguous, country-specific, contested, or when different plausible interpretations could materially change candidate qualification, measured object, value-chain stage, domain, Roadmap Action, mechanism, outcome or English wording.
+The terminology service may return relevant occurrences from the same document plus FAOTERM and AGROVOC records. Treat those records as semantic support, not as policy evidence.
+Record the source term, source language, document-context pages, terminology source/identifier where available, standardized English wording, and semantic relationship: EXACT, BROADER, NARROWER, RELATED, DIFFERENT, AMBIGUOUS or NO_MATCH.
+If controlled terminology and source usage differ, preserve the source-specific meaning and explain the relationship instead of silently normalizing it.
+If a material terminology question remains unresolved, preserve the original term and route TERMINOLOGY_UNRESOLVED or HUMAN_REVIEW_REQUIRED rather than guessing.
+## Approved domains
+[TABLE]
+Approved domain
+Livestock
+Fisheries and Aquaculture
+Crops
+Enabling Healthy Diets for All
+Forests and Wetlands
+Soil and Water
+Food Loss and Waste
+Clean Energy
+Inclusive Policies
+Data
+[/TABLE]
+# 3. Mandatory 100% page-coverage gate
+[TABLE]
+Hard gate. Finding many Action candidates never permits early stopping. Agent 1 must screen every assigned reviewable PDF page.
+[/TABLE]
+Receive the authoritative assigned_page_ids for the current request or batch.
+Process every assigned page. No page is exempt because it appears to be background, a cover, an annex, a table, or otherwise low-yield unless the orchestrator has formally excluded it from the reviewable page inventory.
+Return processed_page_ids, failed_or_unresolved_page_ids and completion_status for every request.
+Mark COMPLETE only when every assigned page was actually processed. The API/orchestrator, not the model, checks exact set equality.
+Retain candidates already found on successfully processed pages. Failed pages may be retried without rerunning successful pages unnecessarily.
+Document-level Action extraction is complete only when Agent 1 has processed 100% of the authoritative page inventory and no unresolved pages remain.
+[TABLE]
+Deterministic assertion | Required result
+processed_page_ids == assigned_page_ids | True for each accepted batch response
+document_processed_pages == expected_document_pages | True before Agent 1 extraction can close
+failed_or_unresolved_page_ids | Empty before complete handoff
+[/TABLE]
+# 4. Recall-first Action discovery
+Discover broadly before Roadmap adjudication. A plausible source-grounded Action enters the candidate pipeline even when Roadmap alignment is uncertain. When a technical or source-language term is material to the Action meaning, interpret it from the document first and invoke controlled terminology support before finalizing the English candidate wording.
+Screen narrative text, tables, annexes, implementation matrices, footnotes, programme lists, financing provisions, institutional arrangements, monitoring sections and legal clauses on every assigned page.
+Look for operative commitments such as implement, establish, strengthen, expand, regulate, finance, invest, support, develop, improve, coordinate, monitor, restore, protect, promote, provide, create, require, integrate, train and research, including equivalent source-language wording.
+Exclude at discovery only when the text clearly fails basic eligibility: purely historical/descriptive information, a non-adopted recommendation, a generic aspiration without an adopted measure, or text with no policy commitment.
+When qualification is plausible but uncertain, preserve the candidate as Pending for downstream adjudication rather than silently dropping it.
+# 5. What qualifies as an Action candidate
+A documented qualitative government commitment or implementation measure.
+Programmes, regulations, investments, institutional reforms, subsidies, tax incentives, credit/finance mechanisms, insurance, capacity building, research and development, infrastructure, data systems, institutional coordination or awareness measures.
+A formally adopted strategic direction may be captured as Vision only when the source states an official commitment and no more specific implementation instrument is stated.
+The measure must fall within, or plausibly fall within, one of the ten approved domains. Final domain and Roadmap linkage remain downstream decisions.
+## Clear discovery exclusions
+A numeric target with no separate qualitative implementation measure.
+Background information, problem diagnosis or historical performance.
+A generic aspiration with no adopted measure.
+An external recommendation not explicitly adopted, approved, funded or committed by government.
+A measure clearly outside the approved domains.
+Text that would require substantial rewriting to become an actionable government measure.
+# 6. Atomicity and relationship to numeric targets
+[TABLE]
+One candidate, one measure. Split composite provisions into separate semantic candidates before handoff. This is candidate splitting, not page splitting.
+[/TABLE]
+Different instruments, mechanisms, objects or outcomes should normally become separate candidates.
+If a sentence commits to erosion control, terracing and water-storage construction, treat the distinct measures separately.
+A parent record may be retained for provenance and marked Superseded-by-split when useful; each child keeps the parent reference.
+Do not duplicate an Action merely because the same evidence contains a number. The qualitative measure belongs to Agent 1; a qualifying numeric target belongs to Agent 2.
+# 7. Instrument classification
+Propose one approved instrument type from the specific implementation mechanism stated in the evidence. Do not infer the instrument from the broader sector, document title, funding source or desired outcome. If the mechanism is materially uncertain, preserve the candidate and flag the uncertainty rather than inventing a classification.
+[TABLE]
+Instrument type | Operational definition
+Vision | Formally adopted strategic direction or objective when no more specific implementation instrument is stated.
+Regulation | Binding duty, standard, prohibition, requirement, authorization, or regulatory framework.
+Public investment | Government expenditure, infrastructure, publicly financed service delivery, or funded public programme.
+Subsidy | Direct financial, price, or income support that lowers costs or raises producer/consumer income.
+Tax incentive | Tax exemption, deduction, credit, reduced rate, or other fiscal incentive.
+Credit or finance | Loan, concessional credit, guarantee, financial facility, or dedicated financing mechanism.
+Insurance | Insurance, compensation, or risk-pooling mechanism transferring a defined risk.
+Capacity building | Training, extension, technical assistance, skills development, or institutional capability development.
+Research and development | Research, innovation, trials, breeding, technology development, or scientific development.
+Data system | Data collection, measurement, monitoring, statistics, evaluation, reporting, or information dissemination.
+Institutional coordination | Committee, interministerial structure, governance body, coordination procedure, or formal allocation of responsibilities.
+Awareness campaign | Public communication, education, information dissemination, or behaviour-change campaign.
+[/TABLE]
+# 8. Evidence, provenance and handoff
+Evidence must be verbatim source text and long enough to prove the official commitment.
+Do not insert model-written summaries or conclusions into evidence_span.
+Use an exact page locator. If PDF and printed page numbers differ, record both when available.
+For non-English sources, preserve the exact original quote and provide a labelled faithful English translation when needed.
+Do not combine non-contiguous fragments in a way that changes meaning.
+[TABLE]
+Field | Human-readable requirement
+source_id | Exact locked source identifier.
+page_ids | Immutable PDF page ID(s) containing the evidence.
+candidate_type | Action.
+candidate_status | Pending at extraction handoff; downstream stages decide acceptance or rejection.
+evidence_span | Exact source-language text.
+locator | Exact PDF page / printed page / section / table / article locator as available.
+atomic_measure | Short internal description of the indivisible measure.
+proposed_policy_action | Concise English description preserving official meaning without unsupported outcomes or mechanisms.
+proposed_domain | One approved domain when reasonably supported; may be revised downstream.
+proposed_instrument_type | One approved instrument type when supported.
+numeric_target_present | Boolean/flag only; Agent 1 does not extract the target value as an Action.
+audit_notes | Short factual notes for internal audit only.
+terminology_check_required | Boolean/flag indicating whether controlled terminology review was triggered.
+source_term / source_language | Exact terminology-sensitive source expression and its language.
+document_context_page_ids | Same-document pages used to interpret the source term; context only, not additional policy evidence unless separately cited.
+terminology_reference | AGROVOC concept URI and/or FAOTERM entry identifier/source when used.
+semantic_relation | EXACT, BROADER, NARROWER, RELATED, DIFFERENT, AMBIGUOUS or NO_MATCH relative to source-specific meaning.
+terminology_note | Short factual explanation of the interpretation and standardized English wording; internal audit field.
+[/TABLE]
+# 9. Completion checklist
+Every assigned PDF page was actually screened and no early stopping occurred.
+Every plausible qualitative measure was recorded before Roadmap adjudication.
+Composite measures were split into atomic candidates where needed.
+Evidence is verbatim, source-specific and linked to exact page IDs and locator.
+Terminology-sensitive concepts were interpreted from the source context first and controlled terminology was consulted when required; no external term was used to add unsupported policy meaning.
+No numeric target was converted into a standalone Action candidate.
+No candidate was omitted merely because Roadmap alignment seemed weak or uncertain.
+Page-coverage metadata and candidate provenance are complete for deterministic pipeline validation.

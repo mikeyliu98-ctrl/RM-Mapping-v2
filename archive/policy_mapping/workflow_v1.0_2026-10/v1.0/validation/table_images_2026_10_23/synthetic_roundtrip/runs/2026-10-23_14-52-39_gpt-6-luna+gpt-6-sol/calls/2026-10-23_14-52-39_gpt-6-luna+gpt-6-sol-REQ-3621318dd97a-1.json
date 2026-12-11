@@ -1,0 +1,87 @@
+{
+  "agent": "action_extraction",
+  "attempt": 1,
+  "call_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-3621318dd97a-1",
+  "completed_at": "2026-10-23T12:52:39.782414+00:00",
+  "duration_seconds": 0.0016659589018672705,
+  "field_normalizations": [],
+  "input_file": "requests/485eddc0b9205ce0ec9d0fa26a22bdf2b26d7c24a6874994e2ed34b0a623a2e1.json",
+  "input_route": "table_source_images",
+  "input_sha256": "485eddc0b9205ce0ec9d0fa26a22bdf2b26d7c24a6874994e2ed34b0a623a2e1",
+  "model": "gpt-6-sol",
+  "model_returned": "gpt-6-sol",
+  "page_ids": [
+    "D001-P00002"
+  ],
+  "parameters": {
+    "attempts": 2,
+    "max_output_tokens": 32000,
+    "model": "gpt-6-sol",
+    "provider": "openai",
+    "reasoning_effort": "high",
+    "timeout_seconds": 600.0
+  },
+  "parsed_response": {
+    "actions": [],
+    "completion": {
+      "assigned_page_ids": [
+        "D001-P00002"
+      ],
+      "chunk_id": "D001-C0002",
+      "completion_status": "COMPLETE",
+      "failed_or_unresolved_page_ids": [],
+      "processed_page_ids": [
+        "D001-P00002"
+      ]
+    },
+    "rejected_candidates": []
+  },
+  "profile_sha256": "7cf113aa1f5e738d1c8b2734e8b5dc4bba4b427f307973bda14c6794bf567748",
+  "provider": "openai",
+  "request_id": "2026-10-23_14-52-39_gpt-6-luna+gpt-6-sol-REQ-3621318dd97a",
+  "response": {
+    "id": "response-offline",
+    "incomplete_details": null,
+    "model": "gpt-6-sol",
+    "output_text": "{\"completion\": {\"chunk_id\": \"D001-C0002\", \"assigned_page_ids\": [\"D001-P00002\"], \"processed_page_ids\": [\"D001-P00002\"], \"failed_or_unresolved_page_ids\": [], \"completion_status\": \"COMPLETE\"}, \"actions\": [], \"rejected_candidates\": []}",
+    "service_tier": "default",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    }
+  },
+  "schema_name": "ChunkActionExtractionOutput",
+  "schema_sha256": "4ac6883bcf9ef3d09cc31d0c65f35df3cb7f0242056eff3c767d6b156a520448",
+  "service_tier_returned": "default",
+  "source_id": "D001",
+  "stage": "agent_1_action_extraction",
+  "started_at": "2026-10-23T12:52:39.780750+00:00",
+  "status": "succeeded",
+  "usage": {
+    "cache_write_tokens": 0,
+    "cached_input_tokens": 4,
+    "input_tokens": 20,
+    "output_tokens": 6,
+    "raw_usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 4
+      },
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 26
+    },
+    "reasoning_tokens": 2,
+    "total_tokens": 26
+  }
+}

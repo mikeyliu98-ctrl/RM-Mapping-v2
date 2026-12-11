@@ -1,0 +1,204 @@
+FAO Global Roadmap
+AI Agent Policy Mapping Tool
+Methodological and Evaluation Note
+Author: Ruobin Liu
+Version: 2.1
+Date: 31 August 2026
+Methodological basis: Policy Mapping Rules v2.6 — five agent-specific operational modules + controlled terminology safeguard
+Role of this note. This document explains how the five separated agent rulebooks operate as one controlled analytical system, how deterministic API controls enforce completion, and how human reviewers should evaluate recall, precision and reproducibility. It is descriptive, not a substitute for the operational rule modules.
+### Document control
+[TABLE]
+Field | Description
+Document title | FAO Global Roadmap AI Agent Policy Mapping Tool — Methodological and Evaluation Note
+Author | Ruobin Liu
+Version | 2.1 — 31 August 2026
+Replaces | Version 2.0
+Operational rule basis | Policy Mapping Rules v2.6, implemented through five agent-specific rule modules
+Matching knowledge | Roadmap Actions with Matching Criteria workbook; official Roadmap descriptions remain authoritative for Action identity and matching criteria
+Status | Methodological note aligned to the modular five-agent, page-based architecture with controlled terminology safeguard
+Primary audience | Policy analysts, expert reviewers, developers, project managers and governance owners
+Primary purpose | Explain system architecture, handoffs, hard gates, terminology safeguards, auditability and human evaluation without duplicating detailed agent rules
+[/TABLE]
+### Variation from v1.1
+Version 1.1 of the FAO Global Roadmap AI Agent Policy Mapping Tool Methodological and Evaluation Note was developed around the personalized GPT function available on the ChatGPT platform. This approach demonstrated that an AI-based system can produce accurate and useful policy-mapping outputs. However, several limitations became apparent during implementation.
+The main limitation of v1.1 was its reliance on a single AI agent to perform the entire policy-mapping workflow, from document interpretation and policy extraction to Roadmap alignment, validation, formatting, and final output generation. This made it difficult to evaluate performance at individual stages of the workflow, identify precisely where errors were introduced, and systematically improve specific components of the methodology.
+The end-to-end reliance on AI also introduced unnecessary sources of variability and potential error. Several deterministic tasks—particularly data formatting, restructuring, validation checks, and output generation—can be performed more reliably and consistently through rule-based Python processes rather than through generative AI. Allowing the AI agent to manage these tasks alongside substantive policy analysis therefore added complexity without providing a corresponding analytical benefit.
+The revised methodology addresses these limitations by separating the policy-mapping process into specialized analytical stages and transferring deterministic operations to code-based processing. This architecture provides greater transparency, enables stage-specific quality control and evaluation, reduces avoidable AI-generated errors, and makes the overall system easier to test, diagnose, and improve over time.
+### Variation from v2.0
+Version 2.1 retains the five-agent, page-based workflow introduced in v2.0 and adds a controlled terminology safeguard for domain-specific and multilingual semantic ambiguity. The change does not add another agent or alter the 100% page-coverage gate. Instead, the orchestrator provides the existing agents with controlled access to same-document terminology context, FAOTERM and AGROVOC when a term could materially affect extraction, translation or Roadmap matching.
+The safeguard is designed to reduce errors where superficially similar expressions represent different agrifood concepts, or where broad terms such as climate-smart agriculture, regenerative agriculture or other country-specific terminology require contextual interpretation. Controlled terminology cannot override explicit source meaning or substitute for source-grounded evidence.
+# Executive summary
+The FAO Global Roadmap AI Agent Policy Mapping Tool is an evidence-first system for identifying documented qualitative policy actions and quantitative policy targets in official government sources and mapping them to FAO Global Roadmap Actions. Version 2.1 of this methodological note aligns the system description with the five separated Policy Mapping Rules v2.6 agent modules.
+The central design principle is specialization with shared control. Agents 1 and 2 maximize candidate recall for actions and targets respectively; Agents 3 and 4 perform strict Roadmap matching; Agent 5 attempts to disprove proposed rows and conducts a separate omission-oriented review. Deterministic code controls the source manifest, page coverage, candidate provenance, handoff completeness, controlled terminology retrieval, reconciliation and physical workbook validation.
+The separation is intended to reduce a key failure mode of large-language-model policy mapping: premature filtering. Extraction agents are not asked to decide final Roadmap alignment while discovering candidates. They must process every assigned PDF page and return page-coverage metadata. Candidate yield is never a stopping criterion.
+All source documents are processed in an authoritative paginated PDF representation. Before extraction, every reviewable PDF page receives an immutable page identifier (for example D003-P001). Each extraction response reports the page identifiers actually processed. The API accepts a COMPLETE response only when processed pages exactly match assigned pages, and document-level extraction can advance only when the complete page inventory has been successfully processed by both Agent 1 and Agent 2.
+Page-coverage control proves that all reviewable pages were processed, but it does not prove that every valid measure on those pages was recognized or that every technical term was interpreted correctly. The system therefore adds a mandatory Agent 5 omission challenge for every document and a controlled terminology safeguard for terminology-sensitive cases. Potential missed evidence returns to the same candidate pipeline; terminology records support interpretation without replacing source evidence.
+Human evaluation remains necessary. The recommended evaluation framework distinguishes candidate-discovery recall, final mapping recall, precision, Roadmap-action agreement, alignment-rating accuracy, evidence accuracy, terminology interpretation accuracy for terminology-sensitive cases, and stage-specific omission causes.
+Core methodological principle. Discover broadly. Adjudicate strictly. Prove page coverage in code. Resolve terminology contextually. Challenge omissions separately. Reconcile completely.
+# 1. Purpose, audience and authority model
+## 1.1 Purpose of this note
+This note documents how the separated agent rules are implemented as one coherent policy-mapping workflow. It is intended to help analysts and reviewers understand the design, help developers preserve methodological boundaries in code, and provide a stable basis for pilot evaluation and future change control.
+It does not independently redefine what counts as a valid policy action, target, Roadmap match, evidence quote, alignment rating or exclusion reason. Those normative requirements live in the Policy Mapping Rules v2.6 rule set and the authoritative Roadmap matching knowledge.
+## 1.2 Authority and document hierarchy
+[TABLE]
+Artifact | Function | Use in system
+Agent 1 Policy Action Extraction Rules v2.6 | Defines requirements for identifying and extracting policy actions, evidence, provenance and required fields. | Runtime instructions for Agent 1.
+Agent 2 Policy Target Extraction Rules v2.6 | Defines requirements for identifying and extracting quantitative policy targets and associated evidence. | Runtime instructions for Agent 2.
+Agent 3 Action–Roadmap Matching Rules v2.6 | Defines how extracted policy actions are assessed against Roadmap Actions and assigned High/Medium/Low alignment. | Runtime instructions for Agent 3.
+Agent 4 Target–Roadmap Matching Rules v2.6 | Defines how extracted targets are matched to relevant Roadmap Actions. | Runtime instructions for Agent 4.
+Agent 5 Validation Rules v2.6 | Defines validation criteria and correction procedures for records requiring additional review. | Runtime instructions for Agent 5.
+Roadmap Actions with Matching Criteria | Authoritative Roadmap Action numbers, titles, domains, descriptions and matching criteria. | Reference knowledge used by Agents 3, 4 and 5.
+Pipeline/orchestration code and deterministic validation rules | Controls source manifest, page coverage, record IDs, handoff completeness, reconciliation, schemas and workbook validation. | Executed by Python between and around the five agents.
+Methodological and Evaluation Note v2.1 | Documents the overall architecture, rationale, analytical rules, deterministic controls, evaluation framework and governance. | Human-facing methodological documentation; not supplied as an agent prompt.
+Template/User Guide and corrected examples | Supports interpretation, review and use of the mapping outputs. | User-facing supporting material.
+Controlled terminology service | Retrieves same-document term context and controlled FAO terminology from AGROVOC and FAOTERM; records concept/entry provenance and semantic relationship to source usage. | Semantic support available to Agents 1–5 when terminology ambiguity is material; never substitutes for policy evidence or Roadmap criteria.
+[/TABLE]
+# 2. Modular analytical architecture
+## 2.1 Shared invariants across all agents
+Use only source-specific evidence supplied for the current source_id; do not borrow commitments or evidence from another document.
+Preserve immutable source_id, page, chunk and candidate identifiers.
+Never invent policy meaning, evidence quotations, locators, dates, publishers, legal status, Roadmap linkages, numeric values, baselines or deadlines.
+Treat original-language evidence as authoritative; any English translation is secondary and must be faithful and labelled.
+Interpret terminology from the source document first. Use controlled FAO terminology only to disambiguate or standardize when needed; never let an external vocabulary override explicit source meaning or create policy content.
+Do not silently resolve material uncertainty or use Low alignment as a fallback for uncertainty.
+Respect role boundaries: discovery, matching, validation, deduplication and export remain separate responsibilities.
+## 2.2 Deterministic controls versus model judgement
+[TABLE]
+Control layer | Examples
+Deterministic / orchestrator | Manifest creation; file/source IDs; PDF page enumeration; page assignment; 100% page-coverage assertions; schema checks; failed-page retry routing; candidate-ID uniqueness; state transitions; reconciliation; workbook structure and physical-file validation; document-term context retrieval; AGROVOC/FAOTERM query or versioned terminology-cache retrieval; terminology provenance logging.
+Model judgement | Recognizing plausible policy actions/targets; splitting semantic composites; interpreting official commitment framing; comparing full Roadmap criteria; judging object/outcome/mechanism/qualifiers; identifying potential omissions; judging whether a source-specific term is exact, broader, narrower, related, different or ambiguous relative to controlled terminology.
+Hybrid | Evidence/locator verification, legal-status checks, same-source duplicate handling, omission review and terminology disambiguation use model interpretation but are constrained by deterministic provenance and retrieval records.
+[/TABLE]
+## 2.3 Candidate ledger as the analytical spine
+The persistent candidate ledger links the five agents. Agents 1 and 2 populate it; Agents 3 and 4 add Roadmap decisions; Agent 5 records validation and omission outcomes. The workbook is generated only from accepted ledger entries after reconciliation.
+Important distinction. The ledger records what the system considered. The workbook records only what survived. This difference is essential for measuring where omissions occur.
+## 2.4 Controlled terminology and contextual interpretation
+Domain-specific terminology may be ambiguous across languages, countries and policy traditions. To reduce semantic and translation errors, the workflow provides controlled access to authoritative FAO terminology resources, principally FAOTERM and AGROVOC, together with deterministic retrieval of relevant occurrences from the current source document.
+When a term is ambiguous, translation-sensitive or material to candidate qualification or Roadmap matching, the agent first examines how the term is used in the source document. It may then compare the source-specific meaning with relevant FAOTERM and AGROVOC concepts. The source document remains authoritative: controlled terminology supports interpretation but does not replace explicit source meaning or create policy evidence that is absent from the source.
+### Terminology authority and use
+Interpret the original-language term from the source document and its same-document context before normalizing it into English.
+Use FAOTERM for FAO terminology and multilingual equivalents and AGROVOC for multilingual concepts, labels and semantic relationships. Access is provided through an orchestrator-controlled terminology service rather than unrestricted web browsing by the agents.
+Record whether the controlled concept is exact, broader, narrower, related, different, ambiguous or unmatched relative to the source-specific meaning. Do not silently force a source term into a controlled concept.
+Terminology lookup is mandatory when a plausible semantic distinction could materially change the extracted Action/Target, measured object, value-chain stage, domain, Roadmap Action, mechanism, outcome or English translation. Routine unambiguous wording does not require lookup.
+If a required terminology question remains unresolved, preserve the original term, flag the uncertainty and route the case for validation or human review rather than guessing.
+### Controlled terminology service
+The orchestrator exposes a single terminology-resolution interface to the agents. The service retrieves: (1) relevant occurrences and definitions from the current source document; (2) AGROVOC concept records through FAO-supported machine interfaces or a versioned local snapshot; and (3) FAOTERM records through an approved live interface or versioned controlled extract, depending on deployment. Each result should preserve the terminology source, concept/entry identifier where available, language, retrieval or snapshot version/date and the document pages used for contextual interpretation.
+Terminology-service outputs are semantic support records, not policy evidence. Evidence quotations and Roadmap decisions must remain grounded in the policy source and the authoritative Roadmap matching criteria.
+# 3. Five-agent responsibilities and handoffs
+[TABLE]
+Agent | Priority | Receives | Produces | Must not do
+Agent 1 — Action extraction | Recall | All reviewable PDF pages for one document; immutable page IDs; controlled terminology service when a term is materially ambiguous | Atomic qualitative Action candidates + coverage metadata + optional terminology record | Final Roadmap selection; target extraction; cross-document dedupe; export
+Agent 2 — Target extraction | Recall | All reviewable PDF pages for one document; immutable page IDs; controlled terminology service when a term is materially ambiguous | Distinct quantitative Target candidates + numeric fields + coverage metadata + optional terminology record | Final Roadmap selection; action extraction; cross-document dedupe; export
+Agent 3 — Action matching | Precision | One extracted Action candidate + up to three plausible Roadmap criteria sets + terminology record when available | Strongest surviving primary Roadmap Action, alignment or rejection | New evidence discovery; target matching; workbook generation
+Agent 4 — Target matching | Precision | One extracted Target candidate + up to three plausible Roadmap criteria sets + terminology record when available | Primary Roadmap Action, optional independently supported second linkage, alignment or rejection | New evidence discovery; action matching; workbook generation
+Agent 5 — Adversarial validation & omission audit | Challenge both | Candidate/matching records, exact evidence, page coverage, ledger and terminology record where used | Approve/revise/reject decisions; terminology validation; potential missed-candidate records; omission/zero-row status | Independent remapping or direct workbook insertion
+[/TABLE]
+## 3.1 Agents 1 and 2: recall-first discovery
+Agents 1 and 2 are intentionally permissive at candidate discovery. They should preserve plausible source-grounded measures for downstream adjudication instead of suppressing them because Roadmap fit appears uncertain. They operate independently so that numeric targets are not collapsed into qualitative actions and qualitative implementation measures are not lost when they appear near numbers. When a source-language or technical term is materially ambiguous, they first interpret it from the source document and may invoke the controlled terminology service before standardizing the candidate into English.
+Both agents are subject to the same no-early-stopping principle: finding many candidates does not permit termination. Each must complete the authoritative page inventory for the document.
+## 3.2 Agents 3 and 4: precision-first Roadmap adjudication
+Agents 3 and 4 work on already extracted candidates. They compare up to three plausible Roadmap Actions using the full Action descriptions and structured criteria rather than keyword similarity. They must test intervention, object, outcome, actor or beneficiary, scale, mechanism, mandatory qualifiers, disqualifiers and stronger alternatives. They may reject a candidate or mapping; they may not expand the evidence to make a weak match work. A terminology record may clarify the meaning of the supplied source evidence, but it cannot expand that evidence. If a material terminology distinction remains unresolved, the matcher must route the case rather than infer the missing semantics.
+## 3.3 Agent 5: independent challenge without workflow bypass
+Agent 5 is intentionally cross-cutting but not unrestricted. In validation mode it attempts to disprove candidate qualification and Roadmap matching. In omission audit mode it searches for source-grounded material that is absent from the ledger. Potential omissions are routed back through the normal candidate and matching pathway. This preserves comparability: every final row must have passed the same extraction, matching and validation standards. It also validates terminology-sensitive interpretations and may use the controlled terminology service during omission review, while remaining prohibited from treating vocabulary definitions as policy evidence.
+# 4. End-to-end workflow
+Figure 1. Modular five-agent workflow. The orange loop represents the auditing efforts. The controlled terminology service is a cross-cutting support layer and is omitted from the figure for clarity.
+## 4.1 Phase 0 — Corpus registration and source preparation
+Before substantive review, the orchestrator enumerates every in-scope uploaded policy file, assigns an immutable source_id and records the corpus count. Duplicate manifestations, unreadable sources and legal-status issues remain visible in the manifest rather than disappearing from the workflow.
+For coverage purposes, each source is processed in an authoritative paginated PDF representation. The orchestrator enumerates every reviewable PDF page and assigns an immutable page_id (for example D003-P001). One PDF page equals one coverage unit; pages are not subdivided into child units. Non-PDF inputs are converted to PDF before mapping so the same page-level coverage rule applies consistently.
+No pre-agent structural review is performed. Agents 1 and 2 screen every reviewable PDF page directly; no page, section, table or annex is prioritized or excluded based on a structural prediction.
+## 4.2 Phase 1 — Parallel Agent 1 / Agent 2 extraction
+The orchestrator assigns bounded batches of PDF pages to Agents 1 and 2. Each response must echo the assigned page IDs, report the pages actually processed, identify failed or unresolved pages and return an explicit completion status. When a terminology-sensitive expression could materially affect extraction or translation, Agents 1 and 2 first use same-document context and may call the controlled terminology service; the resulting terminology record is attached to the candidate provenance.
+Successful results are retained. Failed pages are retried without rerunning successful pages unnecessarily. The document cannot progress to completed extraction until both action and target extraction independently satisfy their 100% page-coverage gate.
+## 4.3 Phase 2 — Candidate ledger snapshot and Agent 3/ Agent 4 Roadmap matching
+After the two extraction streams pass coverage, their candidates are written to the persistent ledger with provenance. Agents 3 and 4 then adjudicate action and target candidates respectively. This is the first precision-first stage. Rejected candidates remain auditable with a specific reason rather than disappearing. Agents 3 and 4 receive any relevant terminology record with the candidate and may request a terminology lookup only to clarify supplied evidence, never to create new policy support.
+## 4.4 Phase 3 — Agent 5 precision validation
+Agent 5 reviews proposed candidate and matching decisions adversarially. It may approve a supported result, make a source-supported correction or reject an unresolved or invalid row. It cannot repair a weak row by inventing missing evidence, outcomes, beneficiaries, mechanisms or qualifiers. For terminology-sensitive rows, it also checks that the English wording and semantic interpretation faithfully reflect the source-specific concept and that controlled vocabulary did not improperly broaden or narrow the evidence.
+## 4.5 Phase 4 — Mandatory omission challenge
+After initial adjudication, Agent 5 performs a separate recall-oriented review for every document. It receives the complete expected page inventory, Agents 1 and 2 page-coverage results and the current candidate ledger. It first verifies that both extraction coverage gates passed.
+The omission challenge rechecks annexes, tables, matrices, indicator sections, schedules, financing provisions, institutional arrangements, footnotes, dense multi-measure pages, staged milestones, target ranges, conditional/unconditional measures and pages with unusually low candidate counts. Agent 5 may invoke controlled terminology lookup for unfamiliar or translation-sensitive technical expressions encountered during this pass, but a terminology match alone cannot create a candidate without source-grounded policy evidence.
+When Agent 5 identifies a plausible missed source span, it creates a potential_missed_candidate record and routes that evidence into the existing candidate ledger and normal extraction/matching pathway. The challenge is repeated only until one complete pass finds no new plausible candidates and all newly routed candidates have been adjudicated.
+## 4.6 Phase 5 — Zero-row challenge, cross-document barrier and export
+If a document still has zero accepted actions and zero accepted targets after the general omission challenge, it receives an additional zero-row exclusion audit before a no-qualifying-rows disposition is allowed.
+Cross-document comparison begins only after source-specific processing is complete. Same-source and duplicate-manifestation repetitions may be removed, while independently issued sources that genuinely reaffirm or operationalize a commitment are retained according to the mapping rules.
+Finally, the source manifest, page coverage, candidate ledger, decisions, omissions, final dispositions and workbook representation are reconciled. The exported two-sheet XLSX is then reopened and physically validated before delivery.
+# 5. Full-document coverage and no-early-stopping control
+Agents 1 and 2 are independently required to process every reviewable PDF page in each document. Before extraction begins, the orchestrator establishes an authoritative set of page identifiers. Extraction cannot be marked complete until the set of successfully processed page IDs exactly equals the expected page inventory for the document and no unresolved pages remain.
+Completion is therefore determined by deterministic code rather than by the model's assessment of whether it has reviewed enough material. The number or apparent quality of candidates already identified cannot trigger early termination. Every reviewable PDF page must be explicitly processed by each extraction stream and recorded against its immutable page ID. Terminology lookup does not alter page-coverage accounting: pages retrieved as same-document terminology context do not substitute for the independent requirement that Agents 1 and 2 screen every reviewable page.
+# 6. Candidate ledger, tracking and auditability
+## 6.1 Minimum persistent records
+[TABLE]
+Record | Purpose
+Source manifest | One record per in-scope file; source_id, filename, accessibility, status, metadata and final disposition.
+Page registry | Ordered list of PDF pages, immutable page IDs, locators, readability and processing state.
+Candidate ledger | All plausible action/target candidates, including pending, split, accepted and rejected items.
+Matching record | Roadmap alternatives considered, essential-test outcomes, selected Action, alignment or rejection.
+Validation record | Agent 5 precision decision, correction/rejection reason, unresolved status where applicable.
+Omission record | Omission-pass completion and any potential_missed_candidate source spans routed back into the pipeline.
+Export/reconciliation record | Source-to-workbook assertions, final row identities, physical workbook validation.
+Terminology record | Optional audit record for terminology-sensitive cases: source term/language, document-context pages, controlled terminology source and identifier, semantic relationship, standardized English wording, terminology note and unresolved status where applicable.
+[/TABLE]
+## 6.2 Candidate lifecycle
+A candidate is a potential policy action or target identified during extraction; it does not automatically become a final output row. Each candidate is tracked through the subsequent stages of the pipeline.
+A candidate may be split into more specific candidates, matched to a Roadmap Action, validated, corrected or rejected. Only candidates that pass the required validation, omission, deduplication and reconciliation checks are included in the final workbook. When terminology review was triggered, the terminology record remains linked to the candidate through matching, validation and final disposition.
+# 7. Omission challenge, zero-row challenge and final closure
+## 7.1 Omission challenge
+Full page coverage ensures that Agents 1 and 2 processed all required pages, but it does not guarantee that every valid action or target within those pages was identified. Agent 5 therefore conducts an independent omission challenge for every substantively reviewed document, focusing particularly on dense tables, annexes, implementation matrices and other components where measures may be overlooked. The omission audit may use controlled terminology support to interpret unfamiliar agrifood terminology, especially in non-English documents, but source evidence remains the basis for any new candidate.
+Any potential missed action or target is recorded with its original source evidence and routed through the normal candidate, matching and validation process. It is not inserted directly into the final workbook.
+## 7.2 Zero-row challenge
+Documents that still contain zero accepted actions and zero accepted targets after the general omission challenge undergo an additional exclusion review. This confirms that relevant sections and structured components were examined and documents why plausible provisions did not qualify.
+The zero-row challenge is therefore an additional safeguard for zero-result documents, not a substitute for the general omission challenge.
+## 7.3 Candidate-set closure
+The candidate set is considered closed only when:
+Agents 1 and 2 have completed 100% page coverage;
+the omission challenge has identified no unresolved additional candidates;
+all candidates have received a final disposition; and
+any required zero-row challenge has been completed.
+# 8. Human review and evaluation methodology
+## 8.1 Why human evaluation remains necessary
+Deterministic gates can prove process completion but cannot prove semantic completeness or mapping correctness. A model can process every page and still miss a valid measure; it can also extract a valid candidate but select the wrong Roadmap Action. Empirical quality therefore requires an expert-reviewed reference set.
+## 8.2 Build the human reference independently
+For evaluation documents, expert reviewers should inspect the full source under the same substantive mapping standard without using the AI final workbook as the initial inventory. The reference set should be frozen before detailed inspection of the AI audit trail. Where feasible, two reviewers should independently map a subset and adjudicate disagreements. For multilingual or terminology-sensitive evaluation cases, the reference set should also record the expert interpretation of the source term and whether the AI standardized it faithfully.
+Human and AI reference items should be matched semantically using source evidence, locator, intervention or measured object, numeric target semantics and Roadmap linkage rather than exact English wording alone.
+## 8.3 Stage-specific omission taxonomy
+[TABLE]
+Failure type | Definition
+Corpus omission | The in-scope document never entered the locked manifest or was dropped from processing.
+Coverage omission | A reviewable PDF page was not successfully processed by an extraction stream.
+Extraction omission | The unit was processed, but a human-valid measure never entered the AI candidate ledger.
+Adjudication omission | The human-valid item entered the ledger but was wrongly rejected or mapped outside the valid Roadmap criteria.
+Export/reconciliation omission | The item was accepted but was lost, duplicated incorrectly or corrupted during final workbook generation.
+[/TABLE]
+## 8.4 Recommended metrics
+[TABLE]
+Metric | Definition | Interpretation
+Page coverage | Successfully processed PDF pages / expected reviewable PDF pages | Operational completeness; should be 100% for complete documents.
+Candidate discovery recall | Human-valid items present anywhere in AI candidate ledger / all human-valid reference items | Measures extraction inclusiveness before matching.
+Final mapping recall | Human-valid items correctly represented in final AI workbook / all human-valid reference items | Measures end-to-end inclusiveness.
+Final precision | Human-valid AI workbook rows / all AI workbook rows | Measures over-identification.
+Roadmap match accuracy | Correct primary Roadmap Action among matched human-reference items | Tests full-description matching.
+Alignment-rating accuracy | Agreement on High / Medium / Low / Exclude | Tests rating thresholds.
+Evidence accuracy | Accepted rows with verbatim and sufficient evidence / accepted rows | Tests evidentiary grounding.
+Terminology interpretation accuracy | Human-confirmed correct interpretation/translation of terminology-sensitive concepts / terminology-sensitive concepts reviewed | Diagnostic measure of multilingual and domain-semantic fidelity; evaluated only where terminology review is triggered or sampled.
+[/TABLE]
+## 8.5 Measuring omission rate
+For a frozen human reference set, extraction omission rate is 1 minus candidate discovery recall. Final omission rate is 1 minus final mapping recall. The stage-specific taxonomy should then explain where each missed reference item was lost.
+This distinction is more actionable than a single omission number. A low candidate-discovery recall points to extraction prompts or omission-review weaknesses; a large gap between candidate recall and final recall points to adjudication or validation behavior. Terminology errors should be classified separately when the evidence was found but its source-specific concept was translated or normalized incorrectly.
+## 8.6 Repeated-run consistency
+Repeated independent runs remain useful as a diagnostic of stochastic instability, but they should not be the production mechanism for completeness. A union of finished workbooks may increase recall while also preserving false positives and contradictory mappings.
+When repeated runs are used in testing, compare the semantic candidate union, per-run recall against the frozen human reference, candidates unique to one run, Roadmap-action disagreement and alignment-rating disagreement. The preferred corrective action is to improve the deterministic coverage, candidate ledger and omission challenge rather than simply increase the number of independent runs.
+# 9. Conclusion
+The five-agent rule architecture separates recall, Roadmap adjudication and adversarial review without fragmenting the methodology. Agents 1 and 2 are optimized to discover broadly; Agents 3 and 4 adjudicate strictly; Agent 5 challenges both correctness and completeness. The orchestrator provides the deterministic controls that language models should not be trusted to self-certify.
+The most important completion safeguard is the independent 100% page-coverage gate for Agents 1 and 2. It prevents the system from finding a partial set of results and moving on. The complementary omission challenge addresses the remaining semantic risk: a model may process every page but still overlook one or more valid measures within those pages.
+Together, page coverage, a persistent candidate ledger, controlled terminology support, role-specific rulebooks, omission routing, adversarial validation and reconciliation make policy-mapping completeness and semantic fidelity more auditable and reproducible. Human reference review can then distinguish skipped-page failures, extraction omissions, terminology errors, adjudication errors and export losses and target improvements at the correct stage.
+# Appendix A. Rule-module cross-reference
+This appendix identifies where each operational responsibility is specified. It is a navigation aid only; the agent rulebooks contain the authoritative detailed instructions for the agent.
+## Controlled terminology implementation note
+AGROVOC machine access may use FAO-supported REST or SPARQL interfaces or a versioned local snapshot. FAOTERM may be accessed through an approved live interface or a versioned controlled extract depending on deployment. The executable configuration should record the interface or snapshot version used for each run so that terminology-dependent decisions are reproducible. Service availability and endpoint configuration are implementation metadata rather than analytical rules.
+[TABLE]
+Agent | Operational module | Primary scope
+Agent 1 | policy_mapping_rules_v2.6_agent_1_action_extraction.docx | Recall-first qualitative action discovery; atomicity; evidence/provenance; 100% page coverage; handoff contract.; source-context and controlled-terminology disambiguation for Action semantics.
+Agent 2 | policy_mapping_rules_v2.6_agent_2_target_extraction.docx | Recall-first numeric target discovery; target semantics; splitting; evidence/provenance; 100% page coverage; handoff contract.; source-context and controlled-terminology disambiguation for measured-object/Target semantics.
+Agent 3 | policy_mapping_rules_v2.6_agent_3_action_matching.docx | Precision-first action-to-Roadmap matching; full-description tests; strongest alternative; alignment rating.; terminology-record use without evidence expansion.
+Agent 4 | policy_mapping_rules_v2.6_agent_4_target_matching.docx | Precision-first target-to-Roadmap matching; numeric validity; primary and independently supported secondary linkage.; terminology-record use without evidence expansion.
+Agent 5 | policy_mapping_rules_v2.6_agent_5_adversarial_validation.docx | Adversarial row/mapping validation; mandatory omission challenge for every document; enhanced zero-row challenge; error routing.; terminology-fidelity validation and terminology-aware omission review.
+[/TABLE]
