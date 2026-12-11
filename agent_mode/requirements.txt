@@ -1,0 +1,4 @@
+# agent mode (no API calls): page text, page images and the Excel workbook
+pdfplumber>=0.11
+openpyxl>=3.1.5
+pypdfium2>=4.0   # page images for scanned pages; PyMuPDF (already in the workflow environment) also works

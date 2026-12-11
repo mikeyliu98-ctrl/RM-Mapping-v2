@@ -2,6 +2,11 @@
 
 Date: 10 Dec 2026. Status: proposal for review. Nothing in the package has been changed yet.
 
+Update 11 Dec 2026: a first part is in [`../../../agent_mode/`](../../../agent_mode/README.md), outside the package so the
+workflow's code fingerprint is unchanged: the skill 1.2 scripts and frozen rules (change-list item 1),
+tool-neutral instructions for Claude Code, Codex and Antigravity (part of item 6), and folder batches with
+results in an `output/` folder inside the chosen folder. Items 2-5 and 7-9 are still open.
+
 ## Goal
 
 Run the policy-mapping workflow with a coding agent (Claude Code or Codex) or a Claude chat doing the model work,
