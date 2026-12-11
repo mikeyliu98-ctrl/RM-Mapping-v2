@@ -20,6 +20,20 @@ follow `AGENT_MODE.md` here, so after `git pull` or a local edit every tool uses
 | Codex | `.agents/skills/policy-mapping-agent/` (`$policy-mapping-agent`) | `~/.agents/skills/` |
 | Antigravity | `.agents/skills/policy-mapping-agent/` | `~/.gemini/config/skills/` |
 
+**Claude Code plugin (auto-updates from GitHub).** This repository is also a Claude Code plugin marketplace.
+In Claude Code (terminal, VS Code or the desktop app's Code tab), run once:
+
+```
+/plugin marketplace add mikeyliu98-ctrl/RM-Mapping-v2
+/plugin install policy-mapping@rm-mapping
+```
+
+Then open `/plugin` → **Marketplaces** → `rm-mapping` → turn on **auto-update**. Each new session checks GitHub
+and loads the latest `main`; no version numbers to bump. The repository is private, so the Mac needs stored
+GitHub credentials once: `gh auth login`, then `gh auth setup-git`. Call it with `/policy-mapping:policy-mapping-agent`
+or just ask to map a folder. The plugin (`plugins/policy-mapping/`) links to this folder, so it always carries the
+same files. With the plugin installed you can skip `install_agents.py` for Claude Code.
+
 To use it from any folder (for example the folder of PDFs), run once:
 `python3 agent_mode/scripts/install_agents.py` (`--dry-run` to preview, `--uninstall` to remove). Rerun only if
 you move the repository folder. The claude.ai chat skill is separate and does not update itself.
@@ -36,6 +50,7 @@ First time only: `policy_mapping_v2/.venv-macos/bin/python -m pip install -r age
 | `references/` | Rules the agent applies (paper baseline `contextual_v2_8_recall_balance`, frozen text) and the 129 Roadmap Actions; `provenance.md` says where they come from |
 | `agent_skill/SKILL.md` | Template of the `policy-mapping-agent` skill (pointer to `AGENT_MODE.md`) |
 | `scripts/install_agents.py` | Installs that skill for Claude Code, Codex and Antigravity in your user account |
+| `../plugins/policy-mapping/` | The Claude Code plugin: a skill plus a link to this folder; `../.claude-plugin/marketplace.json` lists it |
 | `tests/` | Offline tests: folder batches, skill copies and installer |
 
 ## Output folder layout
