@@ -1,0 +1,14 @@
+{
+  "name": "rm-mapping",
+  "description": "Agent mode for RM-Mapping-v2 policy mapping (no API calls).",
+  "owner": {
+    "name": "mikeyliu98-ctrl"
+  },
+  "plugins": [
+    {
+      "name": "policy-mapping",
+      "source": "./plugins/policy-mapping",
+      "description": "Agent mode: map policy PDFs to the 129 FAO Global Roadmap Actions with no API calls, one PDF or a whole folder."
+    }
+  ]
+}

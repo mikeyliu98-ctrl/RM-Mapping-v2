@@ -29,3 +29,5 @@ local_llm/runtime/
 # Run folders: text, but logbooks reach 100 MB each
 archive/policy_mapping/runs_*/
 archive/policy_mapping/paper_runs_*/runs/
+# Claude Code plugin: link to agent_mode (copied into the plugin when installed)
+!plugins/policy-mapping/agent_mode

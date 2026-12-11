@@ -37,3 +37,18 @@ def test_install_and_uninstall_in_a_home_folder(tmp_path, capsys):
 def test_dry_run_writes_nothing(tmp_path):
     assert I.main(['--home', str(tmp_path), '--dry-run']) == 0
     assert not any(tmp_path.iterdir())
+
+
+def test_claude_plugin_carries_agent_mode_and_the_same_skill_description():
+    import json
+    plugin = REPO / 'plugins' / 'policy-mapping'
+    link = plugin / 'agent_mode'
+    assert link.is_symlink() and link.resolve() == (REPO / 'agent_mode').resolve()
+    market = json.loads((REPO / '.claude-plugin' / 'marketplace.json').read_text(encoding='utf-8'))
+    assert market['plugins'][0]['source'] == './plugins/policy-mapping'
+    manifest = json.loads((plugin / '.claude-plugin' / 'plugin.json').read_text(encoding='utf-8'))
+    assert 'version' not in manifest  # no version: installs follow the latest commit
+    skill = (plugin / 'skills' / 'policy-mapping-agent' / 'SKILL.md').read_text(encoding='utf-8')
+    describe = lambda text: next(l for l in text.splitlines() if l.startswith('description: '))  # noqa: E731
+    assert describe(skill) == describe(I.repo_skill_text())
+    assert '${CLAUDE_PLUGIN_ROOT}/agent_mode/AGENT_MODE.md' in skill
