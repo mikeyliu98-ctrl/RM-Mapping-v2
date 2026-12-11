@@ -1,5 +1,5 @@
 ---
-name: policy-mapping-agent
+name: map-folder
 description: Map government policy PDFs (laws, bills, regulations, plans, strategies) to the 129 FAO Global Roadmap Actions in agent mode, with no API calls - one PDF or every PDF in a folder, results in an output folder inside it. Use when asked to map policy documents, extract policy actions or targets, use agent mode, or continue an agent-mode batch.
 ---
 
