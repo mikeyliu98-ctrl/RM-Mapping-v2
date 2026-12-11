@@ -10,7 +10,7 @@ policy_mapping_v2/.venv-macos/bin/python -m policy_mapping_v2                   
 policy_mapping_v2/.venv-macos/bin/python -m pytest policy_mapping_v2/tests -q    # offline tests, no API calls
 policy_mapping_v2/.venv-macos/bin/python -m policy_mapping_v2.tools.benchmark_score RUN.xlsx   # Livestock Bill benchmark
 ```
-Run the full test suite after every code change and report the pass count (834 passed at commit 69b4172).
+Run the full test suite after every code change and report the pass count (834 passed at commit 69b4172 of the former `policy_mapping_v2` repository).
 Tests use a scripted offline SDK and must never call a provider.
 
 ## Map
@@ -47,5 +47,6 @@ Tests use a scripted offline SDK and must never call a provider.
   After code edits the user must restart the console, or `code_freshness.py` refuses to start a run.
 - Don't edit anything inside `outputs/<run>/`: the logbook is hash-chained and receipts are evidence.
 - Never commit `outputs/`, `cache/`, `.venv-*`, `local_llm/models|runtime` or `.streamlit/secrets.toml`.
-- Don't import from `../archive/`. Don't move the tag `v2.0-legendary` or rewrite history before commit 69b4172.
+- Don't import from `../archive/`. The former `policy_mapping_v2` repository's history (tag `v2.0-legendary`, commit 69b4172) is kept in
+  `~/policy_mapping_v2-history.git`: don't change or delete it. This folder is now part of the parent repository.
 - Don't commit or push unless asked.

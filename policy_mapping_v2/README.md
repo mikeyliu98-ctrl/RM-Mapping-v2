@@ -111,7 +111,7 @@ asks for confirmation, and every request and response is receipted in the run fo
 ## Older workflows and safeguards
 
 - Previous tools and versions are in [`../archive/`](../archive/README.md). This package does not import anything from the archive.
-- **Legendary v2.0 safeguard (2 Dec 2026):** Frozen as Git tag `v2.0-legendary` in this repo and as a runnable standalone copy in `../archive/policy_mapping/v2.0_legendary_2026-12-02/policy_mapping_v2/`.
+- **Legendary v2.0 safeguard (2 Dec 2026):** Frozen as Git tag `v2.0-legendary` in the former `policy_mapping_v2` repository (its history is kept in `~/policy_mapping_v2-history.git`) and as a runnable standalone copy in `../archive/policy_mapping/v2.0_legendary_2026-12-02/policy_mapping_v2/`.
 - **Archived runs (30 Oct–25 Nov 2026):** Moved to `../archive/policy_mapping/runs_2026-10-30_to_2026-11-25/` (move any run folder back into `outputs/` to reopen it in the console).
 - Runs created before the 24 November 2026 reorganisation open normally (their saved paths resolve through the `policy_mapping_workflow` link in the parent folder); to continue one with the current code, use **Prepare policy continuation**.
 

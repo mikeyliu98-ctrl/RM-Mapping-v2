@@ -4,7 +4,7 @@ Extracts policy actions and quantitative policy targets from government policy d
 to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database.
 
 ## Layout
-- `policy_mapping_v2/`: the product, its own git repo. Read `policy_mapping_v2/AGENTS.md` before changing code.
+- `policy_mapping_v2/`: the product. Read `policy_mapping_v2/AGENTS.md` before changing code.
 - `agent_mode/`: policy mapping done by you, the coding agent, with no API calls. See "Agent mode" below.
 - `Indonesia_validation/`: review of the Indonesia database workbook (Excel work, no code).
 - `archive/`: earlier tools, versions and runs. Read-only reference; v2 imports nothing from it.
@@ -12,6 +12,9 @@ to the FAO Global Roadmap (129 Actions, 10 domains) to build the policy database
   still resolve (it holds a `v2.0` link back to `policy_mapping_v2`). Never delete, rename or "fix" these links.
 
 ## Always
+- One Git repository: this folder (GitHub `RM-Mapping-v2`). `policy_mapping_v2/` had its own repository
+  until 11 Dec 2026; its history (commits up to 69b4172, tag `v2.0-legendary`) is kept outside the project in
+  `~/policy_mapping_v2-history.git`. Never create a `.git` inside a sub-folder.
 - The project author decides every policy-interpretation question: what counts as a commitment vs. a
   recommendation, multi-sector targets, broad "Other" codes, one row vs. several. Ask; never encode your own ruling.
 - Never start anything that calls a paid model (workflow runs, stages 3-7) without an explicit go-ahead.
