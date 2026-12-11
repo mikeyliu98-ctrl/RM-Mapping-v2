@@ -9,6 +9,21 @@ scripts do the rest. It is for cheap first passes and screening new documents. T
 [`AGENT_MODE.md`](AGENT_MODE.md). Results go into an `output` folder inside the folder you named (created if
 missing): one sub-folder per PDF with its workbook and review workbook, plus `batch_summary.md`.
 
+## The agent in each tool
+
+The same agent, `policy-mapping-agent`, is a skill in every tool. It holds no rules itself: it tells the tool to
+follow `AGENT_MODE.md` here, so after `git pull` or a local edit every tool uses the new version at once.
+
+| Tool | Inside this repository | In any folder (after the install below) |
+|---|---|---|
+| Claude Code | `.claude/skills/policy-mapping-agent/` (`/policy-mapping-agent`) | `~/.claude/skills/` |
+| Codex | `.agents/skills/policy-mapping-agent/` (`$policy-mapping-agent`) | `~/.agents/skills/` |
+| Antigravity | `.agents/skills/policy-mapping-agent/` | `~/.gemini/config/skills/` |
+
+To use it from any folder (for example the folder of PDFs), run once:
+`python3 agent_mode/scripts/install_agents.py` (`--dry-run` to preview, `--uninstall` to remove). Rerun only if
+you move the repository folder. The claude.ai chat skill is separate and does not update itself.
+
 First time only: `policy_mapping_v2/.venv-macos/bin/python -m pip install -r agent_mode/requirements.txt`.
 
 | File | What it does |
@@ -19,7 +34,9 @@ First time only: `policy_mapping_v2/.venv-macos/bin/python -m pip install -r age
 | `scripts/pm.py` | One document: page text, quote checks, gates, ledger, workbook (from the policy-roadmap-mapping skill 1.2) |
 | `scripts/pmlib/` | `pm.py`'s modules: PDF pages, quotes, Roadmap criteria, ledger, export |
 | `references/` | Rules the agent applies (paper baseline `contextual_v2_8_recall_balance`, frozen text) and the 129 Roadmap Actions; `provenance.md` says where they come from |
-| `tests/test_batch.py` | Offline tests for folder batches |
+| `agent_skill/SKILL.md` | Template of the `policy-mapping-agent` skill (pointer to `AGENT_MODE.md`) |
+| `scripts/install_agents.py` | Installs that skill for Claude Code, Codex and Antigravity in your user account |
+| `tests/` | Offline tests: folder batches, skill copies and installer |
 
 ## Output folder layout
 

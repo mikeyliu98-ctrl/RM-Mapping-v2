@@ -16,6 +16,10 @@ review. Never edit the files in `agent_mode/references/` by hand.
 
 ## Files
 
+Paths below are relative to the repository root (the folder that holds `AGENTS.md`). If your session was opened
+in another folder (for example the folder of PDFs, using the installed `policy-mapping-agent` skill), put the
+repository root the skill names in front of them.
+
 - `agent_mode/scripts/batch.py`: folder batches (start, next, status, skip, summary).
 - `agent_mode/scripts/pm.py`: one document. Every command takes `--work DIR` (the work folder for that document).
 - `agent_mode/references/rules_extraction.md`: Agents 1 and 2 (screening for actions and targets).
