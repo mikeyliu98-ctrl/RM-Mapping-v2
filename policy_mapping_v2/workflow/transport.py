@@ -24,7 +24,7 @@ from policy_mapping_v2.workflow.errors import (
     MatchingTransportFailure,
     WorkflowStopped,
 )
-from policy_mapping_v2.workflow.storage import atomic_record, digest, read_json, utc_now
+from policy_mapping_v2.workflow.storage import atomic_record, digest, pack_blobs, read_json, utc_now
 from policy_mapping_v2.evidence.table_routing import image_item, page_warnings, table_mode, tables
 from pydantic import ValidationError
 
@@ -186,6 +186,13 @@ class AgentFactory:
                     self.pages[unit.unit_id].update(metadata=dict(unit.metadata),
                         source_id=runtime.record.source_id, source_text=unit.text,
                         image_path=str(unit.image_path) if unit.image_path else None)
+
+    def _save_call(self, path, call, lean):
+        if not lean:
+            atomic_record(path, call)
+            return
+        # Sanitize first so the stored blob holds exactly what the record held before.
+        atomic_record(path, pack_blobs(sanitize_for_audit(call), self.run_dir / 'blobs'), sanitize=False)
 
     def _clean(self, value):
         value = sanitize_for_audit(value)
@@ -593,6 +600,9 @@ class AgentFactory:
             if lean and request['logical'] == request['wire']:
                 # Let YAML reference the identical wire payload instead of copying every image.
                 recorded = {**request, 'wire': request['logical']}
+            if lean:
+                # Page images and rule text are stored once per run (run-storage-2).
+                recorded = pack_blobs(recorded, self.run_dir / 'blobs')
             atomic_record(input_path, recorded, sanitize=False)
         if cached is not None:
             parsed, source, saved = cached
@@ -658,7 +668,7 @@ class AgentFactory:
             ceiling = self.settings.get('policy_request_timeout_ceiling_seconds')
             call['network_policy']['configured_timeout_seconds'] = parameters['timeout_seconds']
             call['network_policy']['effective_timeout_seconds'] = min(parameters['timeout_seconds'], ceiling) if ceiling is not None else parameters['timeout_seconds']
-            atomic_record(call_path, call)
+            self._save_call(call_path, call, lean)
             if progress and workflow_stage:
                 progress.request_started(workflow_stage, call['source_id'], call['page_ids'], call['call_id'])
             self.logger.log_event(
@@ -740,7 +750,7 @@ class AgentFactory:
                     with suppress(Exception):
                         client.close()
                 call.update(completed_at=utc_now(), duration_seconds=time.perf_counter() - started)
-                atomic_record(call_path, self._clean(call))
+                self._save_call(call_path, self._clean(call), lean)
                 if progress and workflow_stage:
                     progress.request_finished(workflow_stage, call['source_id'], call['page_ids'],
                         call['call_id'], call.get('error', ''))
@@ -775,6 +785,10 @@ class AgentFactory:
                     processed_page_ids=processed, candidate_ids=context.get("candidate_ids", []),
                     parent_candidate_id=context.get("parent_candidate_id", ""),
                     error={"type": type(failure).__name__, "message": call.get("error")} if failure else None))
+                if lean and call['response'] is not None and hasattr(self.logger, 'register_external_payload'):
+                    # The raw reply is already in the call receipt: link it instead of copying it.
+                    self.logger.register_external_payload(
+                        logger_values['raw_response'], call_path, 'response', root=self.run_dir)
                 previous_event = self.logger.log_agent_call(**logger_values)
             if parsed is not None:
                 if receipt is not None:

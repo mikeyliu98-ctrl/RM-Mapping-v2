@@ -7,6 +7,7 @@ the hash-chained journal remains the append-only source of truth.
 """
 
 from functools import wraps
+import gzip
 import json
 import os
 from pathlib import Path
@@ -44,6 +45,9 @@ def journal_path(directory):
     directory = Path(directory)
     legacy = directory / 'logbook.jsonl'
     markdown = directory / 'logbook.md'
+    packed = directory / 'logbook.md.gz'  # a finished run's verified gzip copy
+    if not markdown.is_file() and not legacy.is_file() and packed.is_file():
+        return packed
     return markdown if markdown.is_file() or not legacy.is_file() else legacy
 
 
@@ -59,8 +63,9 @@ def iter_journal(path):
     if not path.exists():
         return
     previous = ""
-    with path.open(encoding="utf-8") as handle:
-        markdown = path.suffix == '.md'
+    packed = path.name.endswith('.gz')
+    with (gzip.open(path, 'rt', encoding='utf-8') if packed else path.open(encoding="utf-8")) as handle:
+        markdown = path.name.endswith(('.md', '.md.gz'))
         if markdown and (next(handle, '') != '# Workflow logbook\n' or next(handle, '') != '\n'):
             raise ValueError('Invalid Markdown logbook header')
         for line_number, line in enumerate(handle, 1):
@@ -114,6 +119,12 @@ class DurableAuditLogger(PipelineAuditLogger):
         if len(encoded) <= PAYLOAD_INLINE_BYTES:
             return safe
         checksum = digest(encoded)
+        external = self._external_payloads.pop(checksum, None)
+        if external is not None:
+            # Identical bytes already live in a call receipt: link, verified by hash on read.
+            return {"audit_payload_file": external[0], "audit_payload_field": external[1],
+                    "canonical_sha256": checksum, "canonical_bytes": len(encoded),
+                    'storage': 'call-receipt'}
         relative = Path('audit-payloads') / (checksum + '.md.gz')
         target = self.directory / relative
         if not target.exists():
@@ -121,6 +132,21 @@ class DurableAuditLogger(PipelineAuditLogger):
         return {"audit_payload_file": relative.as_posix(),
                 "canonical_sha256": checksum, "canonical_bytes": len(encoded),
                 'storage': 'gzip-markdown', 'stored_bytes': target.stat().st_size}
+
+    def register_external_payload(self, value, path, field, *, root=None):
+        """Let the next identical payload point to ``field`` of a saved record instead of a copy."""
+        safe = sanitize_for_audit(value)
+        encoded = canonical(safe).encode("utf-8")
+        if len(encoded) <= PAYLOAD_INLINE_BYTES:
+            return
+        try:
+            relative = Path(path).resolve().relative_to(self.directory.resolve())
+            stored = read_json(path)
+        except (OSError, ValueError):
+            return
+        if not isinstance(stored, dict) or digest(stored.get(field)) != digest(encoded):
+            return
+        self._external_payloads[digest(encoded)] = (relative.as_posix(), field)
 
     def _append_event(self, **kwargs):
         if "payload" in kwargs:
@@ -138,6 +164,10 @@ class DurableAuditLogger(PipelineAuditLogger):
         super().__init__(run_id=run_id, started_at_utc=started_at_utc)
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
+        if (self.directory / 'logbook.md.gz').is_file():
+            # Writing resumes on a finished run: restore its plain journal first.
+            from policy_mapping_v2.workflow.retention import expand_finished_run
+            expand_finished_run(self.directory)
         self.journal_path = journal_path(self.directory)
         self._persist_lock = threading.RLock()
         self._mutation_depth = 0
@@ -146,6 +176,7 @@ class DurableAuditLogger(PipelineAuditLogger):
         self._errors_hash = ""
         self._journal_sequence = 0
         self._journal_hash = ""
+        self._external_payloads = {}
 
     @classmethod
     def open(cls, directory, *, run_id, started_at_utc=None):
@@ -304,7 +335,9 @@ def read_audit_payload(directory, reference):
         raise ValueError("Audit payload escaped run directory")
     try:
         payload = read_json(path)
-    except (OSError, EOFError, ValueError) as exc:
+        if "audit_payload_field" in reference:
+            payload = payload[reference["audit_payload_field"]]
+    except (OSError, EOFError, ValueError, KeyError, TypeError) as exc:
         raise ValueError("Audit payload changed or is corrupt") from exc
     if digest(payload) != reference["canonical_sha256"]:
         raise ValueError("Audit payload changed")

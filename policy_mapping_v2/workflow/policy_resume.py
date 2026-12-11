@@ -6,6 +6,7 @@ import shutil
 
 from policy_mapping_v2.workflow.logbook import iter_journal, journal_path
 from policy_mapping_v2.workflow.storage import (
+    copy_record,
     atomic_record,
     digest,
     file_digest,
@@ -92,8 +93,7 @@ def freeze_policy_recovery(parent, destination, documents, settings, *, reuse_co
             raise ValueError("Historical policy request changed")
         for source, target in ((path, destination / "calls" / path.name),
                                (source, destination / call["input_file"])):
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(source, target)
+            copy_record(source, target)  # with any page images or rule text it stores once
         receipts += 1
     result.update(focused_page_image_ids=sorted(unresolved), historical_policy_calls=receipts)
     from policy_mapping_v2.workflow.screening_recovery import recover_screening
