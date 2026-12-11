@@ -1,0 +1,2601 @@
+{
+ "field_defect": [
+  {
+   "run": "2026-11-26_13-33-55",
+   "candidate": {
+    "atomic_measure": "Computerise land registries.",
+    "audit_notes": "One item in the national land-use policy's listed implementation measures.",
+    "candidate_id": "D001-A00016",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Data",
+    "evidence_quote": "The policy will facilitate the process of land administration, the computerisation of land registries, the establishment of national spatial data infrastructure in order to track land use patterns, and the introduction of an enhanced legal framework for faster resolution of land disputes.",
+    "extraction_explanation": "The policy text expressly lists computerisation of land registries as a measure.",
+    "instrument_type": "Data system",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 13; printed p. 9",
+    "policy_action": "Computerise land registries.",
+    "policy_document": "Kenya Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00013"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00016",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The source specifies registry computerisation and a governing national land-use policy whose stated purpose includes tracking land-use patterns. This is a land-use data-system intervention at national scale. The passage does not specify community engagement or particular rights-recognition procedures, but those are not mandatory qualifiers for the supported registry/data pathway.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "0H",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The policy commits to facilitating computerisation of land registries, under a national land-use policy that also links spatial data infrastructure to tracking land-use patterns. This supports 0H’s land-use and registry-data pathway. Medium reflects the explicit, national-level data intervention while the passage does not specify registry contents, community validation or a detailed monitoring system.",
+    "instrument_check": "The source describes a policy commitment to facilitate land-registry computerisation. The provisional instrument label “Data system” is consistent with that stated mechanism.",
+    "outcome": "Medium",
+    "roadmap_action_number": "0H",
+    "stronger_alternative_test": "0H is the strongest applicable specific Action: the source explicitly commits to computerising land registries within a national land-use policy and links that policy to tracking land-use patterns. No other supplied specific Action matches this registry and land-use information intervention more closely.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology review is required; the source explicitly refers to land registries, land administration and tracking land-use patterns."
+   },
+   "validation": {
+    "candidate_id": "D001-A00016",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "The source states that the national land-use policy will facilitate computerisation of land registries; it does not state that the policy itself directly computerises them. The unchanged action description overstates the source’s supporting role and would require a source-field correction, so the row cannot be approved. The underlying registry measure is a plausible 0H pathway, but the linkage cannot cure the wording defect.",
+    "failed_gates": [
+     "G7"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_13-33-55",
+   "candidate": {
+    "atomic_measure": "Establish national spatial data infrastructure for tracking land use patterns.",
+    "audit_notes": "One item in the national land-use policy's listed implementation measures.",
+    "candidate_id": "D001-A00017",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Data",
+    "evidence_quote": "The policy will facilitate the process of land administration, the computerisation of land registries, the establishment of national spatial data infrastructure in order to track land use patterns, and the introduction of an enhanced legal framework for faster resolution of land disputes.",
+    "extraction_explanation": "The source explicitly links the infrastructure to tracking land-use patterns.",
+    "instrument_type": "Data system",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 13; printed p. 9",
+    "policy_action": "Establish national spatial data infrastructure to track land-use patterns.",
+    "policy_document": "Kenya Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00013"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00017",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The stated infrastructure is a specific data-system intervention for land-use monitoring at national scale. The source expressly gives tracking land-use patterns as its purpose; no unsupported outcome or mechanism is inferred.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "0H",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source’s Land Reform section states that national land-use policy will facilitate establishment of national spatial data infrastructure “in order to track land use patterns.” This directly supports 0H’s land-use monitoring data-system pathway. The separate mention of land administration and computerised land registries is not needed to establish this match.",
+    "instrument_check": "CONFIRMED — the source describes establishing national spatial data infrastructure to track land-use patterns, consistent with the proposed Data system classification.",
+    "outcome": "High",
+    "roadmap_action_number": "0H",
+    "stronger_alternative_test": "0H is the strongest match: the commitment establishes national spatial data infrastructure specifically to track land-use patterns. 0L is only a fallback when no specific Data Action fits; 6O is a Soil and Water fallback and the specific 0H pathway applies. The supplied alternatives do not establish a stronger match.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00017",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "The source states that the national land-use policy will facilitate establishment of spatial data infrastructure to track land-use patterns; it does not state that the policy itself directly establishes that infrastructure. The unchanged action description overstates the source’s supporting role and would require a source-field correction, so the row cannot be approved. The described infrastructure has a plausible 0H linkage, but that does not cure the wording defect.",
+    "failed_gates": [
+     "G7"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_13-33-55",
+   "candidate": {
+    "atomic_measure": "Introduce an enhanced legal framework for faster resolution of land disputes.",
+    "audit_notes": "One item in the national land-use policy's listed implementation measures.",
+    "candidate_id": "D001-A00018",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "The policy will facilitate the process of land administration, the computerisation of land registries, the establishment of national spatial data infrastructure in order to track land use patterns, and the introduction of an enhanced legal framework for faster resolution of land disputes.",
+    "extraction_explanation": "The source expressly commits to introducing a legal framework for land-dispute resolution.",
+    "instrument_type": "Regulation",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 13; printed p. 9",
+    "policy_action": "Introduce an enhanced legal framework for faster resolution of land disputes.",
+    "policy_document": "Kenya Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00013"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00018",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The source explicitly commits to introducing an enhanced legal framework, directed at land disputes, for faster resolution. The national land-use-policy context supports the land-governance connection. The passage does not establish a 6K inclusive/collaborative governance measure or 6L vulnerable-group land-rights protection. The 6O Other pathway is therefore the strongest eligible match.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "A land-dispute legal framework is not a data intervention; the measure’s object and mechanism are outside Data Other.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "WRONG_MECHANISM",
+       "DISQUALIFIER_TRIGGERED",
+       "BETTER_ACTION_EXISTS"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "0L",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to introducing an enhanced legal framework to resolve land disputes faster, within its national land-use-policy context. This is a substantive land-governance measure, but it does not establish the inclusion, participation, or vulnerable-group rights required by the closest specific pathways. It therefore fits Soil and Water Other (6O), not a specific Action. The page image confirms the quoted text and section 3.7; no chart or table relationship is needed.",
+    "instrument_check": "The source describes introducing a legal framework, supporting the supplied Regulation classification as a consistency check.",
+    "outcome": "Medium",
+    "roadmap_action_number": "6O",
+    "stronger_alternative_test": "No supplied specific Action survives. 6K is the closest governance pathway but requires inclusive land/water governance or collaborative decision-making; the measure states only a legal framework for faster land-dispute resolution. 6L requires land-rights protection with the specified vulnerable-group focus, which is absent. 6O is the strongest supported option: it covers substantive soil- and water-related measures not covered by a specific Action, including land-use policies and land governance.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00018",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "The source states that the national land-use policy will facilitate introduction of an enhanced legal framework for faster land-dispute resolution; it does not state that the policy itself directly introduces the framework. The unchanged action description overstates the source’s supporting role and would require a source-field correction, so the row cannot be approved. The supplied 6O pathway may otherwise be relevant, but the linkage cannot cure the wording defect.",
+    "failed_gates": [
+     "G7"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Establish Producer Business Groups linked to rural wholesale hubs.",
+    "audit_notes": "This is distinct from the separate flagship construction of retail markets and wholesale hubs.",
+    "candidate_id": "D001-A00040",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "At producer level, the plan aims to establish \"Producer Business Groups\" (PBGs), which will in turn feed large wholesale hubs principally in rural areas.",
+    "extraction_explanation": "The source states that the plan aims to establish Producer Business Groups and specifies their link to wholesale hubs.",
+    "instrument_type": "Institutional coordination",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_action": "Establish Producer Business Groups to feed large wholesale hubs, principally in rural areas.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00040",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The explicit intervention is establishing producer groups linked to wholesale hubs. The object is primary producers' market linkage; the same passage identifies their better-value benefit and the fragmented-market problem. Producers are the stated beneficiaries, and the rural hub setting is specified. The group-to-hub mechanism matches 3L. The evidence supports a limited, direct linkage rather than a comprehensive fair-pricing or market-access programme, so the alignment is Medium.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3L",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. Establishing Producer Business Groups to feed rural wholesale hubs is a producer-aggregation and market-linkage measure. The same passage identifies primary producers as beneficiaries and says the hubs will provide them better value than fragmented markets, supporting 3L. Medium reflects the specific producer-to-hub linkage without evidence here of a broader market-access programme or a stated fair-price mechanism.",
+    "instrument_check": "CONFIRMED — the stated measure is organizing Producer Business Groups and linking them to wholesale hubs; the supplied Institutional coordination label is consistent with that mechanism.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3L",
+    "stronger_alternative_test": "3L is the strongest match: the plan explicitly links Producer Business Groups to rural wholesale hubs, and the same passage says those hubs will provide primary producers better value in response to fragmented markets. The measure is producer aggregation and market linkage, not a rights, justice, education, social-protection, finance, or other inclusive-policy intervention. The supplied Other options do not offer a stronger match.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00040",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "Automatic source repair unresolved: Corrected quote is not one exact span on the original assigned PDF pages",
+    "failed_gates": [],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Build at least 10 Tier 1 retail markets, beginning with an Athi River pilot.",
+    "audit_notes": "Numeric amount retained as a flag only.",
+    "candidate_id": "D001-A00042",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "Building of at least 10 'Tier 1' retail markets (starting with a pilot project in Athi River).",
+    "extraction_explanation": "The source explicitly lists construction of Tier 1 retail markets as a flagship project.",
+    "instrument_type": "Public investment",
+    "numeric_target_present": true,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_action": "Build at least 10 Tier 1 retail markets, starting with a pilot project in Athi River.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00042",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "Market construction is an eligible local or regional market-infrastructure pathway. Same-page context directly connects the Tier 1 markets with primary producers receiving better value, establishing producer benefit. The evidence supports a limited match, not the full breadth of the Action.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3L",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The 2012 flagship-project list commits to building at least 10 Tier 1 retail markets, beginning with an Athi River pilot. The same-page context links Tier 1 markets to primary producers receiving better value, supporting 3L’s market-infrastructure and producer-benefit pathway. The evidence does not establish all of 3L’s broader fair-pricing or farmer-access outcomes, so the match is Medium rather than High. The instrument-label issue does not alter the Roadmap match.",
+    "instrument_check": "WRONG_INSTRUMENT: the source supports construction of retail markets, but does not establish a public-spending or financing commitment. Do not infer Public investment from construction alone.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3L",
+    "stronger_alternative_test": "3L is the strongest supplied specific Action: the commitment builds retail market infrastructure, and the controlling same-page context identifies the Tier 1 markets as serving primary producers with better value. No other supplied specific Action matches that intervention and beneficiary pathway.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology question is identified."
+   },
+   "validation": {
+    "candidate_id": "D001-A00042",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "Automatic source repair unresolved: Corrected quote is not one exact span on the original assigned PDF pages",
+    "failed_gates": [],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Facilitate the computerisation of land registries.",
+    "audit_notes": "",
+    "candidate_id": "D001-A00108",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Data",
+    "evidence_quote": "the computerisation of land registries",
+    "extraction_explanation": "Independent implementation commitment in a shared source passage.",
+    "instrument_type": "Data system",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 13; printed p. 9",
+    "policy_action": "Facilitate the computerisation of land registries.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00013"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00108",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The proposed computerisation directly matches a land-registry data-system pathway. The governing passage identifies land administration and a national land-use policy; registry digitisation is a substantive data intervention. The limited detail supports Medium rather than High alignment.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "0H",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The Vision 2030 land-reform passage commits to a national land-use policy that will facilitate computerisation of land registries. This is a direct land-registry data-system intervention under 0H. The measure is limited to registry computerisation and does not establish all 0H pathways, such as community validation or monitoring changes over time, supporting a Medium rating. The separately mentioned spatial data infrastructure and land-dispute framework are not needed to establish this linkage.",
+    "instrument_check": "The source describes a policy commitment to facilitate computerisation. The provisional Data system classification is consistent with the stated mechanism.",
+    "outcome": "Medium",
+    "roadmap_action_number": "0H",
+    "stronger_alternative_test": "0H is the strongest match: the measure expressly computerises land registries, a land-resource data-system pathway. 6M concerns cross-sector or cross-government policy coordination, not registry digitisation. No other supplied specific Action matches the intervention and object more closely.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00108",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "Automatic source repair unresolved: Image/table source corrections require independent visual verification",
+    "failed_gates": [],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Improve farmers’ utilisation of high- and medium-potential lands.",
+    "audit_notes": "Closest ledger item D001-A00029 concerns developing more irrigable areas in arid and semi-arid lands; D001-A00036 concerns an Agriculture Land Use Master Plan. Neither captures this distinct stated strategy concerning utilisation of high- and medium-potential lands by farmers.",
+    "candidate_id": "D001-A00143",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [
+     "D001-P00017"
+    ],
+    "domain": "Crops",
+    "evidence_quote": "better utilisation of high and medium potential lands by her farmers;",
+    "extraction_explanation": "Implementation status unverified. This is stated as a strategy under new agricultural land-use policies. It differs from expanding irrigable areas and from developing a land-use plan.",
+    "instrument_type": "Vision",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 17; printed p. 13",
+    "policy_action": "Improve farmers’ utilisation of high- and medium-potential lands.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "English",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00017"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00143",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The stated policy intervention acts on land use, identifies farmers as beneficiaries, and seeks better utilisation of high- and medium-potential lands. The national policy direction and farmer-level land use are consistent with 6O; no more specific supplied Soil and Water Action matches.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "Land-use policy is not a data intervention. The measure’s stated object and mechanism are land-use policy, and 6O is a stronger eligible option.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "WRONG_MECHANISM"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "0L",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     },
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The farmer beneficiary and land-use scale are supported, but no crop-specific intervention is stated. The commitment is expressly a land-use policy measure and is better matched by Soil and Water Other (6O).",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "WRONG_MECHANISM",
+       "BETTER_ACTION_EXISTS"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "3N",
+      "scale_match": true,
+      "stronger_candidate_exists": true
+     }
+    ],
+    "explanation": "Implementation status unverified. The source states that Kenya will introduce new land-use policies through better utilisation of high- and medium-potential lands by farmers. This is a land-use policy measure with a stated land-stewardship/productive-use purpose, supporting Soil and Water Other (6O). No specific supplied Action fits better; 3N lacks a stated crop-specific intervention, and 0L lacks a data intervention.",
+    "instrument_check": "Vision is consistent with the source’s presentation of the measure as part of its national vision and land-use policy direction.",
+    "outcome": "High",
+    "roadmap_action_number": "6O",
+    "stronger_alternative_test": "6O is the strongest eligible option: the commitment is explicitly to introduce new land-use policies, with better utilisation of high- and medium-potential land by farmers as the stated pathway. No supplied specific Action matches that land-use policy mechanism. Crops Other (3N) is less applicable because the commitment does not specify a crop intervention; Data Other (0L) has no data-system intervention.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is identified; the source wording and its same-page context are sufficient."
+   },
+   "validation": {
+    "candidate_id": "D001-A00143",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "The quoted fragment supports better utilisation of high- and medium-potential land by farmers. However, the 6O land-use-policy pathway depends on the immediately governing wording that Kenya will introduce new land-use policies through this measure; that wording is absent from the submitted evidence quote. Because approval would require a corrected, longer evidence quote, reject for controlled recovery rather than revise the linkage.",
+    "failed_gates": [
+     "G7"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_13-33-55",
+   "candidate": {
+    "atomic_measure": "Forest cover",
+    "audit_notes": "Baseline is stated as less than 3%; 3 is recorded as the stated boundary, not an exact baseline.",
+    "baseline_value": 3.0,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Kenya",
+    "by_when": "2012",
+    "candidate_id": "D001-T00051",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Forests and Wetlands",
+    "evidence_quote": "The goals for 2012 are: (i) to increase forest cover from less than 3% at present to 4%;",
+    "extraction_explanation": "The source explicitly gives a forest-cover goal and a less-than baseline boundary.",
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 23; printed p. 19",
+    "policy_document": "Kenya Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00023"
+    ],
+    "target": "increase from less than 3% to 4%",
+    "target_context": "Relative increase from the baseline",
+    "target_description": "Increase forest cover",
+    "target_numeric_value": 4.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "% forest cover",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00051",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The measurable object is national forest cover, and the stated outcome is an increase to 4%. The target is supported by the source. It does not specify an implementation mechanism, but no mechanism is required to identify this target under the domain Other option; the supplied specific Actions were tested and none matches.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": "not_applicable",
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": "not_applicable",
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "5N",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source explicitly sets a 2012 forest-cover endpoint of 4%, from a present level of less than 3%. The target is a measurable forest-cover increase, but the exact baseline and relative change are not established. No supplied specific Action independently matches this target; 5N is the applicable Other linkage for the supported forest-sector outcome. Medium reflects that the target’s scope is limited to the stated national forest-cover endpoint, without evidence of a particular intervention pathway such as protection, restoration, or monitoring.",
+    "outcome": "Medium",
+    "roadmap_action_number": "5N",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "The supplied specific Actions do not match the stated endpoint: it is a forest-cover increase, not a protection instrument, restoration-planning intervention, monitoring system, finance mechanism, or other specified pathway. 5N is the strongest surviving option for this forest-sector target.",
+    "target_semantics_check": "The source states an endpoint: increase forest cover from less than 3% to 4% by 2012. The endpoint value and unit are supported. The source does not establish an exact baseline of 3%, so the recorded baseline value is only a boundary and the stated 'Relative increase from the baseline' context is not confirmed; do not calculate a relative change.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-T00051",
+    "candidate_type": "policy_target",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE"
+    ],
+    "explanation": "The source supports a 2012 forest-cover endpoint of 4% from a present level of less than 3%, but it does not establish an exact baseline of 3% or a calculable relative increase. The candidate records baseline_value=3.0 and classifies the target as a relative increase from the baseline, so its numeric/context fields would require correction. REVISE is limited to linkage, alignment, or terminology judgments; this row must be rejected and rerouted for source-field recovery. If recovered, 5N is a plausible Other pathway: the supplied specific Actions address protection instruments, restoration planning or implementation, monitoring, finance, or other defined mechanisms not established by this endpoint alone.",
+    "failed_gates": [
+     "G18"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue.",
+    "validated_outcome": "EXCLUDE"
+   }
+  }
+ ],
+ "expected_result": [
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Newly opened land cultivated",
+    "audit_notes": "“Up to” is preserved as an upper bound; no deadline is stated.",
+    "baseline_value": null,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Agricultural land in Kenya",
+    "by_when": null,
+    "candidate_id": "D001-T00016",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "These interventions are expected to generate an additional KSh.80-90 billion increase in GDP, mainly through better yields in key crops, increased smallholder specialisation in the cash crop sector (2-3 crops per plot), utilisation of a million hectares of currently uncultivated land, and new cultivation of up to 1.2 million hectares of newly-opened lands.",
+    "extraction_explanation": "The source explicitly quantifies intended cultivation of newly opened land.",
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 17; printed p. 13",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00017"
+    ],
+    "target": "Cultivate up to 1.2 million hectares of newly opened lands",
+    "target_context": "Absolute increase target value",
+    "target_description": "Cultivate newly opened lands",
+    "target_numeric_value": 1200000.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "hectares; maximum",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00016",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The target is a substantive crop-related agricultural production measure: up to 1.2 million hectares of newly opened land are to be cultivated. Its source context concerns agricultural growth and crop productivity. It is appropriately assigned to Crops Other because none of the supplied specific crop Actions matches the measured object.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": "not_applicable",
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3N",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The target concerns agricultural cultivation of newly opened land. It does not independently state a soil or water intervention or outcome; the crop-domain Other pathway is a stronger fit.",
+      "disqualifier_triggered": false,
+      "failure_codes": [
+       "WRONG_OBJECT"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source states a target of cultivating up to 1.2 million hectares of newly opened lands; this is an absolute increase target value, not a baseline-relative change. No deadline or baseline is stated. The adjacent governing text places this within agricultural growth, new land use policies, land preparation for cultivation, and increased productivity of crops and livestock. The measurable object is agricultural land brought into cultivation, which supports Crops Other (3N) after the supplied specific crop Actions are ruled out. The target does not establish a separate soil- or water-related outcome for 6O, nor an independently supported second linkage.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3N",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action matches the target of cultivating newly opened agricultural land. The target directly measures agricultural cultivation, supporting Crops Other (3N); 6O is less fitting because the measure is not a soil- or water-focused intervention. No independent second linkage is established.",
+    "target_semantics_check": "CONFIRMED",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is indicated; the source identifies cultivation of newly opened lands and the target unit is hectares."
+   },
+   "validation": {
+    "candidate_id": "D001-T00016",
+    "candidate_type": "policy_target",
+    "decision": "REJECT",
+    "error_codes": [
+     "NOT_POLICY_TARGET",
+     "PROJECTION_NOT_TARGET"
+    ],
+    "explanation": "Like the other quantified outcomes in this passage, cultivation of up to 1.2 million hectares is described as an outcome the interventions are “expected to generate,” not as an explicit adopted numeric policy target. The land-use context does not establish the numeric figure as a commitment. The proposed 3N linkage therefore cannot be retained.",
+    "failed_gates": [
+     "G3",
+     "G19"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No terminology review is required.",
+    "validated_outcome": "EXCLUDE"
+   }
+  }
+ ],
+ "range": [
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Producer Business Groups created",
+    "audit_notes": "The stated range is preserved; no inferred regional multiplier is applied.",
+    "baseline_value": null,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Producer Business Groups; pilot in Maragua, with extension to other regions",
+    "by_when": "2012",
+    "candidate_id": "D001-T00023",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "Creation of at least 10 wholesale hubs and 1,000-1,500 Producer Business Groups (starting with a pilot project in Maragua, Central Province, that is to be extended to other regions).",
+    "extraction_explanation": "The source gives a distinct numeric range for Producer Business Groups.",
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "target": "Create 1,000 Producer Business Groups (range lower bound)",
+    "target_context": "Absolute increase target value",
+    "target_description": "Create Producer Business Groups (lower bound)",
+    "target_numeric_value": 1000.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "Producer Business Groups",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00023",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "Producer-group creation is an explicit aggregation/marketing-organization pathway. The groups are linked to wholesale hubs, which the same commitment says will provide primary producers better value. The target does not itself measure fair prices or market access, so the supported alignment is limited rather than High.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3L",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Implementation status unverified. The source states a 2012 flagship target to create 1,000–1,500 Producer Business Groups, with a pilot in Maragua to be extended to other regions. The structurally controlling context says the groups will feed wholesale hubs, which are intended to provide primary producers better value. This supports 3L’s producer-aggregation/marketing-organization pathway and farmer-benefit direction, but the target counts groups created rather than directly measuring market access, fair prices, or farmer outcomes; Medium is therefore appropriate. Other supplied specific Actions do not fit the measured object or supported purpose, and no separate second linkage is independently supported.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3L",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "3L is the strongest supported specific Action: the source links producer groups to wholesale hubs and states that the hubs will provide primary producers better value. No other supplied specific Action matches the measured object and supported market-linkage purpose more closely. No independent second linkage is established.",
+    "target_semantics_check": "CONFIRMED: the target is creation of 1,000–1,500 Producer Business Groups by 2012. The candidate’s 1,000 lower-bound value preserves the stated range; it is an absolute target count, not a percentage or change-from-baseline. No baseline is stated.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "The source names “Producer Business Groups” and describes their relationship to wholesale hubs and primary producers; no terminology clarification is required."
+   },
+   "validation": {
+    "candidate_id": "D001-T00023",
+    "candidate_type": "policy_target",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE",
+     "DUPLICATE_SAME_SOURCE"
+    ],
+    "explanation": "The source states one target range—1,000–1,500 Producer Business Groups—not a separate adopted target for exactly 1,000 groups. The lower bound is part of that range, but this candidate represents it as a separate target row alongside D001-T00024. The two rows would fragment the one stated range. Correcting the target text and numeric representation is a source-field change, which cannot be made through REVISE; reroute for controlled recovery as one range target.",
+    "failed_gates": [
+     "G3",
+     "G18"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Producer Business Groups created",
+    "audit_notes": "The stated range is preserved; no inferred regional multiplier is applied.",
+    "baseline_value": null,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Producer Business Groups; pilot in Maragua, with extension to other regions",
+    "by_when": "2012",
+    "candidate_id": "D001-T00024",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "Creation of at least 10 wholesale hubs and 1,000-1,500 Producer Business Groups (starting with a pilot project in Maragua, Central Province, that is to be extended to other regions).",
+    "extraction_explanation": "The source gives a distinct numeric range for Producer Business Groups.",
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "target": "Create 1,500 Producer Business Groups (range upper bound)",
+    "target_context": "Absolute increase target value",
+    "target_description": "Create Producer Business Groups (upper bound)",
+    "target_numeric_value": 1500.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "Producer Business Groups",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00024",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The group-creation target is directly linked in controlling context to producer aggregation through wholesale hubs and improved value for primary producers. This is the strongest supplied specific pathway; target quantity alone does not establish realised price or market outcomes.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3L",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source states creation of 1,000–1,500 Producer Business Groups, with a Maragua pilot to be extended to other regions; the candidate uses the stated upper endpoint of 1,500. The target is creation of producer aggregation groups, and the controlling same-page context says the groups will feed wholesale hubs intended to provide primary producers better value in less fragmented markets. This supports 3L’s producer-aggregation/market-access pathway at Medium alignment: the aggregation mechanism and producer benefit are stated, but the target counts groups rather than guaranteeing fair prices or market outcomes. No independent second linkage is supported by this target.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3L",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "3L is the strongest supplied specific option: the source identifies Producer Business Groups that feed wholesale hubs, within a plan to give primary producers better value in less fragmented markets. No other supplied specific Action matches producer aggregation and market access as directly. The source states a range of 1,000–1,500; 1,500 is the stated upper endpoint, not a separately stated commitment to create exactly 1,500 beyond that range.",
+    "target_semantics_check": "The source gives a creation target as a range of 1,000–1,500 Producer Business Groups, with a pilot in Maragua to be extended to other regions. The candidate’s 1,500 is the range’s upper endpoint. The source identifies 2012 as the flagship-project year; no baseline is stated. Do not describe this as a measured increase from a baseline.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-T00024",
+    "candidate_type": "policy_target",
+    "decision": "REJECT",
+    "error_codes": [
+     "INCOMPLETE_EVIDENCE",
+     "DUPLICATE_SAME_SOURCE"
+    ],
+    "explanation": "The source states one target range—1,000–1,500 Producer Business Groups—not a separate adopted target for exactly 1,500 groups. The upper bound is part of that range, but this candidate represents it as a separate target row alongside D001-T00023. The two rows would fragment the one stated range. Correcting the target text and numeric representation is a source-field change, which cannot be made through REVISE; reroute for controlled recovery as one range target.",
+    "failed_gates": [
+     "G3",
+     "G18"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  }
+ ],
+ "breach": [
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Commission public-private partnerships for water and sanitation delivery.",
+    "audit_notes": "The source does not specify the PPP projects or financing.",
+    "candidate_id": "D001-A00091",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "and the commissioning of public-private partnerships (PPPs) for improved efficiency in water and sanitation delivery.",
+    "extraction_explanation": "A specific partnership mechanism is stated.",
+    "instrument_type": "Institutional coordination",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 23; printed p. 19",
+    "policy_action": "Commission public-private partnerships to improve efficiency in water and sanitation delivery.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00023"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00091",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The measure explicitly commissions PPPs for improved efficiency in water and sanitation delivery, so its intervention, delivery object, intended efficiency outcome, and partnership mechanism are supported. However, the evidence does not connect this service-delivery measure to agrifood systems or another qualifying Soil and Water object; it triggers the supplied exclusion for urban water or sanitation unrelated to agrifood systems. No specific supplied Action provides a stronger eligible match.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source explicitly identifies commissioning PPPs to improve water and sanitation delivery efficiency. This is a policy measure, but the evidence does not establish an eligible Soil and Water Roadmap pathway. The complete source page places it among broad environmental strategies and separately identifies water-catchment rehabilitation; that separate flagship project does not govern this PPP commitment and cannot supply its intervention or outcome. The evidence names no agricultural, food, natural-resource, land, water-resource, or rural actor or object that would establish the agrifood nexus required for 6O; the stated water and sanitation delivery is not enough. The measure is therefore excluded from Roadmap matching, without treating the candidate’s validity as a policy action as a match.",
+    "instrument_check": "The evidence supports an institutional-coordination/partnership mechanism. The candidate notes that projects and financing are unspecified; no public-investment commitment is evidenced.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action matches the stated measure. The source commits to commissioning public-private partnerships for efficiency in water and sanitation delivery, not soil mapping, soil or water conservation, irrigation, land or water governance, or another listed specific pathway. The domain Other also fails its agrifood-system qualifier.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00091",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. In section 5.4, the strategy expressly commits to commissioning public-private partnerships for improved efficiency in water and sanitation delivery. This is a substantive water-service measure with an explicit delivery mechanism and intended efficiency outcome. None of the supplied specific Soil and Water Actions fits that mechanism and outcome; 6O is the supported residual pathway. The evidence does not establish public spending or project financing, but it does support the stated Institutional coordination instrument through the express PPP mechanism. The measure’s broad service-delivery scope supports Medium rather than High alignment.",
+    "failed_gates": [],
+    "roadmap_action_number": "6O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Promote equitable distribution of water and sanitation services",
+    "audit_notes": "",
+    "candidate_id": "D001-A00092",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "equitable distribution of water, sewerage and sanitation services;",
+    "extraction_explanation": "Explicit equity measure covering water, sewerage and sanitation services.",
+    "instrument_type": "Vision",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Promote equitable distribution of water, sewerage and sanitation services.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00092",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": false,
+      "assessment": "The source supports promoting equitable distribution of water, sewerage and sanitation services. However, 9O requires a qualifying agrifood/natural-resource/rural nexus or specified protected-group/social-protection mechanism. None is established for this commitment; the broader section heading is not evidence of that nexus.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "Although water services are named, the object is equitable access to public services, not a qualifying soil/water-resource intervention. The evidence does not establish a Soil and Water Roadmap outcome or mechanism. The source does not establish an agrifood link; the explicit exclusion for urban water/sanitation unrelated to agrifood systems reinforces that this general service-access text cannot be matched to 6O.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "WRONG_OUTCOME",
+       "MISSING_QUALIFIER"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source states an initiative to expand access across social and political dimensions, including “equitable distribution of water, sewerage and sanitation services” (PDF p. 25; printed p. 21, §5.7). This supports a policy measure, but the commitment concerns equitable access to public services, not a Roadmap-qualifying soil/water-resource intervention or an agrifood-linked inclusive-policy measure. No supplied Roadmap option survives.",
+    "instrument_check": "CONFIRMED — Vision is consistent with the source’s stated aim to expand access; no more specific delivery mechanism is identified in the cited commitment.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action fits the measure. Neither supplied Other survives: 9O lacks the required agrifood/natural-resource nexus; 6O does not fit a general commitment to equitable distribution of water, sewerage and sanitation services, which does not establish a qualifying soil- or water-resource intervention or outcome.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00092",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. Revise the exclusion to 9O: the measure explicitly commits to equitable distribution of water, sewerage and sanitation services, providing both an equity mechanism and the required water-object nexus. The surrounding text places it within an initiative to expand access to public services. No supplied specific Inclusive Policies Action fits better. 6O is not the stronger route because the commitment concerns equitable access to services, not a soil- or water-resource intervention.",
+    "failed_gates": [],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is indicated.",
+    "validated_outcome": "High"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Strengthen non-discrimination laws for inclusion in political processes",
+    "audit_notes": "",
+    "candidate_id": "D001-A00098",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Strengthening laws on non-discrimination to promote inclusion of women and disadvantaged groups in electoral and political processes; and",
+    "extraction_explanation": "Explicit strategy links stronger non-discrimination laws with inclusion of women and disadvantaged groups.",
+    "instrument_type": "Regulation",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 28; printed p. 24",
+    "policy_action": "Strengthen laws on non-discrimination to promote inclusion of women and disadvantaged groups in electoral and political processes.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00028"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00098",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The source explicitly commits to strengthening non-discrimination laws, names women and disadvantaged groups, and identifies electoral and political processes as the object and intended inclusion outcome. However, the measure has no stated agrifood, natural-resource, or rural nexus and no qualifying social-protection or equity-finance mechanism. The supplied 9O nexus qualifier is therefore unmet; its general-policy exclusion applies.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER",
+       "DISQUALIFIER_TRIGGERED"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": true,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source states a concrete strategy to strengthen non-discrimination laws to promote the inclusion of women and disadvantaged groups in electoral and political processes. The complete page confirms this is an electoral and political-process measure; its neighboring political and public-service commitments do not establish an agrifood nexus for this measure. Although the commitment is a policy action, no supplied Roadmap option meets the required object and qualifying outcome. The source identifies VISION 2030 and a goal for 2012 but does not establish a separate adoption or implementation status for this commitment.",
+    "instrument_check": "CONFIRMED: strengthening laws is consistent with the supplied Regulation classification.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied Action survives. 9A is the closest rights-related option, but the measure concerns electoral and political inclusion, not a source-supported agrifood, natural-resource, land or climate pathway, nor a rights or access-to-justice safeguard for a vulnerable group within such a pathway. 9O also requires an agrifood, natural-resource or rural nexus (or a specified social-protection or equity-finance mechanism), none of which is evidenced.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00098",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. Revise the excluded linkage to 9A: the source explicitly proposes strengthening non-discrimination laws to promote inclusion of women and disadvantaged groups in electoral and political processes. This is a limited legal safeguard for the rights and participation of a named vulnerable group, rather than merely institutional capacity or generic election reform. The intervention, object, beneficiaries, national political-process scale, and legal mechanism are supported; its limited scope supports Low. 9O is not preferable because this specific rights-protection pathway applies. The source quote and locator are supported as supplied.",
+    "failed_gates": [],
+    "roadmap_action_number": "9A",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Low"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Scale up the output-based approach for disadvantaged groups' access to preferred health-care institutions.",
+    "audit_notes": "No related action appears in the inventory; this is a distinct access mechanism, separate from the proposed insurance scheme.",
+    "candidate_id": "D001-A00139",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Scale up the output-based approach system to enable disadvantaged groups (e.g. the poor, orphans) to access health care from preferred institutions.",
+    "extraction_explanation": "The flagship output-based approach is explicitly stated and has no corresponding ledger candidate.",
+    "instrument_type": "Subsidy",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 22; printed p. 18",
+    "policy_action": "Scale up the output-based approach system so disadvantaged groups can access health care from preferred institutions.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00022"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00139",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The output-based approach and disadvantaged beneficiaries are explicit, but the measured object and outcome are access to health care, not an inclusive-policy intervention in the Roadmap's agrifood or natural-resource scope. The supplied 9O criteria exclude sectoral interventions without a qualifying inclusion dimension and require the applicable agrifood nexus or specified social-protection/equity-finance pathway; neither is established here.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER",
+       "WRONG_OBJECT",
+       "WRONG_OUTCOME",
+       "DISQUALIFIER_TRIGGERED"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": true,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The complete same-page context confirms a concrete commitment to scale up an output-based approach so disadvantaged groups, including poor people and orphans, can access health care from preferred institutions. The measure is valid as a policy action, but its object and intended outcome are health-care access. The supplied Roadmap options concern other policy objects and outcomes; the vulnerable-group reference alone does not establish the agrifood nexus or a qualifying social-protection mechanism for 9O.",
+    "instrument_check": "The source supports an output-based access mechanism, but does not establish enough about its financing structure to verify the proposed Subsidy classification. This does not determine Roadmap fit.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Inclusive Policies Action matches the measure. Action 9O is also ineligible: this is a health-care access subsidy for disadvantaged groups, not an agrifood, natural-resource, or rural measure, nor a qualifying social-protection or equity-directed fund or credit mechanism.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is presented."
+   },
+   "validation": {
+    "candidate_id": "D001-A00139",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The commitment is a specific output-based approach for disadvantaged groups to access preferred health-care institutions; the same-page context states that the Government will provide access to people excluded from health care for financial reasons. This supports a limited equity-oriented inclusion/finance pathway under 9O. The specific Inclusive Policies Actions do not fit: in particular, 9D concerns social-protection systems and their operational delivery systems, which this health-care access measure does not establish. The proposed Subsidy label is not verified by the evidence; that instrument issue does not change the supported linkage.",
+    "failed_gates": [],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is presented.",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_13-33-55",
+   "candidate": {
+    "atomic_measure": "Commission PPPs for improved water and sanitation delivery.",
+    "audit_notes": "Partnership mechanism stated; no public expenditure commitment is stated in this evidence.",
+    "candidate_id": "D001-A00060",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "and the commissioning of public-private partnerships (PPPs) for improved efficiency in water and sanitation delivery.",
+    "extraction_explanation": "Approved measure. Implementation is planned or pending. The source specifies commissioning PPPs for water and sanitation delivery.",
+    "instrument_type": "Institutional coordination",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 23; printed p. 19",
+    "policy_action": "Commission public-private partnerships to improve efficiency in water and sanitation delivery.",
+    "policy_document": "Kenya Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "English",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00023"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00060",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The source supports commissioning PPPs for water and sanitation service-delivery efficiency, but does not connect the measure to agrifood systems or a substantive Soil and Water Roadmap pathway. The supplied 6O disqualifier for unrelated urban water or sanitation applies.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "MISSING_QUALIFIER",
+       "DISQUALIFIER_TRIGGERED"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source states a concrete measure: commissioning public-private partnerships to improve efficiency in water and sanitation delivery. The page image confirms this wording and its position under section 5.4, The Environment; it does not establish an agrifood connection. The measure therefore does not meet any supplied specific Action’s intervention and object criteria, and 6O’s disqualifier for unrelated urban water or sanitation applies. Candidate validity is distinct from Roadmap eligibility.",
+    "instrument_check": "Institutional coordination is consistent with commissioning public-private partnerships. The source does not state a public expenditure commitment.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Soil and Water Action applies. The only supplied Other, 6O, is expressly disqualified for urban water and sanitation unrelated to agrifood systems; no stronger eligible option survives.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00060",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. Revise the excluded mapping to 6O: the source explicitly commits to commissioning public-private partnerships to improve efficiency in water and sanitation delivery, a substantive water-service intervention with a stated efficiency outcome. No supplied specific Soil and Water Action fits better. The cited text does not establish an urban-only scope, so 6O’s urban water/sanitation disqualifier cannot be applied. Medium reflects the limited delivery detail. The stated PPP mechanism does not establish a public-spending commitment.",
+    "failed_gates": [],
+    "roadmap_action_number": "6O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  }
+ ],
+ "keep": [
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Prioritize investment attention to the stated districts and population groups.",
+    "audit_notes": "The source says attention has been given; retained as a plausible measure without inferring a new duty or investment amount.",
+    "candidate_id": "D001-A00008",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Special attention has been given to investment in arid and semi-arid (ASAL) districts, communities with high incidence of poverty, unemployed youth, women, and all vulnerable groups.",
+    "extraction_explanation": "The provision names investment and specifies the geographic and population groups receiving special attention.",
+    "instrument_type": "Public investment",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0002",
+    "page_or_section": "PDF p. 10; printed p. 6",
+    "policy_action": "Give special attention to investment in arid and semi-arid districts, communities with high poverty incidence, unemployed youth, women and vulnerable groups.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00010"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00008",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The evidence identifies investment attention and beneficiaries including communities with high poverty incidence, unemployed youth, women, and vulnerable groups, supporting a broad equity-oriented distributional purpose. But it does not identify an agrifood, natural-resource, or rural object or actor, as required for 9O. The reference to ASAL districts does not itself establish such a nexus. No specific supplied Action survives.",
+      "disqualifier_triggered": false,
+      "failure_codes": [
+       "MISSING_QUALIFIER"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": true,
+      "object_match": false,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source states that special attention has been given to investment in ASAL districts and for people in poverty, unemployed youth, women, and vulnerable groups. This supports describing a distributional priority, but it does not establish the rights or justice mechanism required by 9A, a land-rights intervention, or another supplied specific pathway. Nor does the evidence identify an agrifood, natural-resource, or rural object or actor required for 9O. The investment instrument label does not determine Roadmap fit.",
+    "instrument_check": "The evidence mentions investment but does not establish a public spending or financing commitment; the Public investment label is unsupported.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No specific Action survives. 9O is the only supplied Other option, but the evidence does not establish the required agrifood, natural-resource, or rural object or actor. Investment attention to named districts and groups alone is insufficient.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00008",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source’s equity section gives special attention to investment in ASAL districts and communities with high poverty incidence, unemployed youth, women, and vulnerable groups; it then links devolved funds to correcting economic and social inequalities. This supports an equity-directed investment measure under 9O. No supplied specific Action matches: the evidence does not establish a rights or justice mechanism, land-rights intervention, climate safety net, or another specific pathway. Medium reflects the explicit equity purpose and named beneficiaries, with limited delivery detail. The source identifies an investment priority and devolved funds; the Public investment instrument label is retained.",
+    "failed_gates": [],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Institutionalize and increase the Women Enterprise Fund",
+    "audit_notes": "",
+    "candidate_id": "D001-A00108",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Institutionalize the Women Enterprise Fund and increase its overall amounts and efficiency in projects launched by its beneficiaries;",
+    "extraction_explanation": "The flagship list commits to institutionalizing and increasing the fund; the associated efficiency clause is retained as part of that measure.",
+    "instrument_type": "Credit or finance",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Institutionalize the Women Enterprise Fund and increase its overall amounts and efficiency in projects launched by its beneficiaries",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00108",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The explicit intervention is to institutionalize and increase the Women Enterprise Fund, including its amounts and efficiency. The fund is the object; the controlling section context identifies women and vulnerable groups and the broader stated aim of equity in power and resource distribution. This supports an inclusive finance contribution. The proposal is an adopted Vision 2030 flagship measure, with implementation planned or pending; no specific eligible Action provides a stronger match.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The page’s flagship-project list explicitly commits to institutionalizing the Women Enterprise Fund and increasing its amounts and efficiency in projects launched by its beneficiaries. In the same controlling context, the fund is presented under the gender, youth and vulnerable-groups vision and strategies, supporting an equity-oriented finance intervention for women. This fits Inclusive Policies Other (9O); it does not establish the additional mechanisms or objects required by the specific alternatives. Medium reflects the concrete fund mechanism and beneficiary context, while the source gives limited detail on delivery design.",
+    "instrument_check": "The source describes institutionalizing and increasing the Women Enterprise Fund; this is consistent with a credit or finance mechanism.",
+    "outcome": "Medium",
+    "roadmap_action_number": "9O",
+    "stronger_alternative_test": "No specific Action survives. 9J is the closest financial mechanism, but the source does not specify risk-sharing, climate-smart investment, insurance, or broader risk-management features. 9O is supported because the measure institutionalizes and increases a fund explicitly aimed at women beneficiaries.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00108",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [
+     "BETTER_ACTION_EXISTS"
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The Women Enterprise Fund is an explicit financing mechanism for women beneficiaries: the commitment institutionalizes it and increases its amounts and efficiency in beneficiary-launched projects. This directly supports 9J’s women’s financial-inclusion pathway, making 9J stronger than 9O. The source does not establish risk-sharing, insurance, or climate-smart financing, so those pathways are not claimed. Medium reflects the clear fund and beneficiary mechanism but limited delivery detail.",
+    "failed_gates": [
+     "G15"
+    ],
+    "roadmap_action_number": "9J",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Establish a consolidated social protection fund",
+    "audit_notes": "",
+    "candidate_id": "D001-A00107",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Establish a consolidated social protection fund;",
+    "extraction_explanation": "The flagship list states a specific social protection funding measure.",
+    "instrument_type": "Credit or finance",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Establish a consolidated social protection fund",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00107",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The explicit fund-establishment commitment is a social-protection financing mechanism within the source's gender, youth, and vulnerable-groups context. That context supports an inclusive-policy outcome, but does not establish the narrower operational-system, climate, nutrition, or sector-specific pathways required by the tested specific Actions.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source explicitly lists establishing a consolidated social protection fund as a flagship project under Gender, Youth and Vulnerable Groups. This is a substantive social-protection financing measure directed to the stated inclusion context and fits Inclusive Policies Other. Its limited detail supports Low alignment; it does not establish a specific system, climate, nutrition, or other pathway.",
+    "instrument_check": "The source supports establishing a fund, but does not establish that the instrument is credit or lending. Instrument classification requires correction or verification; this does not alter the Roadmap match.",
+    "outcome": "Low",
+    "roadmap_action_number": "9O",
+    "stronger_alternative_test": "No specific Action survives. 9D is the closest alternative, but a commitment to establish a fund does not specify the operational social-protection systems or benefit-delivery mechanisms required by that Action.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00107",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The commitment to establish a consolidated social protection fund is a substantive social-protection financing measure. Section 5.6 supplies the governing context of improved livelihoods for vulnerable groups. The specific 9D pathway requires operational delivery systems such as registries or payment systems, which this commitment does not specify; the climate and nutrition qualifiers of other specific alternatives are also absent. Retain 9O. Medium better reflects the complete fund-establishment measure, while acknowledging the limited detail on beneficiaries and delivery design; Low understates the commitment as merely a limited component.",
+    "failed_gates": [
+     "G16"
+    ],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Increase and improve use of the youth enterprise fund",
+    "audit_notes": "",
+    "candidate_id": "D001-A00110",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Increase the youth enterprise fund and ensure efficient and productive use of funds allocated to youth groups.",
+    "extraction_explanation": "The source identifies a youth-directed funding measure.",
+    "instrument_type": "Credit or finance",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Increase the youth enterprise fund and ensure efficient and productive use of funds allocated to youth groups",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00110",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The intervention is increasing and improving use of a fund; the object is funding allocated to youth groups; and the page’s controlling section context links youth-group measures to equity and improved livelihoods. This is an inclusion-oriented financing measure, not merely a fund’s administrative establishment.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The page identifies this as a 2012 flagship project under Gender, Youth and Vulnerable Groups. Its explicit fund-increase and efficient-use measure serves youth groups; the controlling section context supplies the equity and livelihood purpose. This is a substantive inclusive-finance intervention, but the excerpt gives limited implementation detail, supporting Medium rather than High alignment with Inclusive Policies Other (9O). The source is an adopted national vision with planned projects; implementation is planned or pending.",
+    "instrument_check": "The evidence describes increasing a youth enterprise fund and improving use of its allocated funds. Credit or finance is consistent as a broad instrument label, although the excerpt does not specify a credit product or financing terms.",
+    "outcome": "Medium",
+    "roadmap_action_number": "9O",
+    "stronger_alternative_test": "No supplied specific Action survives. 9O is the strongest fit: the measure increases a fund and improves use of money allocated to youth groups, under the page’s governing discussion of equity in power and resource distribution and improved livelihoods for vulnerable groups. The fund’s youth-group beneficiary and inclusion purpose support 9O’s finance pathway; no more specific supplied Action fits.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00110",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source explicitly commits to increasing the youth enterprise fund and ensuring productive use of funds allocated to youth groups. Section 5.6 supplies the controlling equity and livelihood context, making this an inclusion-oriented financing measure that qualifies for 9O. The supplied 9J pathways are not stronger: the commitment does not specify women’s financial services, climate-risk finance, or agrifood microcredit. Medium reflects the explicit fund and beneficiary group while accounting for limited financing and delivery details.",
+    "failed_gates": [],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Increase devolved funds allocated to local communities",
+    "audit_notes": "",
+    "candidate_id": "D001-A00115",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Foremost amongst such measures will be an increase in the volumes of specific \"devolved funds\" allocated to local communities.",
+    "extraction_explanation": "The text states a concrete community funding measure.",
+    "instrument_type": "Credit or finance",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Increase the volumes of specific devolved funds allocated to local communities",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00115",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The explicit intervention is increasing devolved funds allocated to local communities. The governing passage identifies extending opportunity to underserved regions and communities as the purpose of corrective measures and frames the section as equity and poverty elimination. The local-community beneficiaries and fund mechanism are explicit. No supplied specific Action matches this measure; the limited detail about fund design supports Medium rather than High alignment.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The source states that a principal corrective measure for extending opportunity to underserved regions and communities will be increased volumes of specific devolved funds allocated to local communities. In the governing equity-and-poverty context, this is a concrete fund mechanism directed toward equity. No supplied specific Action matches that intervention; 9O is the strongest supported option. Alignment is Medium because the equity purpose and local-community beneficiaries are explicit, but the fund’s detailed design and allocation criteria are not provided.",
+    "instrument_check": "The funding allocation is source-supported; the candidate’s instrument label, “Credit or finance,” is consistent with the stated allocation of funds.",
+    "outcome": "Medium",
+    "roadmap_action_number": "9O",
+    "stronger_alternative_test": "No supplied specific Action survives. 9O is the supported pathway: the source explicitly commits to increasing devolved funds for local communities in the context of equity and poverty elimination. The funds’ specific financing design and allocation criteria are not stated, so this is a limited-scope match.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00115",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The governing passage identifies the devolved funds as a corrective measure to extend opportunities to underserved regions and communities, within the equity-and-poverty-elimination goal. That supports 9O’s equity-directed fund pathway. No supplied specific Action is stronger: the commitment does not establish a social-protection delivery system or climate-finance mechanism. Medium reflects the limited detail on fund design and allocation criteria.",
+    "failed_gates": [],
+    "roadmap_action_number": "9O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Pursue gender parity and fairness in justice delivery",
+    "audit_notes": "",
+    "candidate_id": "D001-A00119",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "and attaining gender parity and fairness in the delivery of justice.",
+    "extraction_explanation": "The access initiative states a distinct gender-equity measure concerning justice delivery.",
+    "instrument_type": "Vision",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Attain gender parity and fairness in the delivery of justice",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00119",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The cited commitment concerns justice delivery and explicitly names gender parity and fairness. It fits 9A’s equal-access-to-justice pathway for women, though only as a limited-scope safeguard; broader rule-of-law measures or a specific legal mechanism are not stated.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9A",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to expanding access across social and political dimensions, including attaining gender parity and fairness in the delivery of justice. This is a limited-scope justice and rights safeguard for women, matching 9A’s equal-access-to-justice pathway; the source does not specify a broader rule-of-law reform or legal mechanism, so alignment is Low.",
+    "instrument_check": "CONFIRMED — Vision is consistent with the source’s stated adopted national vision and its planned goals.",
+    "outcome": "Low",
+    "roadmap_action_number": "9A",
+    "stronger_alternative_test": "9A is the only supplied specific Action with a supported pathway: gender parity and fairness in justice delivery is a direct, limited-scope justice safeguard for women. No other supplied specific Action fits; because a specific Action survives, no domain Other is assessed.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00119",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source explicitly includes “attaining gender parity and fairness in the delivery of justice” (PDF p. 25; printed p. 21, §5.7). This is a limited-scope justice and rights safeguard for women, fitting 9A’s equal-access-to-justice pathway. It supports Low alignment as a direct but materially limited component of the broader Action; it does not establish a broader justice reform or legal mechanism.",
+    "failed_gates": [],
+    "roadmap_action_number": "9A",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Low"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Align policy and legal frameworks with stated needs and commitments",
+    "audit_notes": "",
+    "candidate_id": "D001-A00123",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "Aligning the national policy and legal framework with the needs of a market-based economy and national human rights and gender equity commitments;",
+    "extraction_explanation": "The strategy specifies a policy and legal alignment measure.",
+    "instrument_type": "Regulation",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 27; printed p. 23",
+    "policy_action": "Align the national policy and legal framework with market-based-economy needs and national human-rights and gender-equity commitments",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00027"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00123",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": false,
+      "assessment": "The source supports a national policy/legal framework alignment measure, but not a substantive 9O inclusion mechanism tied to an eligible agrifood, natural-resource, land, water, forest, or rural object or actor. General gender-equity language alone does not meet the Roadmap qualifier; the 9A pathway also fails its nexus and protected-group requirements.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The visible page places this strategy under Rule of Law and gives the governing goal of fair, affordable and equitable access to justice. Its specific measure is to align the national policy and legal framework with market-economy needs and national human-rights and gender-equity commitments. This is a concrete policy measure, but the supplied evidence does not connect it to an eligible Roadmap object or outcome. The 9A rights/justice pathway lacks the required agrifood, natural-resource, land, climate or explicitly identified vulnerable-group nexus; the evidence does not state that it protects women’s or Indigenous People’s rights or equal land/asset access. The source’s general gender-equity wording does not independently establish 9O’s qualifying inclusion mechanism and agrifood nexus. Therefore no supported Roadmap link is selected.",
+    "instrument_check": "The source supports a policy and legal framework alignment measure; the proposed Regulation label is not established by this evidence.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action survives. The source describes a policy/legal-framework alignment measure under the Rule of Law strategy, but does not establish the agrifood, natural-resource, land, climate, or named vulnerable-group nexus required for the potentially closest rights/justice pathway, 9A, or the nexus and inclusion mechanism required for 9O.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00123",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The strategy commits to aligning the national policy and legal framework with human-rights and gender-equity commitments. In the same Rule of Law section, the governing 2012 goal is a policy, legal and institutional framework for fair, affordable and equitable access to justice. Together, these establish a limited national rule-of-law and equal-justice pathway under 9A. The evidence does not establish the broader rights-protection or asset-access scope of the full Action, so Medium is appropriate. No other supplied specific Action provides a stronger fit.",
+    "failed_gates": [],
+    "roadmap_action_number": "9A",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Develop irrigable areas in arid and semi-arid lands for crop and livestock cultivation.",
+    "audit_notes": "Retains the source's land-preparation condition and both stated uses.",
+    "candidate_id": "D001-A00029",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "preparation of new land for cultivation by strategically developing more irrigable areas in arid and semi-arid lands for both crops and livestock;",
+    "extraction_explanation": "Approved measure. Implementation is planned or pending. The source specifies development of irrigable areas and their intended uses.",
+    "instrument_type": "Public investment",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 17; printed p. 13",
+    "policy_action": "Develop more irrigable areas in arid and semi-arid lands for crops and livestock.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00017"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00029",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "Land preparation and development of irrigable areas are explicit. The stated uses—crop and livestock cultivation—support the land-development purpose; the evidence does not establish irrigation efficiency or basin management. Medium reflects the specific intervention and intended productive use, with no stronger specific Action surviving.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The passage mentions crops as one intended use, but the candidate's defining intervention is development of irrigable areas, including for livestock. This is not a crop-specific measure; 6O better captures its land/water object.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "BETTER_ACTION_EXISTS"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "3N",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The source does not state a livestock-specific mechanism or sector outcome. The land-development measure is more strongly linked to Soil and Water Other.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "BETTER_ACTION_EXISTS"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "1J",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source explicitly commits to preparing new land for cultivation by strategically developing more irrigable areas in arid and semi-arid lands for crops and livestock. This is a substantive land and water intervention, but it does not specify irrigation modernization, water savings, basin management, or another specific Action pathway. 6O therefore fits at Medium alignment.",
+    "instrument_check": "The source supports a planned land-development measure, but does not establish public financing or spending; the proposed Public investment label is unsupported (WRONG_INSTRUMENT). This does not determine Roadmap fit.",
+    "outcome": "Medium",
+    "roadmap_action_number": "6O",
+    "stronger_alternative_test": "No supplied specific Action survives. 6G is the closest irrigation pathway, but it requires irrigation modernization or water-saving measures; the source instead commits to expanding irrigable areas without an efficiency condition. 6F requires basin-scale freshwater storage or management, which is not stated. 6O is the strongest surviving option because it expressly covers substantive soil- or water-related activities not covered by Actions 6A–6N.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00029",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source supports the planned preparation of land for cultivation through strategic development of irrigable areas in arid and semi-arid lands for crops and livestock. This is a substantive Soil and Water intervention not covered by a specific Action; the crop and livestock uses do not change the defining land-and-water intervention. The specific irrigation alternatives do not pass: 6G concerns modernization or water savings, while the source describes expansion without an efficiency condition; 6F requires freshwater storage or basin-scale management. The measure therefore fits 6O at Medium alignment. The proposed Public investment label is unsupported because the evidence states no spending or financing commitment. No alternative instrument category is affirmatively established by the evidence; retain the Roadmap linkage and record the instrument as Unverified.",
+    "failed_gates": [],
+    "roadmap_action_number": "6O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Conserve water sources and develop rainwater and groundwater harvesting and use.",
+    "audit_notes": "",
+    "candidate_id": "D001-A00076",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "The country, therefore, aims to conserve water sources and start new ways of harvesting and using rain and underground water.",
+    "extraction_explanation": "A water-conservation and harvesting direction is stated.",
+    "instrument_type": "Vision",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 22; printed p. 18",
+    "policy_action": "Conserve water sources and develop new ways of harvesting and using rain and underground water.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00022"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00076",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "A substantive Soil and Water direction is explicit: conserve water sources and develop new rainwater and groundwater harvesting and use. The same section’s water-scarcity and water-supply context supports the water-security outcome. The commitment does not establish the mandatory basin-scale pathway for 6F or another supplied specific Action. It therefore qualifies under Soil and Water Other.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The commitment explicitly aims to conserve water sources and develop new ways of harvesting and using rainwater and underground water. The same section identifies water scarcity and the need for higher-quality water supplies, supporting the water-security outcome. It is a substantive Soil and Water intervention, but the evidence does not establish any supplied specific Action’s defining pathway; 6O is therefore the strongest supported link.",
+    "instrument_check": "The source states an adopted national vision and direction; the proposed instrument label “Vision” is consistent. The applicable status notice is: Approved measure. Implementation is planned or pending.",
+    "outcome": "Medium",
+    "roadmap_action_number": "6O",
+    "stronger_alternative_test": "No specific supplied Action survives. 6F is the closest comparison because the commitment concerns water sources and harvesting, but it does not establish river-basin-scale management or the required basin/storage-management pathway. The other specific Actions require mechanisms, objects, or outcomes not stated in this commitment.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00076",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to conserving water sources and developing new ways to harvest and use rainwater and groundwater; the same water section identifies water scarcity and the need for improved water supplies. This is a substantive Soil and Water intervention. The closest specific alternative, 6F, does not pass because the commitment supplies neither a river-basin-scale management pathway nor the required climate-buffering storage pathway. 6O is the strongest supported linkage.",
+    "failed_gates": [],
+    "roadmap_action_number": "6O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Construct multipurpose dams for domestic, livestock and irrigation water supply.",
+    "audit_notes": "A single listed dam programme has shared capacity and multiple uses; retained as one action.",
+    "candidate_id": "D001-A00083",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Soil and Water",
+    "evidence_quote": "Construct 22 medium-sized multi-purpose dams with a total capacity of 2 billion m3 to supply water for domestic, livestock and irrigation use in the arid and semi-arid areas;",
+    "extraction_explanation": "The source states a multipurpose dam programme and its water uses.",
+    "instrument_type": "Public investment",
+    "numeric_target_present": true,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 22; printed p. 18",
+    "policy_action": "Construct medium-sized multipurpose dams to supply water for domestic, livestock and irrigation use in arid and semi-arid areas.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00022"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00083",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The explicit construction commitment, water-infrastructure object, and stated domestic, livestock, and irrigation supply purposes support a Soil and Water Other linkage. The source supports planned water supply, not unmentioned basin management or realized outcomes.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "6O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     },
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The intervention and primary object are dam construction and water supply, not livestock activity. A specific water-sector pathway, or Soil and Water Other, is the appropriate comparison.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "WRONG_OBJECT",
+       "BETTER_ACTION_EXISTS"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "1J",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": true
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The commitment explicitly constructs 22 medium-sized multipurpose dams, with stated total capacity and domestic, livestock, and irrigation water-supply purposes in arid and semi-arid areas. This is a concrete water-infrastructure intervention, but it does not establish the basin-scale management required by 6F or another specific Action. Medium reflects a clearly supported Soil and Water Other linkage without claiming broader basin-management or climate-resilience outcomes.",
+    "instrument_check": "CONFIRMED — the government’s commitment to construct dams is consistent with Public investment.",
+    "outcome": "Medium",
+    "roadmap_action_number": "6O",
+    "stronger_alternative_test": "No specific Soil and Water Action survives. 6F is the closest alternative, but the evidence does not establish its mandatory river-basin or equivalent hydrological scale or basin-level water management. The commitment is instead a substantive water-infrastructure measure covered by Soil and Water Other.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00083",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to constructing 22 multipurpose dams to supply water for domestic, livestock, and irrigation use in arid and semi-arid areas. This is a substantive water-infrastructure intervention and supports 6O; the specific alternatives do not fit, including 6F, which requires river-basin or equivalent hydrological scale. The construction commitment does not itself establish the financing or spending mechanism required to verify Public investment, so only G6 fails and the instrument remains unverified.",
+    "failed_gates": [],
+    "roadmap_action_number": "6O",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "High"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Develop and implement the three-tiered fertilizer cost reduction programme.",
+    "audit_notes": "Source image confirms this item as one flagship bullet; the stated cost-reduction programme does not specify a particular subsidy mechanism.",
+    "candidate_id": "D001-A00032",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "Development and the implementation of a 3-tiered fertilizer cost reduction programme.",
+    "extraction_explanation": "Approved measure. Implementation is planned or pending. The source commits to developing and implementing the programme.",
+    "instrument_type": "Subsidy",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 17; printed p. 13",
+    "policy_action": "Develop and implement a three-tiered fertilizer cost reduction programme.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00017"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00032",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The programme explicitly targets fertilizer costs in an agricultural context, but the supplied evidence does not connect this measure to a qualifying crop outcome such as productivity, sustainability, resilience, nutrition, inclusion, or policy coherence. It also leaves the delivery mechanism unspecified. The introductory discussion of crop productivity is contextual and does not explicitly govern this separate flagship bullet.",
+      "disqualifier_triggered": false,
+      "failure_codes": [
+       "WRONG_OUTCOME"
+      ],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": true,
+      "outcome_match": false,
+      "roadmap_action_number": "3N",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The page identifies a three-tiered fertilizer cost-reduction programme as a flagship project. Its explicit purpose is reducing fertilizer costs, but the source does not specify a nutrient-management intervention, sustainable-practice condition, chemical-input reduction, or other qualifying sector outcome. The broader section’s crop-productivity discussion does not specifically govern this listed programme. No supplied Roadmap Action therefore survives.",
+    "instrument_check": "The source commits to developing and implementing a programme but does not specify how fertilizer costs will be reduced. The proposed instrument label “Subsidy” is not confirmed; this uncertainty does not determine the Roadmap decision.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action matches the stated fertilizer cost-reduction programme. Crops Other (3N) was then assessed, but the available evidence does not establish a qualifying crop-sector outcome for this programme.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is identified."
+   },
+   "validation": {
+    "candidate_id": "D001-A00032",
+    "candidate_type": "policy_action",
+    "decision": "REVISE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to developing and implementing a three-tiered fertilizer cost-reduction programme as a flagship project for the Agricultural and Livestock Sector. In the governing agricultural context, crop productivity is an identified objective. No supplied specific crop Action is established: the programme does not state nutrient-management practices or efficiency (3D), nor reform support toward sustained sustainable practices (3M). Crops Other (3N) is the strongest supported linkage for this agricultural-input measure, with Medium alignment because the source identifies the programme and purpose but gives limited detail on its delivery and scope. The source does not establish a subsidy or another specific financing mechanism, so the proposed instrument label is unsupported; no alternative instrument type is sufficiently evidenced. Retain the Roadmap linkage and record the instrument as Unverified.",
+    "failed_gates": [],
+    "roadmap_action_number": "3N",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Prohibit retrogressive practices to minimise vulnerabilities",
+    "audit_notes": "",
+    "candidate_id": "D001-A00113",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Inclusive Policies",
+    "evidence_quote": "and minimising vulnerabilities through prohibition of retrogressive practices (e.g. female genital mutilation and child labour),",
+    "extraction_explanation": "The strategy expressly identifies prohibition as the measure.",
+    "instrument_type": "Regulation",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0005",
+    "page_or_section": "PDF p. 25; printed p. 21",
+    "policy_action": "Minimise vulnerabilities through prohibition of retrogressive practices, including female genital mutilation and child labour",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00025"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00113",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The source supports a prohibition intended to minimise vulnerabilities among disadvantaged groups, including women and children. But 9O requires a substantive inclusive-policy intervention with the required agrifood/natural-resource nexus, or a qualifying social-protection or equity-directed fund/credit mechanism. Neither is established. 9A was tested as the closest specific route and fails because the measure does not concern justice-system access or rule of law.",
+      "disqualifier_triggered": true,
+      "failure_codes": [
+       "MISSING_QUALIFIER",
+       "WRONG_OBJECT",
+       "WRONG_MECHANISM"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": false,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "9O",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The page presents prohibition of retrogressive practices, including female genital mutilation and child labour, as a strategy to minimise vulnerabilities. This is a concrete inclusion-related policy commitment, but none of the supplied specific Actions matches its intervention and object. The broader section context does not establish an agrifood or natural-resource link for 9O. No Roadmap link is supported.",
+    "instrument_check": "The strategy states that vulnerabilities will be minimised through prohibition, but does not establish a standalone regulation as the instrument. The supplied Regulation label is unsupported; retain the strategy commitment and flag WRONG_INSTRUMENT.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No specific Action survives. 9A is the closest plausible rights pathway, but the cited measure prohibits retrogressive practices to minimise vulnerabilities; it does not implement rule-of-law strengthening, equal access to justice, or conflict-prevention institutions. 9O also fails its agrifood/natural-resource nexus and cannot serve as an uncertainty fallback.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00113",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The strategy commits to minimising vulnerabilities through prohibition of retrogressive practices, including female genital mutilation and child labour. In the controlling section, this is an explicit safeguard for women and other disadvantaged groups; it directly supports 9A’s protection-of-women’s-rights pathway. The measure is limited in scope, supporting Medium rather than High. No other supplied specific Action is a stronger fit. The prohibition is a regulatory mechanism, supporting the supplied Regulation classification.",
+    "failed_gates": [],
+    "roadmap_action_number": "9A",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Hydro-meteorological stations rehabilitated",
+    "audit_notes": "The source uses the spelling 'hydro-metrological' in this bullet.",
+    "baseline_value": null,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Kenya's hydro-meteorological network",
+    "by_when": "2012",
+    "candidate_id": "D001-T00051",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Data",
+    "evidence_quote": "Rehabilitate the hydro-metrological network and rehabilitate 600 stations;",
+    "extraction_explanation": "The flagship-project bullet states a distinct numeric station-rehabilitation result.",
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 22; printed p. 18",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "English",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00022"
+    ],
+    "target": "Rehabilitate 600 stations",
+    "target_context": "Absolute increase target value",
+    "target_description": "Rehabilitate hydro-meteorological stations",
+    "target_numeric_value": 600.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "stations",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00051",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The target explicitly specifies rehabilitation of stations in a hydro-meteorological data-gathering network. This is a national-scale data-system intervention with an explicit measurable output. It does not fit a more specific supplied data Action, and the evidence supports the data-gathering purpose without asserting unmentioned downstream results.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "0L",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. Vision 2030 identifies the 2012 flagship project as rehabilitating the hydro-metrological network and 600 stations. The measured object is a count of stations to be rehabilitated; no baseline or change amount is stated. This supports 0L as a substantive data-system intervention for hydro-meteorological data gathering. The evidence does not establish the more specific objects or mechanisms required by the supplied specific Actions. The target is a station-rehabilitation output, not evidence by itself of improved forecasts, early-warning access, or a particular downstream water-management result. No independent second linkage is supported.",
+    "outcome": "Medium",
+    "roadmap_action_number": "0L",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied specific Action fits the measured target. The target concerns rehabilitation of hydro-meteorological data-gathering stations, not emissions measurement, dietary or productivity data, land/resource-use registries, early-warning access, producer-data rights, or the other specific pathways tested. 0L is the supported data pathway.",
+    "target_semantics_check": "The source gives a quantitative target of 600 stations to be rehabilitated, with 2012 as the stated flagship-project horizon. The count is an endpoint for stations rehabilitated, not an increase from a stated baseline; no baseline is supplied or inferred. The source wording says “hydro-metrological,” while the controlling same-page context identifies the hydro-meteorological data-gathering network.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology review is required. The same-page context identifies the network as hydro-meteorological data gathering; the source’s “hydro-metrological” spelling in the flagship bullet is preserved as written."
+   },
+   "validation": {
+    "candidate_id": "D001-T00051",
+    "candidate_type": "policy_target",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The target is to rehabilitate 600 stations within the hydro-meteorological network, which the same-page context identifies as a data-gathering network. This supports Data Other (0L). The station count measures rehabilitation output, not early-warning access, forecasts, or another outcome required by a more specific supplied Data Action. No independent second linkage is supported.",
+    "failed_gates": [],
+    "roadmap_action_number": "0L",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "The same-page context identifies a hydro-meteorological data-gathering network; the project bullet’s spelling “hydro-metrological” is preserved in the evidence quote.",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Wholesale hubs created",
+    "audit_notes": "The paired Producer Business Group count is a separate measurable outcome.",
+    "baseline_value": null,
+    "baseline_year": null,
+    "beneficiary_or_coverage": "Kenya; pilot in Maragua with extension to other regions",
+    "by_when": "2012",
+    "candidate_id": "D001-T00022",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "Creation of at least 10 wholesale hubs and 1,000-1,500 Producer Business Groups (starting with a pilot project in Maragua, Central Province, that is to be extended to other regions).",
+    "extraction_explanation": "The flagship project explicitly states a minimum count of wholesale hubs.",
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "target": "Create at least 10 wholesale hubs",
+    "target_context": "Absolute increase target value",
+    "target_description": "Create wholesale hubs",
+    "target_numeric_value": 10.0,
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "units": "wholesale hubs",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-T00022",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The target measures wholesale market infrastructure. The context explicitly links hubs to producer groups and improved value for primary producers, satisfying the farmer-market-access and beneficiary qualifiers. The evidence supports a limited market-access pathway, not a fair-price guarantee.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "3L",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source gives an absolute endpoint of at least 10 wholesale hubs for the 2012 flagship projects; no baseline is stated. The controlling context says the hubs feed Producer Business Groups and provide primary producers better value, supporting a market-access linkage under 3L. Medium reflects that this supports producer market access, while the evidence does not establish fair prices or broader value-addition outcomes. No independent second linkage is supported.",
+    "outcome": "Medium",
+    "roadmap_action_number": "3L",
+    "second_roadmap_action_number": null,
+    "stronger_alternative_test": "3L is the strongest eligible specific Action: the target creates wholesale hubs, and its controlling context says the hubs feed producer groups and provide primary producers better value. No other supplied specific Action matches that market-access object and outcome. 3N is not tested because a specific Action survives.",
+    "target_semantics_check": "Confirmed. The target is an absolute increase endpoint: create at least 10 wholesale hubs, with 2012 stated as the flagship-project period. No baseline is stated or inferred. The separately stated Producer Business Group count is not part of this atomic target.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-T00022",
+    "candidate_type": "policy_target",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The target counts at least 10 wholesale hubs. Controlling context says Producer Business Groups will feed the hubs and that the hubs will serve as Tier 1 retail markets providing primary producers better value. This supports 3L’s market-infrastructure and producer market-linkage pathway. Medium reflects that the source directly connects this infrastructure to producer benefit but does not guarantee fair prices or broader value-addition outcomes. No independent second linkage is supported.",
+    "failed_gates": [],
+    "roadmap_action_number": "3L",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  },
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Build boarding primary schools in pastoral districts.",
+    "audit_notes": "",
+    "candidate_id": "D001-A00066",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Enabling Healthy Diets for All",
+    "evidence_quote": "Build at least one boarding primary school in each constituency in the pastoral districts to ensure that learning is not disrupted as people move from one place to the other;",
+    "extraction_explanation": "A specific school-building measure and its stated purpose are present.",
+    "instrument_type": "Public investment",
+    "numeric_target_present": true,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 20; printed p. 16",
+    "policy_action": "Build boarding primary schools in pastoral districts to help prevent learning disruption as people move.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00020"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00066",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "Building boarding primary schools is an explicit education-access intervention. Pastoral districts establish the rural/pastoral population scope, and preventing learning disruption during movement is the stated outcome. The commitment directly fits 9B; its limited scope warrants Medium alignment.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "9B",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The source commits to building at least one boarding primary school in each constituency in pastoral districts, with the stated purpose of preventing learning disruption as people move. This directly matches 9B's rural/pastoral education-access pathway; the evidence is limited to the stated communities and school provision, supporting Medium rather than a broader claim about education quality.",
+    "instrument_check": "The building commitment is explicit. Public investment is not verified by explicit financing evidence; flag WRONG_INSTRUMENT for downstream correction without affecting the Roadmap match.",
+    "outcome": "Medium",
+    "roadmap_action_number": "9B",
+    "stronger_alternative_test": "9B is the strongest applicable specific Action: the commitment builds primary schools in pastoral districts and explicitly aims to prevent interrupted learning during movement. The supplied 4A–4J options address dietary guidance, information, food labels, food environments, meals, fiscal measures, or food processing, not education access.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00066",
+    "candidate_type": "policy_action",
+    "decision": "APPROVE",
+    "error_codes": [],
+    "explanation": "Approved measure. Implementation is planned or pending. The commitment to build boarding primary schools in pastoral districts explicitly provides primary-school access intended to prevent learning disruption as people move. The supplied 9B interpretation recognizes pastoral communities as qualifying for the rural education-access pathway; this measure's restricted community and school scope supports Medium alignment. The cited commitment does not state financing or spending, so Public investment is unverified. No alternative instrument type is supported by the evidence: the specific construction mechanism does not fit Vision, and no training or advisory delivery is stated.",
+    "failed_gates": [],
+    "roadmap_action_number": "9B",
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "Medium"
+   }
+  }
+ ],
+ "roadmap_fit": [
+  {
+   "run": "2026-11-26_15-48-25",
+   "candidate": {
+    "atomic_measure": "Establish Producer Business Groups linked to rural wholesale hubs.",
+    "audit_notes": "Candidate retained because the provision expressly concerns producer-level groups and rural hubs; the source does not limit these groups to agriculture.",
+    "candidate_id": "D001-A00039",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Crops",
+    "evidence_quote": "At producer level, the plan aims to establish \"Producer Business Groups\" (PBGs), which will in turn feed large wholesale hubs principally in rural areas.",
+    "extraction_explanation": "Approved measure. Implementation is planned or pending. The source explicitly proposes establishing producer groups and states their link to wholesale hubs.",
+    "instrument_type": "Institutional coordination",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0003",
+    "page_or_section": "PDF p. 18; printed p. 14",
+    "policy_action": "Establish Producer Business Groups to feed large wholesale hubs principally in rural areas.",
+    "policy_document": "Vision 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00018"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00039",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": true,
+      "assessment": "The source supports establishing producer groups linked to rural wholesale hubs and identifies primary producers as beneficiaries of better value. It does not establish a crop-sector object or a substantive crop intervention, which are necessary for Crops Other. The candidate is a policy action, but the supplied evidence does not support a Crops Roadmap mapping.",
+      "disqualifier_triggered": false,
+      "failure_codes": [
+       "WRONG_OBJECT"
+      ],
+      "intervention_match": false,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": false,
+      "object_match": false,
+      "outcome_match": false,
+      "roadmap_action_number": "3N",
+      "scale_match": "not_applicable",
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "The cited plan expressly aims to establish Producer Business Groups and states that they will feed rural wholesale hubs. The surrounding same-page context says the hubs are intended to provide primary producers better value, supporting a general producer-market linkage. It does not establish that the groups or products are crop-specific; the audit note also states that the source does not limit the groups to agriculture. Therefore the evidence does not support a Crops Roadmap linkage, including 3L or Crops Other 3N.",
+    "instrument_check": "The supplied label “Institutional coordination” is not established by the quoted passage, which describes establishing producer groups and linking them to wholesale hubs. This classification issue does not determine Roadmap fit.",
+    "outcome": "EXCLUDE",
+    "roadmap_action_number": null,
+    "stronger_alternative_test": "No supplied Crops Action survives. The commitment establishes producer groups feeding rural wholesale hubs and says the hubs will provide primary producers better value, but it does not identify crops, agricultural products, or a crop-sector mechanism. The potentially relevant market-linkage Action 3L requires crop-farmer market access or value addition; its crop object is not established. Crops Other 3N also requires a substantive crop intervention, which is not established.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": ""
+   },
+   "validation": {
+    "candidate_id": "D001-A00039",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "WRONG_OBJECT",
+     "MISSING_QUALIFIER"
+    ],
+    "explanation": "The source links Producer Business Groups to rural wholesale hubs and says those hubs are intended to provide primary producers better value. That supports a general producer-market linkage, but does not identify crops, crop farmers, or crop products. Thus 3L’s required crop-market object is not established, and Crops Other 3N cannot be used without a substantive crop intervention. The commitment is not an inclusive-policy mechanism under 9O.",
+    "failed_gates": [
+     "G9: The producer-group and wholesale-hub measure does not establish a crop-specific market-access pathway.",
+     "G10: The product or sector served by the groups and hubs is not specified.",
+     "G13: The crop-farmer qualifier required for 3L is unsupported."
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No terminology review is required.",
+    "validated_outcome": "EXCLUDE"
+   }
+  },
+  {
+   "run": "2026-11-26_14-17-48",
+   "candidate": {
+    "atomic_measure": "Map land-use patterns",
+    "audit_notes": "The source does not state that the mapping is limited to agricultural land.",
+    "candidate_id": "D001-A00079",
+    "candidate_status": "Pending",
+    "document_context_page_ids": [],
+    "domain": "Data",
+    "evidence_quote": "The Land Cover and Land Use Mapping Initiative: – comprehensively mapping land use patterns in Kenya.",
+    "extraction_explanation": "Approved measure. Implementation is planned or pending. The flagship explicitly calls for comprehensive mapping of land-use patterns.",
+    "instrument_type": "Data system",
+    "numeric_target_present": false,
+    "origin_chunk_id": "D001-C0004",
+    "page_or_section": "PDF p. 23; printed p. 19",
+    "policy_action": "Comprehensively map land-use patterns in Kenya.",
+    "policy_document": "VISION 2030",
+    "publisher": "Government of the Republic of Kenya",
+    "semantic_relation": null,
+    "source_id": "D001",
+    "source_language": "",
+    "source_term": "",
+    "source_unit_ids": [
+     "D001-P00023"
+    ],
+    "terminology_check_required": false,
+    "terminology_note": "",
+    "terminology_reference": "",
+    "year": "2007"
+   },
+   "match": {
+    "candidate_id": "D001-A00079",
+    "evaluated_options": [
+     {
+      "actor_or_beneficiary_match": "not_applicable",
+      "assessment": "The explicit intervention is comprehensive mapping; the object is land-use patterns; and the national scope matches the contextual scale. Mapping produces land-use data, supporting 0H’s information and governance purpose, without implying rights recognition or monitoring change over time. No supplied specific Action is stronger.",
+      "disqualifier_triggered": false,
+      "failure_codes": [],
+      "intervention_match": true,
+      "mandatory_qualifiers_match": true,
+      "mechanism_match": true,
+      "object_match": true,
+      "outcome_match": true,
+      "roadmap_action_number": "0H",
+      "scale_match": true,
+      "stronger_candidate_exists": false
+     }
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The page image confirms the Environment flagship commitment: “The Land Cover and Land Use Mapping Initiative: – comprehensively mapping land use patterns in Kenya.” This is an explicit national-scale land-use mapping intervention and directly matches 0H’s land-use data pathway. Medium reflects that the source supports comprehensive mapping, but does not specify ground-truthing, community engagement, rights recognition, or monitoring change over time.",
+    "instrument_check": "The source supports a mapping initiative, but does not establish the proposed instrument classification as a Data system; flag WRONG_INSTRUMENT for downstream review without changing the Roadmap match.",
+    "outcome": "Medium",
+    "roadmap_action_number": "0H",
+    "stronger_alternative_test": "0H is the strongest match: the measure explicitly maps land-use patterns, matching its land-use data and monitoring object. 0L is not considered because the specific 0H pathway applies.",
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "No material terminology issue is indicated."
+   },
+   "validation": {
+    "candidate_id": "D001-A00079",
+    "candidate_type": "policy_action",
+    "decision": "REJECT",
+    "error_codes": [
+     "DISQUALIFIER_TRIGGERED",
+     "WRONG_OUTCOME",
+     "MISSING_QUALIFIER"
+    ],
+    "explanation": "Approved measure. Implementation is planned or pending. The cited commitment is a valid national land-use mapping action, but 0H is not supported: the source calls for comprehensive mapping and does not commit to monitoring change over time or to the rights-related outcome described by 0H. This triggers 0H’s exclusion for a resource inventory without monitoring over time. 0L is not a fallback because the commitment supplies no agrifood-data nexus; 6O does not apply because the mapping is not a land-use policy, plan, or substantive soil/water intervention. No supplied Roadmap linkage survives.",
+    "failed_gates": [
+     "G9",
+     "G11",
+     "G13",
+     "G14"
+    ],
+    "roadmap_action_number": null,
+    "second_roadmap_action_number": null,
+    "terminology_check": "NOT_REQUIRED",
+    "terminology_note": "",
+    "validated_outcome": "EXCLUDE"
+   }
+  }
+ ]
+}

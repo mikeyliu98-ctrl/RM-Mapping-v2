@@ -1,0 +1,12 @@
+# Coverage checks for policy plan prose
+
+The latest workflow profile includes `prose-plan-coverage-1`. Frozen profiles from earlier runs keep their own rules and evidence.
+
+- Stages 3 and 4 screen each independently deliverable item in a plan, including items that share a sentence. An explicit minimum per constituency or other unit can produce a target alongside its action.
+- Stage 5 checks a small set of unambiguous patterns against the frozen prose and the owned page. It can separate land administration, land-data infrastructure and land-dispute measures, retain disease-free zones independently of processing facilities, recover an explicit gender-equality safeguard in justice, and recover a supported per-unit minimum from an existing action. The logbook records the original wording and any candidate derived from it.
+- Stage 6 can attach the exact local passage that establishes a programme commitment or beneficiary. For example, a market must be the same named facility that the plan ties to primary producers. An eligible rejection can receive a focused review through the existing mechanism. The usual evidence and Roadmap checks still apply. Changes to Roadmap interpretations are limited to 0H, 1C, 3L, 9A and 9B.
+- Stage 7 checks for missing interventions and numeric targets even when a nearby intervention already cites the same passage. It continues to route only additions through matching.
+
+The offline replay used the saved action and target branches from `2026-11-26_11-48-20_gpt-6-luna`. The Python evidence gates retained four new Vision 2030 action candidates and one new target candidate, and accepted the revisions to two existing actions. The replay used frozen source pages and existing image evidence. The checks compared old and new candidates before model-based duplicate review. The two market candidates and the rural enrolment candidate received supporting programme excerpts. Livestock Bill candidates and source context were identical between the two replay configurations.
+
+For a focused benchmark run, prepare a Stage 5–8 test from the saved workflow to exercise the new evidence and matching logic with the same screening branches. A Stage 3–8 test also evaluates the updated extraction instructions. Both options reuse the extracted PDF content. A final score requires model adjudication and comparison of the resulting Excel workbook against the reference.

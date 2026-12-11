@@ -1,0 +1,485 @@
+{
+  "bbox_coordinate_system": "PDF points; top-left origin",
+  "document_id": "PDF-77063173db5cb169",
+  "filename": "native_content_benchmark.pdf",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 299.41,
+            "y0": 34.35799999999995,
+            "y1": 51.93299999999999
+          },
+          "block_id": "P00001-B00001",
+          "block_type": "heading",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": 1,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 0,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/0"
+          ],
+          "table": null,
+          "text": "OFFLINE OCR BENCHMARK",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 325.0920000000002,
+            "y0": 69.38400000000001,
+            "y1": 80.48400000000004
+          },
+          "block_id": "P00001-B00002",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 1,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/1"
+          ],
+          "table": null,
+          "text": "Energy access summary - synthetic test figures only.",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 124.5405044555664,
+            "x1": 454.77496337890625,
+            "y0": 185.77154541015625,
+            "y1": 351.509521484375
+          },
+          "block_id": "P00001-B00003",
+          "block_type": "image",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 2,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/pictures/0"
+          ],
+          "table": null,
+          "text": "",
+          "uncertainty_notes": [
+            "Visual content retained as source image; no unprinted values estimated."
+          ],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 245.83700000000007,
+            "y0": 112.66600000000005,
+            "y1": 124.69100000000003
+          },
+          "block_id": "P00001-B00004",
+          "block_type": "caption",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 3,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/2"
+          ],
+          "table": null,
+          "text": "Figure 1. Electricity access by year",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 138.0,
+            "x1": 162.012,
+            "y0": 227.38400000000001,
+            "y1": 238.48400000000004
+          },
+          "block_id": "P00001-B00005",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 4,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/3"
+          ],
+          "table": null,
+          "text": "42%",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 136.0,
+            "x1": 162.688,
+            "y0": 341.384,
+            "y1": 352.484
+          },
+          "block_id": "P00001-B00006",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 5,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/4"
+          ],
+          "table": null,
+          "text": "2023",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 278.0,
+            "x1": 302.01200000000006,
+            "y0": 209.38400000000001,
+            "y1": 220.48400000000004
+          },
+          "block_id": "P00001-B00007",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 6,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/5"
+          ],
+          "table": null,
+          "text": "51%",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 276.0,
+            "x1": 302.6880000000001,
+            "y0": 341.384,
+            "y1": 352.484
+          },
+          "block_id": "P00001-B00008",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 7,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/6"
+          ],
+          "table": null,
+          "text": "2024",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 418.0,
+            "x1": 442.01200000000006,
+            "y0": 187.38400000000001,
+            "y1": 198.48400000000004
+          },
+          "block_id": "P00001-B00009",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 8,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/7"
+          ],
+          "table": null,
+          "text": "62%",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 416.0,
+            "x1": 442.6880000000001,
+            "y0": 341.384,
+            "y1": 352.484
+          },
+          "block_id": "P00001-B00010",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 9,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/8"
+          ],
+          "table": null,
+          "text": "2025",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 43.574310302734375,
+            "x1": 555.7450561523438,
+            "y0": 423.5513610839844,
+            "y1": 585.4619750976562
+          },
+          "block_id": "P00001-B00011",
+          "block_type": "table",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 10,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/tables/0"
+          ],
+          "table": {
+            "cells": [
+              {
+                "bbox": {
+                  "x0": 57.0,
+                  "x1": 103.01999999999998,
+                  "y0": 442.384,
+                  "y1": 453.484
+                },
+                "column": 0,
+                "column_span": 1,
+                "is_header": true,
+                "row": 0,
+                "row_span": 1,
+                "text": "Indicator",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 377.0,
+                  "x1": 407.6840000000001,
+                  "y0": 442.384,
+                  "y1": 453.484
+                },
+                "column": 1,
+                "column_span": 1,
+                "is_header": true,
+                "row": 0,
+                "row_span": 1,
+                "text": "Value",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 57.0,
+                  "x1": 135.696,
+                  "y0": 482.384,
+                  "y1": 493.484
+                },
+                "column": 0,
+                "column_span": 1,
+                "is_header": false,
+                "row": 1,
+                "row_span": 1,
+                "text": "Sites surveyed",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 377.0,
+                  "x1": 390.34400000000005,
+                  "y0": 482.384,
+                  "y1": 493.484
+                },
+                "column": 1,
+                "column_span": 1,
+                "is_header": false,
+                "row": 1,
+                "row_span": 1,
+                "text": "27",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 57.0,
+                  "x1": 138.37199999999999,
+                  "y0": 522.384,
+                  "y1": 533.4839999999999
+                },
+                "column": 0,
+                "column_span": 1,
+                "is_header": false,
+                "row": 2,
+                "row_span": 1,
+                "text": "Annual savings",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 377.0,
+                  "x1": 431.6840000000001,
+                  "y0": 522.384,
+                  "y1": 533.4839999999999
+                },
+                "column": 1,
+                "column_span": 1,
+                "is_header": false,
+                "row": 2,
+                "row_span": 1,
+                "text": "18.5 MWh",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 57.0,
+                  "x1": 109.01999999999998,
+                  "y0": 562.384,
+                  "y1": 573.484
+                },
+                "column": 0,
+                "column_span": 1,
+                "is_header": false,
+                "row": 3,
+                "row_span": 1,
+                "text": "Coverage",
+                "uncertainty_notes": []
+              },
+              {
+                "bbox": {
+                  "x0": 377.0,
+                  "x1": 439.0160000000001,
+                  "y0": 562.384,
+                  "y1": 573.484
+                },
+                "column": 1,
+                "column_span": 1,
+                "is_header": false,
+                "row": 3,
+                "row_span": 1,
+                "text": "Rural areas",
+                "uncertainty_notes": []
+              }
+            ],
+            "column_count": 2,
+            "row_count": 4,
+            "uncertainty_notes": [
+              "Docling table topology is model-derived; verify relationships against the original page."
+            ]
+          },
+          "text": "",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 236.45100000000008,
+            "y0": 390.666,
+            "y1": 402.691
+          },
+          "block_id": "P00001-B00012",
+          "block_type": "caption",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 11,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/9"
+          ],
+          "table": null,
+          "text": "Table 1. Solar pumping summary",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 349.01,
+            "y0": 632.8199999999999,
+            "y1": 642.0699999999999
+          },
+          "block_id": "P00001-B00013",
+          "block_type": "paragraph",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 12,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/10"
+          ],
+          "table": null,
+          "text": "Footnote: All numbers are synthetic and are not policy commitments.",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        },
+        {
+          "bbox": {
+            "x0": 45.0,
+            "x1": 115.60000000000002,
+            "y0": 746.82,
+            "y1": 756.07
+          },
+          "block_id": "P00001-B00014",
+          "block_type": "footer",
+          "estimated_chart_values": [],
+          "extraction_method": "mixed",
+          "heading_level": null,
+          "list_items": [],
+          "pdf_page_number": 1,
+          "reading_order": 13,
+          "source_image_ref": "pdf/images/page-00001.png",
+          "source_region_ids": [
+            "#/texts/11"
+          ],
+          "table": null,
+          "text": "Printed page 91",
+          "uncertainty_notes": [],
+          "visual_extraction_notes": "Docling local extraction; original source image is authoritative."
+        }
+      ],
+      "pdf_page_number": 1,
+      "printed_page_label": "91",
+      "schema_version": "pdf-content-v1",
+      "status": "partial",
+      "uncertainty_notes": []
+    }
+  ],
+  "pdf_sha256": "77063173db5cb169bd64107d9f2d5fbe44e440092784dc0f304e80a1f497bec4",
+  "schema_version": "pdf-content-v1",
+  "total_pdf_pages": 1
+}

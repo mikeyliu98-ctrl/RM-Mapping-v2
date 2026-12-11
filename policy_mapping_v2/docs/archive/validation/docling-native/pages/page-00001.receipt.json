@@ -1,0 +1,9 @@
+{
+  "assets": {
+    "docling/page-00001.json": "c78e79e37b156ede05ef40ba7b3c22296c8037eaa25c38c7ef02751a70516324",
+    "docling/page-00001.md": "4545b10fc66b3077aed4af8add1a76e21d9c71407748de0ef31e6b72d6c8d657",
+    "pages/page-00001.json": "cfced220711f9efd7494cfccb52f53655f3cad9d2cae2debb89c33b6fde169e9",
+    "pdf/images/page-00001.png": "2a432248bbf86bd96982d422cab4db4e5f735021c4dfb65a4b4c667f78a6b681"
+  },
+  "configuration_sha256": "5281e0ca7fa13fe091ca3d50fdfff69ad585fe665390a0792fb42d8f6b8d5e12"
+}

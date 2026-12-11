@@ -1,0 +1,13 @@
+{
+  "gpt-6-luna": {
+    "reasoning_efforts": ["none", "low", "medium", "high", "xhigh", "max"],
+    "basis": "Exact supported values returned by the model API, not inferred from a generic list",
+    "observed_at": "2026-10-07T14:10:51.120050+00:00",
+    "source_run": "2026-10-07_16-10-28_gpt-6-luna",
+    "source_case": "C0001",
+    "source_call": "234ee1f0-00001",
+    "api_error": "Unsupported value: 'minimal' is not supported with the 'gpt-6-luna' model. Supported values are: 'none', 'low', 'medium', 'high', 'xhigh', and 'max'.",
+    "pricing_verified": false,
+    "scope": "Reasoning values only; official documented capabilities take precedence on refresh"
+  }
+}

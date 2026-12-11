@@ -24,8 +24,6 @@ outputs/
 cache/
 local_llm/models/
 local_llm/runtime/
-# Has its own repository
-policy_mapping_v2/
 # Run folders: text, but logbooks reach 100 MB each
 archive/policy_mapping/runs_*/
 archive/policy_mapping/paper_runs_*/runs/

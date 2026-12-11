@@ -1,0 +1,40 @@
+{
+  "offline_tests": {
+    "v1": {
+      "tests": "241",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "43.740"
+    },
+    "v2": {
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.202"
+    }
+  },
+  "docling_live_native": {
+    "passed": true,
+    "pdf_pages": 1,
+    "table_blocks": 1,
+    "imported_units": 1,
+    "docling_version": "2.145.0",
+    "api_cost_usd": 0,
+    "local_llm_live_inference": false
+  },
+  "docling_live_scanned": {
+    "passed": true,
+    "pdf_pages": 1,
+    "docling_version": "2.145.0",
+    "force_full_page_ocr": true,
+    "extracted_characters": 356,
+    "numeric_year_retained": true,
+    "imported_units": 1,
+    "api_cost_usd": 0,
+    "local_llm_live_inference": false
+  },
+  "native_windows_execution": false,
+  "live_local_llm_inference": false
+}

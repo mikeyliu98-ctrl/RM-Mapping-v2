@@ -1,0 +1,10 @@
+.venv-*/
+local_llm/models/
+local_llm/runtime/
+outputs/
+cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml

@@ -1,0 +1,830 @@
+{
+  "body": {
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/11"
+      }
+    ],
+    "content_layer": "body",
+    "label": "unspecified",
+    "name": "_root_",
+    "self_ref": "#/body"
+  },
+  "form_items": [],
+  "furniture": {
+    "children": [],
+    "content_layer": "furniture",
+    "label": "unspecified",
+    "name": "_root_",
+    "self_ref": "#/furniture"
+  },
+  "groups": [
+    {
+      "children": [
+        {
+          "$ref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "label": "key_value_area",
+      "name": "group",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "self_ref": "#/groups/0"
+    }
+  ],
+  "key_value_items": [],
+  "name": "source",
+  "origin": {
+    "binary_hash": 3480860995085647556,
+    "filename": "source.pdf",
+    "mimetype": "application/pdf"
+  },
+  "pages": {
+    "1": {
+      "page_no": 1,
+      "size": {
+        "height": 800.0,
+        "width": 600.0
+      }
+    }
+  },
+  "pictures": [
+    {
+      "annotations": [],
+      "captions": [
+        {
+          "$ref": "#/texts/2"
+        }
+      ],
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "footnotes": [],
+      "label": "picture",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 448.490478515625,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 124.5405044555664,
+            "r": 454.77496337890625,
+            "t": 614.2284545898438
+          },
+          "charspan": [
+            0,
+            0
+          ],
+          "page_no": 1
+        }
+      ],
+      "references": [],
+      "self_ref": "#/pictures/0"
+    }
+  ],
+  "schema_name": "DoclingDocument",
+  "tables": [
+    {
+      "annotations": [],
+      "captions": [
+        {
+          "$ref": "#/texts/9"
+        }
+      ],
+      "children": [
+        {
+          "$ref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "data": {
+        "grid": [
+          [
+            {
+              "bbox": {
+                "b": 453.484,
+                "coord_origin": "TOPLEFT",
+                "l": 57.0,
+                "r": 103.01999999999998,
+                "t": 442.384
+              },
+              "col_span": 1,
+              "column_header": true,
+              "end_col_offset_idx": 1,
+              "end_row_offset_idx": 1,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 0,
+              "start_row_offset_idx": 0,
+              "text": "Indicator"
+            },
+            {
+              "bbox": {
+                "b": 453.484,
+                "coord_origin": "TOPLEFT",
+                "l": 377.0,
+                "r": 407.6840000000001,
+                "t": 442.384
+              },
+              "col_span": 1,
+              "column_header": true,
+              "end_col_offset_idx": 2,
+              "end_row_offset_idx": 1,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 1,
+              "start_row_offset_idx": 0,
+              "text": "Value"
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "b": 493.484,
+                "coord_origin": "TOPLEFT",
+                "l": 57.0,
+                "r": 135.696,
+                "t": 482.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 0,
+              "start_row_offset_idx": 1,
+              "text": "Sites surveyed"
+            },
+            {
+              "bbox": {
+                "b": 493.484,
+                "coord_origin": "TOPLEFT",
+                "l": 377.0,
+                "r": 390.34400000000005,
+                "t": 482.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 2,
+              "end_row_offset_idx": 2,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 1,
+              "start_row_offset_idx": 1,
+              "text": "27"
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "b": 533.4839999999999,
+                "coord_origin": "TOPLEFT",
+                "l": 57.0,
+                "r": 138.37199999999999,
+                "t": 522.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 1,
+              "end_row_offset_idx": 3,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 0,
+              "start_row_offset_idx": 2,
+              "text": "Annual savings"
+            },
+            {
+              "bbox": {
+                "b": 533.4839999999999,
+                "coord_origin": "TOPLEFT",
+                "l": 377.0,
+                "r": 431.6840000000001,
+                "t": 522.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 1,
+              "start_row_offset_idx": 2,
+              "text": "18.5 MWh"
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "b": 573.484,
+                "coord_origin": "TOPLEFT",
+                "l": 57.0,
+                "r": 109.01999999999998,
+                "t": 562.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 1,
+              "end_row_offset_idx": 4,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 0,
+              "start_row_offset_idx": 3,
+              "text": "Coverage"
+            },
+            {
+              "bbox": {
+                "b": 573.484,
+                "coord_origin": "TOPLEFT",
+                "l": 377.0,
+                "r": 439.0160000000001,
+                "t": 562.384
+              },
+              "col_span": 1,
+              "column_header": false,
+              "end_col_offset_idx": 2,
+              "end_row_offset_idx": 4,
+              "fillable": false,
+              "row_header": false,
+              "row_section": false,
+              "row_span": 1,
+              "start_col_offset_idx": 1,
+              "start_row_offset_idx": 3,
+              "text": "Rural areas"
+            }
+          ]
+        ],
+        "num_cols": 2,
+        "num_rows": 4,
+        "orientation": "rot_0",
+        "table_cells": [
+          {
+            "bbox": {
+              "b": 453.484,
+              "coord_origin": "TOPLEFT",
+              "l": 57.0,
+              "r": 103.01999999999998,
+              "t": 442.384
+            },
+            "col_span": 1,
+            "column_header": true,
+            "end_col_offset_idx": 1,
+            "end_row_offset_idx": 1,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 0,
+            "start_row_offset_idx": 0,
+            "text": "Indicator"
+          },
+          {
+            "bbox": {
+              "b": 453.484,
+              "coord_origin": "TOPLEFT",
+              "l": 377.0,
+              "r": 407.6840000000001,
+              "t": 442.384
+            },
+            "col_span": 1,
+            "column_header": true,
+            "end_col_offset_idx": 2,
+            "end_row_offset_idx": 1,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 1,
+            "start_row_offset_idx": 0,
+            "text": "Value"
+          },
+          {
+            "bbox": {
+              "b": 493.484,
+              "coord_origin": "TOPLEFT",
+              "l": 57.0,
+              "r": 135.696,
+              "t": 482.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 0,
+            "start_row_offset_idx": 1,
+            "text": "Sites surveyed"
+          },
+          {
+            "bbox": {
+              "b": 493.484,
+              "coord_origin": "TOPLEFT",
+              "l": 377.0,
+              "r": 390.34400000000005,
+              "t": 482.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 2,
+            "end_row_offset_idx": 2,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 1,
+            "start_row_offset_idx": 1,
+            "text": "27"
+          },
+          {
+            "bbox": {
+              "b": 533.4839999999999,
+              "coord_origin": "TOPLEFT",
+              "l": 57.0,
+              "r": 138.37199999999999,
+              "t": 522.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 1,
+            "end_row_offset_idx": 3,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 0,
+            "start_row_offset_idx": 2,
+            "text": "Annual savings"
+          },
+          {
+            "bbox": {
+              "b": 533.4839999999999,
+              "coord_origin": "TOPLEFT",
+              "l": 377.0,
+              "r": 431.6840000000001,
+              "t": 522.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 1,
+            "start_row_offset_idx": 2,
+            "text": "18.5 MWh"
+          },
+          {
+            "bbox": {
+              "b": 573.484,
+              "coord_origin": "TOPLEFT",
+              "l": 57.0,
+              "r": 109.01999999999998,
+              "t": 562.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 1,
+            "end_row_offset_idx": 4,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 0,
+            "start_row_offset_idx": 3,
+            "text": "Coverage"
+          },
+          {
+            "bbox": {
+              "b": 573.484,
+              "coord_origin": "TOPLEFT",
+              "l": 377.0,
+              "r": 439.0160000000001,
+              "t": 562.384
+            },
+            "col_span": 1,
+            "column_header": false,
+            "end_col_offset_idx": 2,
+            "end_row_offset_idx": 4,
+            "fillable": false,
+            "row_header": false,
+            "row_section": false,
+            "row_span": 1,
+            "start_col_offset_idx": 1,
+            "start_row_offset_idx": 3,
+            "text": "Rural areas"
+          }
+        ]
+      },
+      "footnotes": [],
+      "label": "table",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 214.53802490234375,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 43.574310302734375,
+            "r": 555.7450561523438,
+            "t": 376.4486389160156
+          },
+          "charspan": [
+            0,
+            0
+          ],
+          "page_no": 1
+        }
+      ],
+      "references": [],
+      "self_ref": "#/tables/0"
+    }
+  ],
+  "texts": [
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "level": 1,
+      "orig": "OFFLINE OCR BENCHMARK",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 748.067,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 299.41,
+            "t": 765.642
+          },
+          "charspan": [
+            0,
+            21
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/0",
+      "text": "OFFLINE OCR BENCHMARK"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "Energy access summary - synthetic test figures only.",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 719.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 325.0920000000002,
+            "t": 730.616
+          },
+          "charspan": [
+            0,
+            52
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/1",
+      "text": "Energy access summary - synthetic test figures only."
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "orig": "Figure 1. Electricity access by year",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 675.309,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 245.83700000000007,
+            "t": 687.334
+          },
+          "charspan": [
+            0,
+            36
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/2",
+      "text": "Figure 1. Electricity access by year"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "42%",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 561.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 138.0,
+            "r": 162.012,
+            "t": 572.616
+          },
+          "charspan": [
+            0,
+            3
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/3",
+      "text": "42%"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "2023",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 447.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 136.0,
+            "r": 162.688,
+            "t": 458.616
+          },
+          "charspan": [
+            0,
+            4
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/4",
+      "text": "2023"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "51%",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 579.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 278.0,
+            "r": 302.01200000000006,
+            "t": 590.616
+          },
+          "charspan": [
+            0,
+            3
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/5",
+      "text": "51%"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "2024",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 447.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 276.0,
+            "r": 302.6880000000001,
+            "t": 458.616
+          },
+          "charspan": [
+            0,
+            4
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/6",
+      "text": "2024"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "62%",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 601.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 418.0,
+            "r": 442.01200000000006,
+            "t": 612.616
+          },
+          "charspan": [
+            0,
+            3
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/7",
+      "text": "62%"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "2025",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 447.516,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 416.0,
+            "r": 442.6880000000001,
+            "t": 458.616
+          },
+          "charspan": [
+            0,
+            4
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/8",
+      "text": "2025"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "orig": "Table 1. Solar pumping summary",
+      "parent": {
+        "$ref": "#/tables/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 397.309,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 236.45100000000008,
+            "t": 409.334
+          },
+          "charspan": [
+            0,
+            30
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/9",
+      "text": "Table 1. Solar pumping summary"
+    },
+    {
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "orig": "Footnote: All numbers are synthetic and are not policy commitments.",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 157.93000000000006,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 349.01,
+            "t": 167.18000000000006
+          },
+          "charspan": [
+            0,
+            67
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/10",
+      "text": "Footnote: All numbers are synthetic and are not policy commitments."
+    },
+    {
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "orig": "Printed page 91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "prov": [
+        {
+          "bbox": {
+            "b": 43.92999999999995,
+            "coord_origin": "BOTTOMLEFT",
+            "l": 45.0,
+            "r": 115.60000000000002,
+            "t": 53.17999999999995
+          },
+          "charspan": [
+            0,
+            15
+          ],
+          "page_no": 1
+        }
+      ],
+      "self_ref": "#/texts/11",
+      "text": "Printed page 91"
+    }
+  ],
+  "version": "1.10.0"
+}

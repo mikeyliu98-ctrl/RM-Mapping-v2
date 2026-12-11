@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "pdf_pages": 1,
+  "docling_version": "2.145.0",
+  "force_full_page_ocr": true,
+  "extracted_characters": 356,
+  "numeric_year_retained": true,
+  "imported_units": 1,
+  "api_cost_usd": 0,
+  "local_llm_live_inference": false
+}

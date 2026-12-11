@@ -1,0 +1,14 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0b6fa4"
+backgroundColor = "#f4f7fa"
+secondaryBackgroundColor = "#eef5f8"
+textColor = "#102033"
+font = "sans serif"
+
+[server]
+maxUploadSize = 80
+headless = true
