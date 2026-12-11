@@ -111,3 +111,75 @@ def compact_audit_result(value, reference):
     if isinstance(result.get("result"), dict):
         result["result"] = compact_audit_result(result["result"], reference)
     return result
+
+
+# run-storage-2: after a run has finished and its export succeeded, the resume
+# state in ``checkpoints/`` and the plain-text journal ``logbook.md`` are only
+# read again if someone resumes the run. Keep each as a verified gzip copy and
+# restore the plain file before any work starts on the run again.
+FINISHED_RUN_STORAGE = "finished-run-gzip-v1"
+
+
+def _finished_run_files(directory):
+    directory = Path(directory)
+    files = []
+    checkpoints = directory / 'checkpoints'
+    if checkpoints.is_dir():
+        files.extend(path for path in sorted(checkpoints.rglob('*.md'))
+                     if path.is_file() and not path.is_symlink())
+    journal = directory / 'logbook.md'
+    if journal.is_file() and not journal.is_symlink():
+        files.append(journal)
+    return files
+
+
+def compact_finished_run(directory):
+    """Gzip resume checkpoints and the journal of a finished run, verified byte for byte."""
+    directory = Path(directory).resolve()
+    report = {"storage": FINISHED_RUN_STORAGE, "files_compacted": 0, "bytes_before": 0,
+              "bytes_after": 0, "warnings": []}
+    for path in _finished_run_files(directory):
+        try:
+            expected = file_digest(path)
+            size = path.stat().st_size
+            if not _compress_verified(path, expected):
+                continue
+        except (OSError, ValueError) as exc:
+            report["warnings"].append({"file": path.relative_to(directory).as_posix(), "error": str(exc)})
+            continue
+        report["files_compacted"] += 1
+        report["bytes_before"] += size
+        report["bytes_after"] += path.with_name(path.name + '.gz').stat().st_size
+    return report
+
+
+def expand_finished_run(directory):
+    """Restore plain checkpoints and journal before a finished run is worked on again."""
+    directory = Path(directory).resolve()
+    restored = 0
+    candidates = []
+    checkpoints = directory / 'checkpoints'
+    if checkpoints.is_dir():
+        candidates.extend(sorted(checkpoints.rglob('*.md.gz')))
+    candidates.append(directory / 'logbook.md.gz')
+    for packed in candidates:
+        if not packed.is_file() or packed.is_symlink():
+            continue
+        plain = packed.with_name(packed.name.removesuffix('.gz'))
+        if plain.exists():
+            # A newer plain copy was written after compaction; it supersedes the gzip.
+            packed.unlink()
+            continue
+        fd, name = tempfile.mkstemp(prefix=".writing-", dir=packed.parent)
+        temporary = Path(name)
+        try:
+            with os.fdopen(fd, "wb") as handle, gzip.open(packed, "rb") as source:
+                shutil.copyfileobj(source, handle)
+                handle.flush()
+                os.fsync(handle.fileno())
+            temporary.replace(plain)
+            packed.unlink()
+            restored += 1
+        finally:
+            temporary.unlink(missing_ok=True)
+    return restored

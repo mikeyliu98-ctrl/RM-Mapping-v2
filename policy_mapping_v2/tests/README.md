@@ -29,6 +29,7 @@ Offline tests make no API calls. Run them with `policy_mapping_v2/.venv-macos/bi
 | [`test_prose_evidence.py`](test_prose_evidence.py) | 275 |  |
 | [`test_recall_balance.py`](test_recall_balance.py) | 803 | Offline regressions for the recall-balance profile (fixes 1-7 of the 2026-11-24 review). |
 | [`test_repeated_tests.py`](test_repeated_tests.py) | 210 |  |
+| [`test_run_storage.py`](test_run_storage.py) | 205 | run-storage-2: blobs stored once, logbook links to call receipts, finished-run gzip and resume. |
 | [`test_source_corrections.py`](test_source_corrections.py) | 161 |  |
 | [`test_source_fields.py`](test_source_fields.py) | 61 |  |
 | [`test_source_locators.py`](test_source_locators.py) | 63 |  |

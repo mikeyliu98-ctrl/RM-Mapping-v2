@@ -651,7 +651,7 @@ def render_logbook(directory):
     journal = journal_path(directory)
     if journal.is_file():
         data = journal.read_bytes()
-        mime = 'text/markdown' if journal.suffix == '.md' else 'application/x-ndjson'
+        mime = {'.md': 'text/markdown', '.gz': 'application/gzip'}.get(journal.suffix, 'application/x-ndjson')
         st.download_button('Download logbook', data, journal.name, mime,
             key=f'policy_log_download_{directory.name}', on_click='ignore')
 

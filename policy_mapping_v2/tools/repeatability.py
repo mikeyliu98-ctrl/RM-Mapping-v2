@@ -155,13 +155,11 @@ def _payload(directory, value):
     data = json.loads(value)
     if "audit_payload_file" not in data:
         return data
-    path = (directory / data["audit_payload_file"]).resolve()
-    if directory not in path.parents:
-        raise ValueError("Candidate audit reference escaped the run folder")
-    result = read_json(path)
-    if digest(result) != data["canonical_sha256"]:
-        raise ValueError("Candidate audit payload changed")
-    return result
+    from policy_mapping_v2.workflow.logbook import read_audit_payload
+    try:
+        return read_audit_payload(directory, data)
+    except ValueError as exc:
+        raise ValueError("Candidate audit payload changed or escaped the run folder") from exc
 
 
 def load_run_inventory(directory):

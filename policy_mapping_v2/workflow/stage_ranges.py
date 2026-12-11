@@ -10,6 +10,7 @@ from policy_mapping_v2.workflow.storage import (
     digest,
     file_digest,
     read_json,
+    record_blob_files,
     saved_path,
     utc_now,
 )
@@ -71,7 +72,11 @@ class Assets:
             raise ValueError('Saved visual receipt has changed input or an unsafe request path')
         target = self.child/'inputs/stage-test-proof-history'/digest(str(root))[:16]
         self.copy(request,target/call['input_file'])
-        return self.copy(source,target/'calls'/source.name)
+        result = self.copy(source,target/'calls'/source.name)
+        for record in (request, source):
+            for blob in record_blob_files(record):
+                self.copy(blob, target/'blobs'/blob.name)
+        return result
 
     def freeze(self, value, key=''):
         if isinstance(value,dict):

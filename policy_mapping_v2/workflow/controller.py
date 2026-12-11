@@ -768,6 +768,8 @@ def execute_run(run_dir, api_keys=None, *, stages=None, stop_after=None, bridge=
     from policy_mapping_v2.workflow.transport import AgentFactory
     directory = Path(run_dir).resolve()
     lease = _held_lease or _lease(directory)
+    from policy_mapping_v2.workflow.retention import expand_finished_run
+    expanded = expand_finished_run(directory)  # resume needs plain checkpoints and journal
     factory = None
     scheduler = None
     logger = None
@@ -1163,6 +1165,16 @@ def execute_run(run_dir, api_keys=None, *, stages=None, stop_after=None, bridge=
                     manifest.update(status="failed", last_error=f"Final logbook delivery failed: {sanitize_for_audit(str(exc))}")
                     _save(directory, manifest)
                     raise
+                if (lean and not no_work and manifest.get("status") in SUCCESS
+                        and manifest["stages"]["export"]["status"] in SUCCESS):
+                    # run-storage-2: resume state and journal are kept as verified gzip copies.
+                    from policy_mapping_v2.workflow.retention import compact_finished_run
+                    manifest["finished_run_storage"] = compact_finished_run(directory)
+                    _save(directory, manifest)
+            if no_work and expanded:
+                # Nothing ran: put the finished run back the way it was.
+                from policy_mapping_v2.workflow.retention import compact_finished_run
+                compact_finished_run(directory)
         finally:
             lease.close()
     return load_run(directory)
