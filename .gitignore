@@ -5,6 +5,8 @@
 # Text files to keep
 !*.md
 !*.py
+!policy_mapping_v2/rules/**/*.docx
+!policy_mapping_v2/rules/**/*.xlsx
 !*.txt
 !*.json
 !*.yaml
