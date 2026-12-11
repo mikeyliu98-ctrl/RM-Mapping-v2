@@ -17,7 +17,8 @@ import shutil
 import sys
 from pathlib import Path
 
-NAME = 'policy-mapping-agent'
+NAME = 'map-folder'
+OLD_NAMES = ('policy-mapping-agent',)  # earlier name: removed when installing
 AGENT_MODE = Path(__file__).resolve().parents[1]
 REPO_ROOT = AGENT_MODE.parent
 TEMPLATE = AGENT_MODE / 'agent_skill' / 'SKILL.md'
@@ -62,6 +63,11 @@ def main(argv=None):
         if args.dry_run:
             print(f'{tool}: would write {folder / "SKILL.md"}')
             continue
+        for old in OLD_NAMES:
+            stale = home / rel / old
+            if (stale / 'SKILL.md').is_file() and str(REPO_ROOT) in (stale / 'SKILL.md').read_text(encoding='utf-8'):
+                shutil.rmtree(stale)
+                print(f'{tool}: removed the old skill {stale}')
         folder.mkdir(parents=True, exist_ok=True)
         (folder / 'SKILL.md').write_text(text, encoding='utf-8')
         print(f'{tool}: installed {folder / "SKILL.md"}')

@@ -1,4 +1,4 @@
-"""The policy-mapping-agent skill: repository copies stay in sync, the installer writes pointer skills."""
+"""The map-folder skill: repository copies stay in sync, the installer writes pointer skills."""
 import sys
 from pathlib import Path
 
@@ -20,7 +20,7 @@ def test_repository_copies_match_the_template():
 
 def test_skill_is_only_a_pointer_with_required_frontmatter():
     text = I.repo_skill_text()
-    assert text.startswith('---\nname: policy-mapping-agent\ndescription: ')
+    assert text.startswith('---\nname: map-folder\ndescription: ')
     assert 'agent_mode/AGENT_MODE.md' in text and '{{' not in text
     assert len(text) < 2000  # instructions live in AGENT_MODE.md, not in the skill
 
@@ -48,7 +48,18 @@ def test_claude_plugin_carries_agent_mode_and_the_same_skill_description():
     assert market['plugins'][0]['source'] == './plugins/policy-mapping'
     manifest = json.loads((plugin / '.claude-plugin' / 'plugin.json').read_text(encoding='utf-8'))
     assert 'version' not in manifest  # no version: installs follow the latest commit
-    skill = (plugin / 'skills' / 'policy-mapping-agent' / 'SKILL.md').read_text(encoding='utf-8')
+    skill = (plugin / 'skills' / 'map-folder' / 'SKILL.md').read_text(encoding='utf-8')
     describe = lambda text: next(l for l in text.splitlines() if l.startswith('description: '))  # noqa: E731
     assert describe(skill) == describe(I.repo_skill_text())
     assert '${CLAUDE_PLUGIN_ROOT}/agent_mode/AGENT_MODE.md' in skill
+
+
+def test_install_removes_the_old_skill_name(tmp_path):
+    for rel in I.TARGETS.values():
+        old = tmp_path / rel / 'policy-mapping-agent'
+        old.mkdir(parents=True)
+        (old / 'SKILL.md').write_text(f'points to {REPO}/agent_mode/AGENT_MODE.md', encoding='utf-8')
+    I.main(['--home', str(tmp_path)])
+    for rel in I.TARGETS.values():
+        assert not (tmp_path / rel / 'policy-mapping-agent').exists()
+        assert (tmp_path / rel / 'map-folder' / 'SKILL.md').is_file()

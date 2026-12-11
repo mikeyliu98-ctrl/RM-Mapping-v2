@@ -17,7 +17,7 @@ review. Never edit the files in `agent_mode/references/` by hand.
 ## Files
 
 Paths below are relative to the repository root (the folder that holds `AGENTS.md`). If your session was opened
-in another folder (for example the folder of PDFs, using the installed `policy-mapping-agent` skill), put the
+in another folder (for example the folder of PDFs, using the installed `map-folder` skill), put the
 repository root the skill names in front of them.
 
 - `agent_mode/scripts/batch.py`: folder batches (start, next, status, skip, summary).
